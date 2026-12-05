@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T13:26:50.131571+00:00",
+  "generated_at": "2026-12-05T22:43:17.651969+00:00",
   "articles": [
     {
       "id": "pmid:43104993",
@@ -28223,8 +28223,8 @@
       "topics": [
         "research-methods"
       ],
-      "has_full_text": false,
-      "full_text_url": null,
+      "has_full_text": true,
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13838296/",
       "source": "PubMed"
     },
     {
