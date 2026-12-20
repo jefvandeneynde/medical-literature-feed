@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T10:13:10.891873+00:00",
+  "generated_at": "2026-12-20T15:43:03.323301+00:00",
   "articles": [
     {
       "id": "pmid:43212758",
@@ -3694,6 +3694,43 @@
       "source": "PubMed"
     },
     {
+      "id": "pmid:43217382",
+      "pmid": "43217382",
+      "doi": "10.1016/j.ijcha.2026.102053",
+      "title": "Gut microbiome dysbiosis and distinct inflammatory cytokine profiles in patients with left ventricular assist devices (LVAD).",
+      "authors": [
+        "Talmor-Barkan Y",
+        "Krongauz D",
+        "Shaul AA",
+        "Etzion-Fuchs A",
+        "Weinberger A",
+        "Godneva A",
+        "Akel MA",
+        "Schlesinger Y",
+        "Vons SA",
+        "Kruchin B",
+        "Chezar-Azerrad C",
+        "Ben-Gal T",
+        "Kornowski R",
+        "Hammer Y",
+        "Segal E"
+      ],
+      "journal": "International journal of cardiology. Heart & vasculature",
+      "date": "2027-02-01",
+      "year": 2027,
+      "abstract": "BACKGROUND AND AIMS: Gut dysbiosis and inflammation may contribute to deterioration in congestive heart failure (CHF) and during mechanical circulatory support. We compared gut microbiomes in patients with left ventricular assist devices (LVAD), CHF, and healthy controls (HC), and serum cytokines in LVAD patients and HC.\n\nMETHODS: We studied 42 LVAD patients, 20 CHF patients, and HC without cardiovascular disease or diabetes (HbA1c <6.5%). Stool metagenomes were analyzed in 36 LVAD patients, 20 CHF patients, and 873 HC; Olink cytokines in 42 LVAD patients and 238 HC. Analyses included Mann-Whitney U tests and adjustment for age, sex, and diabetes.\n\nRESULTS: Shannon diversity and species richness were lower in both patient groups than HC (FDR-adjusted q < 0.05), with no difference between groups. Microbial composition differed (PERMANOVA p = 0.001). Both groups had lower abundance of butyrate-producing genera (Faecalibacterium, Coprococcus) and a lower Firmicutes/Bacteroidota (F/B) ratio; no genus differed between patient groups. Differences persisted after adjustment (17/23 microbiome outcomes in LVAD; 16/23 in CHF). Of 71 cytokines, 48 differed between LVAD patients and HC, including higher IL-6, IL-8, TNFRSF9, and FGF-23, which remained significant after age- and sex-adjustment. In LVAD patients, TRANCE inversely correlated with time since implantation (r = -0.51); F/B ratio and diversity did not. Streptococcus correlated with IL-10RA in LVAD patients (r = 0.53, n = 31), but not HC (interaction p < 0.001).\n\nCONCLUSIONS: Advanced CHF, with/without LVAD support, is associated with gut dysbiosis, LVAD patients show a distinct inflammatory profile. Findings may reflect heart failure rather than LVAD support.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "endocrine",
+        "heart-failure"
+      ],
+      "has_full_text": true,
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13887633/",
+      "source": "PubMed"
+    },
+    {
       "id": "pmid:43209150",
       "pmid": "43209150",
       "doi": "10.3892/ijmm.2026.6088",
@@ -5612,6 +5649,33 @@
       ],
       "has_full_text": false,
       "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43217396",
+      "pmid": "43217396",
+      "doi": "10.1016/j.isci.2026.118462",
+      "title": "CCR10-regulated mucosal immune responses support restoration of lung tissue homeostasis after SARS-CoV-2 infection.",
+      "authors": [
+        "Garcia J",
+        "Todd AW",
+        "Tumanov AV",
+        "Ge Y",
+        "Xiang Y",
+        "Xiong N"
+      ],
+      "journal": "iScience",
+      "date": "2027-01-18",
+      "year": 2027,
+      "abstract": "Severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) infection can cause severe lung damage in some patients with COVID-19 associated with dysregulated immune activation. Severity of the symptoms correlated with levels of mucosa-homing CCR10+ immunoglobulin A antibody-secreting cells (IgA-ASCs) while recovery was linked to expansion of CCR10+ type 2 innate lymphoid cells (ILC2s). However, the exact roles of CCR10-regulated mucosal immune responses in SARS-CoV-2 infection and pathology are not clear. Here, we addressed these questions using CCR10-knockout (KO) mice. SARS-CoV-2-infected CCR10-KO mice had reduced IgA-ASCs but increased ILCs and T cells in lungs compared to CCR10-sufficient mice but they had no difference in viral burdens. However, CCR10-KO mice, particularly males, were impaired in recovery from SARS-CoV-2-induced lung damage due to immune dysregulation. Intranasal immunization overcame defective mucosal immune responses and prevented SARS-CoV-2-induced lung pathology. Our results revealed an important role of CCR10-regulated mucosal immune responses in restoration of lung homeostasis after SARS-CoV-2 infection.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "infectious"
+      ],
+      "has_full_text": true,
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13887274/",
       "source": "PubMed"
     },
     {
@@ -7572,6 +7636,63 @@
       ],
       "has_full_text": true,
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13664708/",
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43217445",
+      "pmid": "43217445",
+      "doi": "10.1016/j.radcr.2026.11.077",
+      "title": "Restoring mobility in advanced uterine carcinosarcoma with endovascular palliation of bilateral iliofemoral venous obstruction: A case report.",
+      "authors": [
+        "Kwok FSF",
+        "Shiu LWH",
+        "Chan KW",
+        "Cheng JHM",
+        "Wong ECY"
+      ],
+      "journal": "Radiology case reports",
+      "date": "2027-01-01",
+      "year": 2027,
+      "abstract": "Cancer-associated venous thromboembolism is common in advanced malignancy, but management becomes difficult when therapeutic anticoagulation is limited by ongoing bleeding. Pelvic malignancy may also cause fixed iliac venous outflow obstruction, produce severe lower limb edema and marked functional decline. We report a patient with recurrent uterine carcinosarcoma who developed a challenging combination of heavy vaginal bleeding, pulmonary embolism, bilateral iliofemoral thrombosis, and severe malignant compression of the bilateral iliac veins. She underwent thrombolytic-free mechanical thrombectomy of the bilateral common femoral and common iliac veins, bilateral common and external iliac venous stenting, and suprarenal inferior vena cava filter insertion, with restoration of venous outflow and subsequent improvement in lower limb edema and mobility. This case shows that endovascular intervention can provide meaningful functional palliation in selected patients with advanced malignancy, even when life expectancy is limited.",
+      "publication_types": [
+        "Case Reports",
+        "Journal Article"
+      ],
+      "topics": [
+        "hematology"
+      ],
+      "has_full_text": true,
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13887685/",
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43217042",
+      "pmid": "43217042",
+      "doi": "10.1002/iju5.70331",
+      "title": "Polyarteritis Nodosa Mimicking Epididymitis: Three-Dimensional Computed Tomography Angiography Supporting the Clinical Diagnosis.",
+      "authors": [
+        "Shirakawa T",
+        "Masuda K",
+        "Ishioka J",
+        "Matsumoto Y",
+        "Okumura T",
+        "Shiomi K",
+        "Motohashi T",
+        "Takata A",
+        "Yokoyama M"
+      ],
+      "journal": "IJU case reports",
+      "date": "2027-01-01",
+      "year": 2027,
+      "abstract": "INTRODUCTION: Polyarteritis nodosa is a systemic necrotizing vasculitis that can be fatal if treatment is delayed. It rarely presents as an acute scrotum, and in most reported cases, the diagnosis followed orchiectomy or invasive catheter angiography.\n\nCASE PRESENTATION: A 48-year-old man was admitted with fever and left scrotal pain and treated for epididymitis. Symptoms improved transiently but relapsed, with worsening renal function. Antineutrophil cytoplasmic antibodies were negative, and three-dimensional computed tomography angiography showed multiple stenoses, dilatations, and aneurysmal changes in the visceral arteries. Five of the 1990 American College of Rheumatology criteria were fulfilled, and polyarteritis nodosa was diagnosed. Following corticosteroid pulse therapy and cyclophosphamide, the symptoms resolved and renal function normalized. The testis was preserved.\n\nCONCLUSION: Polyarteritis nodosa should be considered in epididymitis refractory to antibiotics. Three-dimensional computed tomography angiography less invasively delineated multiple vascular lesions, raising suspicion of polyarteritis nodosa and supporting the clinical diagnosis.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "rheumatology"
+      ],
+      "has_full_text": true,
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13885896/",
       "source": "PubMed"
     },
     {
@@ -27998,6 +28119,71 @@
       "source": "PubMed"
     },
     {
+      "id": "pmid:43217583",
+      "pmid": "43217583",
+      "doi": "10.1002/smll.77371",
+      "title": "Covalent Organic Frameworks Empower Electronic Bandage for Wireless Wound Management.",
+      "authors": [
+        "Chang W",
+        "Meng Z",
+        "Wang W",
+        "Wen X",
+        "Li C",
+        "Li L",
+        "Liu J",
+        "Jin S",
+        "Lian H",
+        "Yao S",
+        "Li Z"
+      ],
+      "journal": "Small (Weinheim an der Bergstrasse, Germany)",
+      "date": "2026-12-20",
+      "year": 2026,
+      "abstract": "The intractability of chronic wounds fundamentally stems from their complex pathological microenvironment, necessitating intelligent diagnostic and therapeutic solutions capable of simultaneously enabling dynamic monitoring and precise intervention. Although integrated diagnostic and therapeutic devices have been developed, the complexity of multi-component systems limits further application. Addressing this challenge, this study developed a covalent organic framework (COF)-based integrated monitoring and therapeutic electronic bandage (COFEB). COFEB achieves triple functionality-voltage-controlled drug release, reactive oxygen species-mediated antibacterial action, and real-time H2O2 monitoring of wound status-integrated within a single COF platform. The H2O2 readout tracks infection progression and treatment response, providing a basis for future monitoring-guided therapy. This work not only provides a material platform for designing next-generation multifunctional integrated bioelectronic devices but also offers an innovative active treatment strategy for chronic wound management.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "infectious"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43217027",
+      "pmid": "43217027",
+      "doi": "10.1080/17520363.2026.2780671",
+      "title": "Association of ADIPOQ and NOS3 SNPs with the presence of type 2 diabetes in hypertensive individuals.",
+      "authors": [
+        "Cunha WR",
+        "Faria BA",
+        "Dos Santos Moreira WM",
+        "da Cunha Agostini L",
+        "de Medeiros Teixeira LF",
+        "Coura-Vital W",
+        "da Silva GN",
+        "Silva NNT",
+        "Luizon MR",
+        "Lima AA",
+        "de Almeida Belo V"
+      ],
+      "journal": "Biomarkers in medicine",
+      "date": "2026-12-20",
+      "year": 2026,
+      "abstract": "INTRODUCTION: Hypertension and type 2 diabetes (T2D) frequently coexist and share mechanisms involving endothelial dysfunction, insulin resistance, and altered adiponectin-nitric oxide signaling. This study evaluated associations of ADIPOQ and NOS3 variants with prevalent T2D in hypertensive individuals.\n\nMETHODS: This cross-sectional study included 196 Brazilian hypertensive patients, classified as hypertension with T2D (HT+T2D, n = 82) or hypertension without T2D (HT, n = 114). ADIPOQ rs266729 and rs1501299 and NOS3 rs3918226 and rs1799983 were genotyped using TaqMan® assays. Firth penalized logistic regression tested dominant, recessive, and additive genetic models, with adjustment for sex, BMI, HDL cholesterol, and dyslipidemia according to the gene-specific model.\n\nRESULTS: Recessive models showed lower odds of T2D for NOS3 rs1799983 TT (adjusted odds ratio [OR] = 0.27, 95% confidence interval [CI] = 0.07-0.85; p = 0.024) and ADIPOQ rs266729 GG (OR = 0.12, 95% CI = 0.01-0.62; p = 0.010). After Benjamini-Hochberg correction, adjusted p-values were 0.060 and 0.038, respectively. No associations were identified for NOS3 rs3918226, ADIPOQ rs1501299, or haplotypes.\n\nCONCLUSION: ADIPOQ rs266729 GG was associated with lower odds of prevalent T2D after correction. These findings require validation in larger longitudinal and functional studies.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "endocrine",
+        "prevention"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
       "id": "pmid:43214329",
       "pmid": "43214329",
       "doi": "10.5662/wjm.112506",
@@ -29663,6 +29849,545 @@
       ],
       "topics": [
         "endocrine"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43217016",
+      "pmid": "43217016",
+      "doi": "10.1002/ajim.70166",
+      "title": "Recorded Incident to Death Latency Among United States Firefighter Fatalities From 1990 Through 2023.",
+      "authors": [
+        "Gallegos JL"
+      ],
+      "journal": "American journal of industrial medicine",
+      "date": "2026-12-19",
+      "year": 2026,
+      "abstract": "BACKGROUND: US firefighter fatality surveillance captures deaths occurring on the incident date and deaths occurring later after an on-duty injury or illness. National patterns of incident-to-death latency have not been characterized across fatality mechanisms.\n\nMETHODS: This retrospective secondary analysis used public US Fire Administration records for deaths from 1990 through 2023. Latency was calendar days from incident to death, categorized as same day, 1-7, 8-30, 31-365, or > 365 days. Modified Poisson models with incident-clustered robust standard errors estimated adjusted prevalence ratios (aPRs) for any delayed death (> 0 days) and extended delayed death (> 30 days) among fatal cases.\n\nRESULTS: Among 3800 fatalities with valid intervals, 891 (23.4%; 95% confidence interval [CI], 22.1%-24.8%) occurred after the incident date and 178 (4.7%) occurred > 30 days later. Delayed deaths comprised 25.8% of 1620 cardiovascular/cerebrovascular (CVC) fatalities and 99.1% of 111 infectious-disease fatalities. In adjusted analyses of 2004-2023 deaths, older age (aPR per 10 years, 1.08; 95% CI, 1.03-1.14), after-duty cases (aPR, 1.51; 95% CI, 1.21-1.87), CVC nature (aPR, 1.38; 95% CI, 1.11-1.72), and infectious-disease nature (aPR, 3.94; 95% CI, 3.07-5.05) were associated with a greater prevalence of delayed death among fatal cases.\n\nCONCLUSIONS: Nearly one-quarter of recorded fatalities occurred after the incident date, but latency reflected distinct processes including short-latency cardiovascular manifestation, acute injury complications, infectious disease, and longer-latency outcomes. Surveillance systems should preserve precise event timing and interpret follow-up needs by mechanism. Findings describe fatal-case composition, not survival or mortality risk among firefighters.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "infectious"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43217013",
+      "pmid": "43217013",
+      "doi": "10.1002/ajmg.a.70393",
+      "title": "One-Year Survival, Prognostic Factors, and Long-Term Complications in Patients With Trisomy 13 and 18 at a Tertiary Center in Japan.",
+      "authors": [
+        "Nishimura E",
+        "Haga M",
+        "Oshima A",
+        "Itoh K",
+        "Kanai M",
+        "Namba F",
+        "Urushihara Y",
+        "Mizuta K",
+        "Korematsu S",
+        "Kobayashi S",
+        "Osada K",
+        "Sakurai Y",
+        "Iwamoto Y",
+        "Imai Y",
+        "Muta Y",
+        "Inoue S",
+        "Odaka A",
+        "Era S",
+        "Kikuchi A",
+        "Hoshi J",
+        "Moriwaki K",
+        "Tamura M",
+        "Masutani S"
+      ],
+      "journal": "American journal of medical genetics. Part A",
+      "date": "2026-12-19",
+      "year": 2026,
+      "abstract": "To investigate the survival periods, clinical factors associated with 1-year survival, and long-term complications in patients with trisomy 13 (T13) and 18 (T18) at a tertiary center in Japan. This single-center retrospective cohort study enrolled patients with T13 and T18 who were actively treated at Saitama Medical Center, Saitama Medical University, from 2004 to 2023. The primary outcome was 1-year survival. Clinical factors associated with 1-year survival and long-term complications in patients who survived beyond 1 year of age were also investigated. One-year survival rates were 50% (10/20) and 42% (24/57) in patients with T13 and T18, respectively. In T13, the absence of congenital heart disease was associated with 1-year survival. In T18, later birth year, higher Apgar scores, and cardiac surgery were associated with 1-year survival. Epilepsy was the most frequent long-term complication in both T13 and T18 (70% [7/10] and 50% [12/24], respectively). With active treatment, > 40% of patients with T13 or T18 survived beyond 1 year of age. Cardiac intervention might extend the lifespan of patients with T18. Healthcare providers should be aware of the high frequency of epilepsy in the chronic phase of both conditions.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "congenital"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43217011",
+      "pmid": "43217011",
+      "doi": "10.1002/ncp.70212",
+      "title": "Longitudinal patterns of nutritional risk and muscle health in older adults with type 2 diabetes: Associations with adverse outcomes.",
+      "authors": [
+        "Guo C",
+        "Zhang J",
+        "Gu L",
+        "Zhou Q",
+        "Jiang Y",
+        "Zhang K"
+      ],
+      "journal": "Nutrition in clinical practice : official publication of the American Society for Parenteral and Enteral Nutrition",
+      "date": "2026-12-19",
+      "year": 2026,
+      "abstract": "BACKGROUND: We examined longitudinal patterns of nutritional risk and muscle health in older adults with type 2 diabetes, their associations with subsequent adverse outcomes, and their incremental prognostic value.\n\nMETHODS: This prospective cohort enrolled 540 adults aged ≥65 years with type 2 diabetes. The Mini Nutritional Assessment-Short Form (MNA-SF) screened nutritional risk; appendicular skeletal muscle mass index (ASMI), handgrip strength, and Short Physical Performance Battery (SPPB) assessed muscle health at baseline and months 3, 6, 9, and 12. Parallel-process latent class growth modeling identified joint trajectories. Landmark Cox models examined the primary composite outcome: first functional decline, injurious fall requiring medical assessment, unplanned hospitalization lasting >24 h, or all-cause death during months 12-24.\n\nRESULTS: Among 519 participants, four classes were identified: preserved nutrition-muscle health (37.6%), partial recovery (25.0%), muscle decline despite stable nutrition screening (22.9%), and combined deterioration (14.5%). Among 491 landmark participants, event proportions were 13.7%, 26.6%, 29.5%, and 50.8%, respectively. With the preserved class as reference, hazard ratios after additional adjustment for baseline MNA-SF, ASMI, handgrip strength, and SPPB were 1.62 (95% CI, 0.75-3.47), 1.86 (1.04-3.33), and 2.94 (1.16-7.42). Adding trajectory class increased Harrell C from 0.658 to 0.673 (change, 0.015; 95% CI, -0.004 to 0.037).\n\nCONCLUSION: Muscle decline was associated with adverse outcomes despite relatively stable MNA-SF scores. Concordant deterioration had the highest observed composite-outcome risk. Additional discrimination beyond baseline assessment was limited.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "endocrine"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43217003",
+      "pmid": "43217003",
+      "doi": "10.4103/singaporemedj.SMJ-2025-298",
+      "title": "Associations of vitamin B6 turnover with prediabetes and diabetes mellitus: an analysis of the National Health and Nutrition Examination Survey dataset.",
+      "authors": [
+        "Miao W",
+        "Zhao R"
+      ],
+      "journal": "Singapore medical journal",
+      "date": "2026-12-19",
+      "year": 2026,
+      "abstract": "INTRODUCTION: We aimed to explore the associations of serum vitamin B6 turnover with prediabetes and diabetes mellitus (DM).\n\nMETHODS: This cross-sectional study extracted the information of participants (age ≥20 years) from the National Health and Nutrition Examination Survey database. Serum vitamin B6 turnover was defined by the levels of 4-pyridoxic acid (4-PA) and pyridoxal 5'-phosphate (PLP), and the ratio of 4-PA to PLP (4-PA/PLP). The associations of these serum indices with the risk of prediabetes and DM were assessed using weighted univariate and multivariate logistic regression models. Subsequently, these associations were evaluated based on the number of comorbidities, which included overweight and obesity, hypertension, dyslipidaemia, cardiovascular disease and chronic kidney disease. Receiver operating characteristic analyses further evaluated the discriminative ability of PLP and 4-PA/PLP.\n\nRESULTS: Among 14,957 participants, 5570 had prediabetes and 2689 had DM. High PLP levels were associated with lower odds, while high 4-PA/PLP levels were associated with increased odds of prediabetes and DM. Similar results were observed in patients with prediabetes or DM as compared with normal individuals. Compared with prediabetic individuals, high PLP levels were linked to decreased odds of DM, while high 4-PA/PLP levels were associated with higher odds of DM. Among adults with two or more comorbidities, the association between vitamin B6 turnover and dysglycaemia status showed a similar trend. The 4-PA/PLP ratio showed better discriminative performance than PLP for distinguishing dysglycaemia, although the overall discriminatory ability was modest.\n\nCONCLUSION: Altered vitamin B6 turnover was associated with prediabetes and DM. Further prospective studies are necessary to clarify the temporal relationship and potential clinical implications of these findings.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "endocrine",
+        "nephrology",
+        "prevention"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43216996",
+      "pmid": "43216996",
+      "doi": "10.1002/cyto.a.70090",
+      "title": "Beyond Viral Load: Resolving Transcriptionally Active Viral Reservoirs in Hepatitis Research Through RNA Flow-FISH.",
+      "authors": [
+        "Freen-van Heeren JJ"
+      ],
+      "journal": "Cytometry. Part A : the journal of the International Society for Analytical Cytology",
+      "date": "2026-12-19",
+      "year": 2026,
+      "abstract": "Rare, transcriptionally active virus-infected cells remain difficult to resolve in chronic viral hepatitis using conventional bulk or serum-based assays, while sequencing-based single-cell methods often lack sensitivity for low-abundance viral transcripts and do not directly couple viral RNA with cellular phenotype without specialized multi-omics approaches. Flow-FISH combines fluorescence in situ hybridization with flow cytometry to enable high-throughput, single-cell detection of viral nucleic acids alongside multiparametric protein profiling. This cytometric approach permits quantitative identification of heterogeneous infection states and rare infected-cell populations. Originally applied to study HIV-1 and Epstein-Barr, Flow-FISH could be extended to hepatotropic viruses, particularly hepatitis B virus, to characterize viral RNA patterns consistent with active cccDNA transcription as opposed to inactive infection or integrated viral DNA. Integration with imaging flow cytometry could further add spatial resolution while preserving cytometric throughput. Despite technical challenges in hepatocyte tissues, methodological optimisation may enable robust application. Overall, Flow-FISH provides a complementary cytometric strategy for linking viral detection to cellular phenotype at single-cell resolution in viral hepatitis.",
+      "publication_types": [
+        "Letter"
+      ],
+      "topics": [
+        "infectious"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43216977",
+      "pmid": "43216977",
+      "doi": "10.1177/13524585261514675",
+      "title": "Age and baseline IgG levels predict hypogammaglobulinemia during anti-CD20 therapy in multiple sclerosis.",
+      "authors": [
+        "Steinegger L",
+        "Kana V",
+        "Otto F",
+        "Weller M",
+        "Herwerth M",
+        "Roth P"
+      ],
+      "journal": "Multiple sclerosis (Houndmills, Basingstoke, England)",
+      "date": "2026-12-19",
+      "year": 2026,
+      "abstract": "BACKGROUND: Anti-CD20 therapies are widely used in multiple sclerosis, but the impact of age on hypogammaglobulinemia risk remains unclear. We compared the incidence and predictors of hypogammaglobulinemia in older versus younger people with multiple sclerosis receiving anti-CD20 therapy.\n\nMETHODS: In this retrospective single-center cohort study, people with multiple sclerosis treated with ocrelizumab, rituximab, or ofatumumab were grouped by age at treatment initiation (18-40 vs ⩾50 years). The primary outcome was hypogammaglobulinemia (IgG < 7 g/L) within 24 months. Secondary outcomes included time to hypogammaglobulinemia, longitudinal IgG dynamics, infections, and IgM/IgA hypogammaglobulinemia.\n\nRESULTS: A total of 116 people with multiple sclerosis were included (58 per group). Hypogammaglobulinemia within 24 months occurred more often in older than younger people with multiple sclerosis (27.6% vs 6.9%). Age ⩾50 years was associated with increased risk in univariable analysis (odds ratio: 5.14; p = 0.006) and remained independently associated after adjustment for baseline IgG (adjusted odds ratio: 4.75; p = 0.026). Higher baseline IgG was strongly associated with lower risk (adjusted odds ratio per 1 g/L: 0.24; p < 0.001). In time-to-event analyses, the age effect was attenuated after adjustment for baseline IgG.\n\nCONCLUSION: Both older age and lower baseline IgG were associated with hypogammaglobulinemia risk. Risk stratification before anti-CD20 therapy should integrate baseline humoral immune status in addition to age.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "infectious"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43216968",
+      "pmid": "43216968",
+      "doi": "10.1111/jocn.70716",
+      "title": "Endotracheal Tube-Related Oral Mucosal Membrane Pressure Injury in Intensive Care Units: Point Prevalence and Associations With Illness Severity and Ventilatory Support.",
+      "authors": [
+        "Ozdemir E",
+        "Korkmaz F",
+        "Dereli N",
+        "Akyol M"
+      ],
+      "journal": "Journal of clinical nursing",
+      "date": "2026-12-19",
+      "year": 2026,
+      "abstract": "AIMS: To determine the point prevalence of endotracheal tube (ETT)-related oral mucosal membrane pressure injuries (MMPIs) in mechanically ventilated adults and examine associations with illness severity and ventilatory factors.\n\nBACKGROUND: ETT-related oral MMPIs are common in ventilated patients, yet associations with illness severity and ventilatory support remain unclear.\n\nDESIGN: Single-centre prospective study with weekly point-prevalence assessments over 52 weeks in three adult ICUs, analysing 574 ventilated adults.\n\nMETHODS: Oral MMPIs were identified via direct clinical inspection, and clinical, laboratory, treatment and ventilatory data were collected from bedside assessments and electronic records. Multivariable logistic regression with clinically selected covariates (including age and intubation day) examined adjusted associations, and receiver operating characteristic (ROC) analyses evaluated discrimination.\n\nREPORTING METHOD: Reported in accordance with Strengthening the Reporting of Observational Studies in Epidemiology guidelines.\n\nRESULTS: ETT-related oral MMPIs were identified in 56.1% of patients at their first study assessment. Patients with oral MMPIs had higher APACHE II and SOFA scores and received higher PEEP levels. In the multivariable model (n = 565), APACHE II (adjusted OR 1.15, 95% CI 1.11-1.19) and PEEP (adjusted OR 2.88, 95% CI 2.33-3.55) remained independently associated with oral MMPI presence. The model demonstrated good discrimination, with an optimism-corrected area under the ROC curve (AUC) of 0.880. The Youden-optimal cut-offs were 26 for APACHE II and 6 cmH2O for PEEP, although these cohort-derived thresholds require external validation.\n\nCONCLUSIONS: Oral MMPIs were common and independently associated with greater illness severity and higher PEEP, likely reflecting ventilatory and haemodynamic burden rather than direct injury.\n\nIMPLICATIONS FOR THE PROFESSION AND/OR PATIENT CARE: High-risk patients warrant closer oral surveillance, regular ETT-mucosa interface assessment, and individualised tube positioning and securement.\n\nPATIENT OR PUBLIC CONTRIBUTION: Patients and the public were not involved in the design, conduct, analysis or reporting of this study.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "critical-care"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43216966",
+      "pmid": "43216966",
+      "doi": "10.1111/jfd.70344",
+      "title": "Establishment and Characterization of a Snout Cell Line From Pseudorasbora interrupta and Its Application in Bacterial Infection and Heavy Metal Toxicity.",
+      "authors": [
+        "Xia M",
+        "Tian J",
+        "Duan Q",
+        "Wang Y",
+        "Chen J",
+        "Lyu Y",
+        "Cai A",
+        "Zeng Y",
+        "Zhong Q"
+      ],
+      "journal": "Journal of fish diseases",
+      "date": "2026-12-19",
+      "year": 2026,
+      "abstract": "Pseudorasbora interrupta is a small freshwater cyprinid with high fecundity and strong environmental adaptability, making it a promising candidate for ecotoxicological and immunological research. However, in vitro studies on its innate immune responses to bacterial pathogens and tolerance to environmental stressors have been limited due to the lack of a continuous cell line. In this study, a cell line designated as PIS was established from the snout tissue of P. interrupta. PIS cells have been stably subcultured for over 130 passages in DMEM/F12 supplemented with 10% foetal bovine serum at 28°C. They displayed a typical epithelioid morphology and karyotype analysis revealed a modal diploid chromosome number of 2n = 50, with species identity confirmed by COI gene sequencing. To assess the immunological utility of PIS cells, they were infected with Aeromonas hydrophila, which induced typical cytopathic effects and triggered dynamic transcriptional reprogramming of genes involved in pattern recognition receptor (nod1), inflammatory signalling (nfkb1, tnfa, il1b and il6) and interferon signalling (irf3, irf7 and stat1a). Furthermore, Cu2+ exposure induced cytotoxicity and elevated intracellular levels of reactive oxygen species in PIS cells, accompanied by altered expression of genes associated with oxidative stress response (sod and cat), apoptosis (casp3a) and interferon response (isg20). EGFP transfection confirmed that PIS cells can be used for exogenous gene expression. To our knowledge, this is the first snout-derived cell line from P. interrupta, providing a controllable in vitro model for dissecting innate immune responses to bacterial infection and environmental stress in this species.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "infectious"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43216964",
+      "pmid": "43216964",
+      "doi": "10.1111/jocn.70728",
+      "title": "Temporal Misalignment Between Study Baseline and Pre-Exposure Baseline: A Causal Inference Dilemma in Preventive Home Visit Research.",
+      "authors": [
+        "Qi Z",
+        "Wang J"
+      ],
+      "journal": "Journal of clinical nursing",
+      "date": "2026-12-19",
+      "year": 2026,
+      "abstract": "",
+      "publication_types": [
+        "Letter"
+      ],
+      "topics": [
+        "research-methods"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43216953",
+      "pmid": "43216953",
+      "doi": "10.1177/15266028261510339",
+      "title": "Apixaban-Aspirin Versus Clopidogrel-Aspirin Therapy Following Lower Limb Revascularization: The AAVCAT Trial.",
+      "authors": [
+        "Elsaadany NA",
+        "Azhar A",
+        "Soliman R",
+        "Mowaphy K",
+        "Soliman M",
+        "Soliman M"
+      ],
+      "journal": "Journal of endovascular therapy : an official journal of the International Society of Endovascular Specialists",
+      "date": "2026-12-19",
+      "year": 2026,
+      "abstract": "BACKGROUND: Patients undergoing lower limb revascularization for peripheral artery disease (PAD) remain at substantial risk for major adverse limb events (MALEs) and major adverse cardiovascular events (MACEs). Although dual pathway inhibition has demonstrated benefit in selected PAD populations, apixaban has not been evaluated in a randomized trial following lower limb revascularization. This study compared the efficacy and safety of apixaban plus aspirin (AAT) versus clopidogrel plus aspirin (CAT) in this setting.\n\nMETHODS: In this prospective, randomized, open-label trial with blinded endpoint assessment, 1101 patients undergoing surgical, endovascular, or hybrid lower limb revascularization were randomized to receive apixaban 2.5 mg twice daily plus aspirin 100 mg daily (AAT; n = 550) or clopidogrel 75 mg daily plus aspirin 100 mg daily (CAT; n = 551). The primary endpoint was MALE (target lesion occlusion or major amputation). Secondary endpoints included MACE (myocardial infarction, stroke, or cardiovascular death) and major bleeding. Time-to-event analyses were performed using Cox proportional hazards models over a mean follow-up of 28.3 ± 7.4 months.\n\nRESULTS: Baseline characteristics were comparable between groups. At 30 days, no differences were observed in MALE (11.1% vs 10.5%; P = .772), MACE (9.3% vs 9.3%; P = 1.000), or major bleeding (0.4% vs 1.1%; P = .287). During follow-up, MALE occurred in 17.3% of AAT and 15.2% of CAT patients (hazard ratio [HR] 0.89, 95% confidence interval [CI], 0.67-1.20; P = .447), while MACE occurred in 13.8% of both groups (HR 1.01, 95% CI, 0.74-1.39; P = .931). Major bleeding was infrequent (1.3% vs 2.7%; HR 2.14, 95% CI, 0.87-5.26; P = .096). Treatment allocation was not independently associated with adverse outcomes.\n\nCONCLUSION: Apixaban plus aspirin demonstrated no statistically significant differences in efficacy or safety compared with clopidogrel plus aspirin following lower limb revascularization. Given the premature termination and limited statistical power of the trial, these findings should be considered exploratory and hypothesis-generating. Larger, adequately powered multicenter randomized trials are required to determine the efficacy and safety of apixaban-based dual pathway inhibition in patients with PAD undergoing lower limb revascularization.Clinical ImpactPatients undergoing lower limb revascularization for peripheral artery disease remain at high risk for recurrent limb and cardiovascular events. Although dual pathway inhibition has demonstrated benefit in selected peripheral artery disease (PAD) populations, apixaban has not previously been evaluated in a randomized controlled trial in this setting. In this study of 1101 patients, apixaban plus aspirin was not associated with statistically significant differences in major adverse limb events, major adverse cardiovascular events, or major bleeding compared with clopidogrel plus aspirin over a mean follow-up of 28 months. These findings should be considered exploratory and hypothesis-generating and are not sufficient to support changes in current clinical practice or guideline recommendations. Further adequately powered studies are required to better define the role of apixaban-based dual therapy following lower limb revascularization.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "neurology"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43216947",
+      "pmid": "43216947",
+      "doi": "10.1111/jocn.70706",
+      "title": "Association of Enteral Nutrition Provision With Clinical Outcomes in Mechanically Ventilated Patients: A Retrospective Observational Study.",
+      "authors": [
+        "Jeon B",
+        "Park J",
+        "Sim S",
+        "Lee D",
+        "Kim H",
+        "Kim J",
+        "Park H",
+        "Seo Y",
+        "Kang H",
+        "Seol EM",
+        "Chang SJ"
+      ],
+      "journal": "Journal of clinical nursing",
+      "date": "2026-12-19",
+      "year": 2026,
+      "abstract": "AIMS: To identify barriers during enteral nutrition initiation and progression, examine supplemental parenteral nutrition status, and evaluate the association between enteral nutrition provision and clinical outcomes in mechanically ventilated patients.\n\nMETHODS: A retrospective analysis (March 2015-March 2023) was conducted in mechanically ventilated adults receiving Nutrition Support Team consultations for enteral nutrition targets at a tertiary hospital. Seven-day enteral nutrition provision was calculated as the percentage of actual kilocalories delivered relative to enteral nutrition targets, and supplemental parenteral nutrition status was evaluated. Interruption factors were categorized into enteral nutrition initiation and progression phases. Regression models evaluated the association of enteral nutrition with clinical outcomes, including intensive care unit (ICU), 28-day, and hospital mortality, infectious complications, and durations of mechanical ventilation and hospital stay.\n\nRESULTS: 435 patients were included. The mean seven-day enteral nutrition provision was 29.2%, with time to initiation averaging 55.42 h. Higher enteral nutrition provision was associated with lower ICU, 28-day, and hospital mortality. Hemodynamic instability and intubation were the primary barriers to enteral nutrition initiation, while extubation and bedside bronchoscopy hindered enteral nutrition progression. The mean daily enteral nutrition provision increased over 7 days, whereas daily interruption frequency declined. Parenteral nutritional support was provided in a subset of daily enteral nutrition interruption cases.\n\nCONCLUSION: Higher enteral nutrition provision is associated with lower mortality in mechanically ventilated patients, despite delivery levels remaining below enteral nutrition targets. Establishing criteria for hemodynamic instability and refining airway management protocols may be effective in minimizing enteral nutrition interruptions during the initiation and progression phases. The clinical role of supplemental parenteral nutrition requires further evaluation.\n\nRELEVANCE TO CLINICAL PRACTICE: Clinical protocols for hemodynamic stability and airway management are necessary to minimize enteral nutrition interruptions and meet targets. Integrating these into nursing practice will improve care quality and clinical outcomes for mechanically ventilated patients.\n\nREPORTING METHODS: STROBE guidelines.\n\nPATIENT OR PUBLIC CONTRIBUTION: No patient or public contribution.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "critical-care"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43216946",
+      "pmid": "43216946",
+      "doi": "10.1177/13591053261517405",
+      "title": "'Good' girls get vaccinated: A critical discourse analysis of the Gauteng Department of Health's social media messaging, and related public comments, about the human papillomavirus vaccine.",
+      "authors": [
+        "Munro N",
+        "Dil Hossain A"
+      ],
+      "journal": "Journal of health psychology",
+      "date": "2026-12-19",
+      "year": 2026,
+      "abstract": "South Africa's free school-based human papillomavirus (HPV) vaccination programme for girls is accompanied by government social media messaging around HPV vaccination for cervical cancer prevention. Posts from Gauteng Department of Health's social media accounts from 2014 to 2024 were mined to identify dominant discourses about the HPV vaccine. Using critical discourse analysis, we identified two dominant discourses in the data, namely, 'constructing the HPV vaccine as unequivocally good', and 'equating the HPV vaccine to a good life'. Whereas boys and men are backgrounded and absolved of responsibility for HPV transmission and related disease, 'good' girls and women are foregrounded as subjects responsible for vaccination. 'Bad' girls are constructed as anti-vaxx and can use violence to assert their independence. Although the discourses reflect global cervical cancer prevention policies that function to protect girls and women, they also pressure them to assume gendered responsibility for preventing sexually transmitted HPV infection and cervical cancer.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "infectious"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43216920",
+      "pmid": "43216920",
+      "doi": "10.1007/s10508-026-03632-w",
+      "title": "Advancing the Understanding of HIV-Related Behaviors and Prevention Practices Through Latent Class Analysis and Its Extensions.",
+      "authors": [
+        "Amorim LD",
+        "Arrais J",
+        "Soares F",
+        "Magno L",
+        "Dourado I"
+      ],
+      "journal": "Archives of sexual behavior",
+      "date": "2026-12-19",
+      "year": 2026,
+      "abstract": "Latent class analysis (LCA) comprises a family of statistical methods widely used across disciplines to identify unobserved subpopulations, or latent classes, within heterogeneous populations. In HIV and sexually transmitted infection research, LCA and its extensions have emerged as valuable tools for uncovering patterns of prevention practices and risk behaviors. Furthermore, extended LCA approaches can provide additional insights into factors associated with behavioral and attitudinal patterns related to HIV prevention and care. These factors include sociodemographic, economic, substance use, and health-related characteristics. Despite their considerable potential, applications and discussions of extended LCA approaches, such as models incorporating external variables and Bayesian framework, remain relatively limited in the HIV literature. This paper provides an overview of the LCA extensions, highlighting their key methodological features and practical considerations for implementation in health research and communication. By bridging methodological rigor with public health applications, this study seeks to expand the use and understanding of LCA and its extensions in HIV prevention and broader public health research.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "infectious"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43216919",
+      "pmid": "43216919",
+      "doi": "10.1007/s12020-026-04926-8",
+      "title": "Type 1 diabetes-related burden attributable to low- and high-temperature exposure, 1990-2021: a systematic analysis of the Global Burden of Disease Study 2021.",
+      "authors": [
+        "Ma Y",
+        "Wu J",
+        "Zhu R",
+        "Sun M",
+        "Jiang Y",
+        "Wang H"
+      ],
+      "journal": "Endocrine",
+      "date": "2026-12-19",
+      "year": 2026,
+      "abstract": "BACKGROUND: Type 1 diabetes mellitus (T1DM) is a global health challenge. Evidence indicates environmental factors like extreme temperatures may influence T1DM-related outcomes. Using 2021 Global Burden of Disease (GBD) data, we aimed to assess and project the T1DM-related burden attributable to low- and high-temperature exposure to inform public health strategies.\n\nMETHODS: Using GBD 2021 data, we estimated the T1DM-related deaths, disability-adjusted life years (DALYs), and years of life lost (YLLs) attributable to low- and high-temperature exposure. Global trends by sex, age, region, and Socio-demographic Index (SDI) in 1990 and 2021 were analyzed, using estimated annual percentage change (EAPC). Future projections used the Nordpred model.\n\nRESULTS: In 2021, the T1DM-related burden attributable to low- and high-temperature exposure varied by exposure, sex, age, region, and country. Compared with 1990, the 2021 point estimates showed little change in low-temperature-attributable deaths, lower low-temperature-attributable DALYs, and higher high-temperature-attributable deaths and DALYs. Several 95% uncertainty intervals overlapped, including those for selected male-female comparisons. High SDI regions had the highest estimated T1DM-related burden attributable to low-temperature exposure [rates per 100,000 population; age-standardized mortality rate (ASMR): 0.03 (0.03-0.04), age-standardized DALYs rate (ASDR): 1.36 (1.18-1.57)]; low-middle SDI regions had higher estimated T1DM-related burden attributable to high-temperature exposure [ASMR per 100,000: 0.04 (0.01-0.07), ASDR: 1.69 (0.55-3.09)]. In the decomposition of point estimates, population growth was the largest positive component for high-temperature-attributable deaths and DALYs. The Nordpred model suggested that T1DM-related burden attributable to low-temperature exposure may decline by 2045, whereas T1DM-related burden attributable to high temperature exposure may remain stable or rise slightly.\n\nCONCLUSIONS: T1DM-related burden attributable to non-optimal temperature exposure showed differing patterns across temperature exposures. Model-based projections suggest that T1DM-related burden attributable to low temperature exposure may decline through 2045, whereas the burden attributable to high temperature exposure may remain stable or increase slightly. The estimated burden also varied across sex, age, and SDI groups.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "endocrine"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43216912",
+      "pmid": "43216912",
+      "doi": "10.1007/s00198-026-08366-y",
+      "title": "Air pollution and forearm fracture risk in children: a nationwide Norwegian study.",
+      "authors": [
+        "Karkhi M",
+        "Madsen C",
+        "Omsland TK",
+        "Frohn LM",
+        "Geels C",
+        "Holvik K",
+        "Meyer HE",
+        "Dahl C"
+      ],
+      "journal": "Osteoporosis international : a journal established as result of cooperation between the European Foundation for Osteoporosis and the National Osteoporosis Foundation of the USA",
+      "date": "2026-12-19",
+      "year": 2026,
+      "abstract": "UNLABELLED: Air pollution may affect bone health, but evidence in children is limited. In 85,841 Norwegian children, positive associations between air pollutants and fracture risk were attenuated and non-significant after adjustment for climate. The associations may differ by climate and geography, with a higher risk in colder regions.\n\nPURPOSE: Forearm fractures are common in Norway. We investigated the association between outdoor air pollution and fracture risk in Norwegian children, considering demographic, geographic, and climate factors (annual temperature and precipitation).\n\nMETHODS: We used nationwide cohort data on children aged 5-18 years, linking forearm fractures (2008-2018) from the Norwegian Patient Registry with individual and area-level demographic data from Statistics Norway. Air pollution exposure (PM2.5, NO2) was modeled in the NordicWelfAir project and linked at the residential area level, alongside climate and geographic data. Negative binomial models provided incidence rate ratios (IRRs) with 95% confidence intervals (CIs). Models were adjusted for demographic, geographic, and climate factors, and stratified by sex, age group, region, urbanization, and annual temperature.\n\nRESULTS: We identified 85,841 forearm fractures. Overall incidence rates were 107.3 in boys and 77.0 in girls per 10,000 person-years. In age-adjusted models, each µg/m³ increase in PM2.5 and NO2 was associated with a 2.2% (IRR 1.022, 95% CI: 1.019-1.026) and 0.8% (IRR 1.008, 95% CI: 1.007-1.009) higher fracture incidence, respectively, but these associations were attenuated after adjustment for climate. Stratified analyses suggested higher risks in colder regions. In colder regions (<annual median temperatures), each µg/m³ increase in PM2.5 and NO2 was associated with a 1-3% higher fracture incidence (PM2.5: IRR 1.035, 95% CI 1.025-1.044; NO2: IRR 1.017, 95% CI 1.012-1.021).\n\nCONCLUSIONS: Air pollution exposure was not consistently associated with fracture risk in Norwegian children overall, but stratified analyses suggest the association may differ by climate.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "research-methods"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43216911",
+      "pmid": "43216911",
+      "doi": "10.1007/s00198-026-08316-8",
+      "title": "Real-world utilization of romosozumab in Sweden, Denmark and Norway: results from the ROmosozumab in Scandinavia real-world Evidence Study (ROSES).",
+      "authors": [
+        "Lorentzon M",
+        "Borgen TT",
+        "Bajtner E",
+        "Kaarill T",
+        "Schager I",
+        "Andersson C",
+        "Moayyeri A",
+        "Ström O",
+        "Hansen JL",
+        "Lybæk V",
+        "Langdahl BL"
+      ],
+      "journal": "Osteoporosis international : a journal established as result of cooperation between the European Foundation for Osteoporosis and the National Osteoporosis Foundation of the USA",
+      "date": "2026-12-19",
+      "year": 2026,
+      "abstract": "UNLABELLED: This multi-country registry study from Sweden, Denmark, and Norway demonstrates good real-world implementation of current osteoporosis treatment guidance, with 47-77% of patients being treatment-naïve prior to starting romosozumab. High persistence and timely transition to antiresorptive therapy reflect growing adoption of anabolic-first in sequential treatment of severe osteoporosis.\n\nPURPOSE: The efficacy of romosozumab has been established in clinical trials; however, real-world evidence from Europe regarding its use, patient profiles, and prescriber characteristics remains limited. This study aimed to describe romosozumab utilization, persistence, and treatment transitions across Sweden, Denmark, and Norway.\n\nMETHODS: This non-interventional, registry-based multi-county cohort study included women aged ≥50 years with osteoporosis who received romosozumab or other osteoporosis treatments between 2020 and 2025. Three cohorts were analyzed: (1) romosozumab-treated patients, (2) osteoporosis-treated patients with a recent fragility fracture, and (3) osteoporosis-treated patients without recent fractures. Patient and prescriber characteristics, treatment history, persistence (only in Sweden and Norway), and transitions (Denmark and Norway) to subsequent therapies were assessed.\n\nRESULTS: A total of 368,648 women were included. Romosozumab accounted for 1.2% of treated patients in Norway and 0.8% in both Sweden and Denmark. Romosozumab-treated patients were generally younger and had a lower comorbidity burden than other osteoporosis-treated patients. The proportion of treatment-naïve patients was 70-80% in Sweden, 54% in Denmark, and 47% in Norway, indicating frequent first-line use. Geriatrics, endocrinology, and rheumatology were the most common prescribing specialties in Sweden, Denmark, and Norway, respectively. Persistence was high, with 78% and 72% of patients in Sweden and Norway, respectively, remaining on treatment at 12 months. Most transitioned to antiresorptive therapy within 15 months, consistent with recommended clinical practice.\n\nCONCLUSION: Romosozumab is used as a first-line therapy in the Scandinavian countries, with high persistence and guideline-concordant transitions. These findings reflect a good real-world adherence to evolving osteoporosis management recommendations.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "endocrine",
+        "rheumatology"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43216910",
+      "pmid": "43216910",
+      "doi": "10.1007/s00198-026-08344-4",
+      "title": "Clinical utility of handgrip strength for 2-year fall risk screening in Chinese middle-aged and older adults: a prospective cohort study with sex-specific thresholds.",
+      "authors": [
+        "He Y",
+        "Qiu X",
+        "Tan Z",
+        "Meng J",
+        "Liao L",
+        "Liu FC",
+        "Cai F",
+        "Deng W"
+      ],
+      "journal": "Osteoporosis international : a journal established as result of cooperation between the European Foundation for Osteoporosis and the National Osteoporosis Foundation of the USA",
+      "date": "2026-12-19",
+      "year": 2026,
+      "abstract": "UNLABELLED: Handgrip strength independently predicted 2-year fall risk among 11,760 Chinese adults (complete-case regression sample: 10,733), with each 1 kg increase associated with a 1.5% risk reduction. The association showed a borderline nonlinear pattern (P for nonlinearity = 0.088), with the steepest decline at lower grip strength values and a plateau at higher values. Sex-specific thresholds (<28 kg for men; <18 kg for women) offer practical first-line screening cut-offs for primary care triage.\n\nPURPOSE: Falls are a leading cause of injury in aging populations, yet scalable screening tools remain scarce. Handgrip strength may offer a practical first-line screening approach. This study evaluated whether handgrip strength predicts 2-year fall risk in Chinese adults and derived sex-specific thresholds.\n\nMETHODS: This prospective cohort study used data from the China Health and Retirement Longitudinal Study (CHARLS, 2011-2013). Handgrip strength was measured with a dynamometer; falls were self-reported during the 2-year follow-up. Multivariable logistic regression was used, with individual chronic diseases (hypertension, diabetes, stroke, arthritis) entered simultaneously. Restricted cubic splines evaluated dose-response associations, and and sex-specific grip-strength thresholds based on the 2019 Asian Working Group for Sarcopenia (AWGS) criteria. Sensitivity analyses excluded baseline fallers and adjusted for potential mediators.\n\nRESULTS: Among 11,760 participants (complete-case regression sample: 10,733), fall incidence was 16.5%. Each 1 kg increase in grip strength was associated with a 1.5% reduction in fall risk (OR 0.985, 95% CI 0.978-0.992, P < 0.001). The highest sex-specific grip-strength tertile had a 24.8% lower risk than the lowest tertile (OR 0.752, 95% CI 0.647-0.874).  Applying established AWGS 2019 sex-specific cut-offs (<28 kg for man and <18 kg for woman) provided practical thresholds for first-line fall risk triage. Restricted cubic spline analysis suggested a borderline nonlinear dose-response pattern (P for nonlinearity = 0.088), with a steep decline in risk up to approximately 50 kg followed by a plateau.\n\nCONCLUSION: Lower handgrip strength was independently associated with increased 2-year fall risk, with a borderline nonlinear dose-response pattern. Sex-specific thresholds may serve as practical screening cut-offs in primary care. Although grip strength alone is insufficient for comprehensive fall-risk assessment, its simplicity and low cost support its use as a first-line triage tool.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "endocrine",
+        "neurology",
+        "prevention"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43216907",
+      "pmid": "43216907",
+      "doi": "10.1007/s11657-026-01816-4",
+      "title": "Comparative cardiovascular safety of romosozumab versus bisphosphonates in osteoporosis: real-world evidence from a propensity-matched cohort.",
+      "authors": [
+        "Ilyas HMM",
+        "Khawar M",
+        "Malik MA",
+        "Ilyas H",
+        "Haider MU",
+        "Iftikhar Q",
+        "Shahzaib M",
+        "Mubarika M",
+        "Arshad U",
+        "Tariq MA",
+        "Khawar MMH",
+        "Bin Tahir H",
+        "Ahmed F"
+      ],
+      "journal": "Archives of osteoporosis",
+      "date": "2026-12-19",
+      "year": 2026,
+      "abstract": "UNLABELLED: Cardiovascular safety concerns have limited romosozumab use despite its efficacy in osteoporosis. In this large real-world comparative study, romosozumab was not associated with increased risk of major cardiovascular events versus bisphosphonates. These findings provide important real-world evidence supporting its cardiovascular safety while highlighting the need for continued long-term evaluation.\n\nBACKGROUND: Cardiovascular safety concerns with romosozumab were raised by the ARCH trial, but real-world comparative data versus bisphosphonates remain limited. We evaluated cardiovascular outcomes of romosozumab compared with bisphosphonates in women with osteoporosis using a large real-world database.\n\nMETHODS: We conducted a retrospective cohort study using the TriNetX Global Collaborative Network. Women aged ≥ 50 years with osteoporosis who initiated romosozumab or bisphosphonates between May 2019 and May 2025 were identified. Outcomes were assessed at 90 days, 1 year, and 3 years, with sensitivity analyses using pre-index cardiac washouts.\n\nRESULTS: After 1:1 propensity score matching, 10,811 patients were included in each group. Romosozumab was not associated with increased risk of the primary composite outcome at 90 days (RR 0.778, HR 0.775; P = 0.345), 1 year (RR 0.968, HR 0.983; P = 0.812), or 3 years (RR 0.908, HR 1.139; P = 0.277). Romosozumab was associated with lower risk of MACE at 90 days (RR 0.586, HR 0.583; P < 0.001). At 3 years, MACE risk was lower in risk-based analysis (RR 0.779; P < 0.001), but the corresponding hazard ratio was not significant (HR 0.985; P = 0.630). Importantly, extended 3-year pre-index washout analyses, designed to more stringently address channeling bias, showed significantly higher hazards for MACE (HR 1.651; P < 0.001) and ischemic stroke (HR 1.768; P < 0.001) in the romosozumab group.\n\nCONCLUSIONS: In this large real-world study, romosozumab was not associated with increased risk of the composite cardiovascular endpoint compared with bisphosphonates in the main analysis. However, extended washout sensitivity analyses designed to address channeling bias revealed significantly higher hazards for MACE and ischemic stroke in the romosozumab group, suggesting that the cardiovascular safety of romosozumab requires more cautious consideration than the main analysis alone would indicate. These findings highlight the need for long-term prospective evaluation.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "neurology"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43216905",
+      "pmid": "43216905",
+      "doi": "10.1038/s41408-026-01691-9",
+      "title": "Infection outcomes after implementation of a standardized antimicrobial prophylaxis pathway for T-cell-engaging therapies.",
+      "authors": [
+        "Cai Y",
+        "Morado F",
+        "Lou M",
+        "Diaz S",
+        "Fayoumi A",
+        "Ali A",
+        "Liu L",
+        "Forrester K",
+        "Yaghmour G",
+        "Mohrbacher A",
+        "Nanda N"
+      ],
+      "journal": "Blood cancer journal",
+      "date": "2026-12-19",
+      "year": 2026,
+      "abstract": "",
+      "publication_types": [
+        "Letter"
+      ],
+      "topics": [
+        "infectious"
       ],
       "has_full_text": false,
       "full_text_url": null,
@@ -32692,8 +33417,8 @@
       "topics": [
         "endocrine"
       ],
-      "has_full_text": false,
-      "full_text_url": null,
+      "has_full_text": true,
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13887151/",
       "source": "PubMed"
     },
     {
@@ -32727,8 +33452,8 @@
       "topics": [
         "endocrine"
       ],
-      "has_full_text": false,
-      "full_text_url": null,
+      "has_full_text": true,
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13887153/",
       "source": "PubMed"
     },
     {
@@ -33005,6 +33730,62 @@
       ],
       "has_full_text": false,
       "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43217062",
+      "pmid": "43217062",
+      "doi": "10.1002/hcs2.70120",
+      "title": "Risk Prediction and Key Factor Identification in Type 2 Diabetic Nephropathy: A Mendelian Randomization and Machine Learning Approach.",
+      "authors": [
+        "Su F",
+        "Xu Y",
+        "Wang D",
+        "Gao S",
+        "Lv T",
+        "Wang Z",
+        "Wen Y",
+        "Hu H"
+      ],
+      "journal": "Health care science",
+      "date": "2026-12-18",
+      "year": 2026,
+      "abstract": "BACKGROUND: Type 2 diabetic nephropathy is a severe complication of diabetes that requires early identification and timely intervention to improve patient outcomes. However, current evidence regarding its causal risk factors and robust prediction models remains limited. In this study, we aimed to identify potential causal risk and protective factors for type 2 diabetic nephropathy using Mendelian randomization analysis and to develop a risk prediction model based on the clinical indicators of type 2 diabetes.\n\nMETHODS: A dataset of 3000 patients with type 2 diabetes mellitus was used for initial feature screening through univariate logistic regression analyses and chi-square test. Subsequently, key factors exhibiting potential causal associations with nephropathy were determined using Mendelian randomization analysis. To evaluate predictive performance and construct the optimal risk prediction model, we utilized five machine learning algorithms: random forest, gradient boosting, support vector machine, logistic regression, and k-nearest neighbor.\n\nRESULTS: Type 2 diabetic nephropathy was best predicted by random forest algorithm, which achieved an area under the receiver operating characteristic curve of 0.929 (precision: 0.87; recall: 0.86; F1 score: 0.86). According to Mendelian randomization analyses, the primary causal risk factors were hypertension and poor glycemic control. These findings suggest that blood pressure and glycemic control may represent important targets for reducing the risk of diabetic nephropathy.\n\nCONCLUSIONS: This study provides a theoretical framework for understanding the key determinants of type 2 diabetic nephropathy. The risk prediction model developed using machine learning may improve risk stratification and help early detect individuals highly at risk for this complication, thereby supporting timely clinical intervention.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "endocrine",
+        "prevention",
+        "research-methods"
+      ],
+      "has_full_text": true,
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13886262/",
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43217037",
+      "pmid": "43217037",
+      "doi": "10.1177/23297662261514843",
+      "title": "Fiber-Rich 3D-Printed Earth.",
+      "authors": [
+        "Carcassi OB",
+        "Potnis N",
+        "Bellisari K",
+        "Ben-Alon L"
+      ],
+      "journal": "3D printing and additive manufacturing",
+      "date": "2026-12-18",
+      "year": 2026,
+      "abstract": "3D-printed earth has experienced a surge in computational design research in the past decade. Printed assemblies using earth materials with little to no fiber reinforcement (similar to \"cob\"-like mixtures) have been developed mostly on-site, for both small- and large-scale components-from walls to complete structures. Continuing these developments, the addition of natural plant fibers is a critical next step for a wider lexicon of 3D-printed earth: one that is lighter, more thermally insulating for various climates, and more ductile for structures capable of working in tension. Computationally, 3D-printed earth reinforced with large ratios of plant fibers introduces fibrous behavior akin to rope, organized in a line-deposited order. This article summarizes extensive experimental research on 3D-printed earth-fiber materials using a range of agrowaste and bast fibers: from wheat straw and hemp to banana leaves and fique. The research methodology embarks on multiscale mix design \"recipe\" tests from a \"Material Kitchens\" perspective, as developed by Lola Ben-Alon at the Natural Materials Lab. A unique off-site production line is created to assess the feasibility of digital fabrication with delta 3D printers in an open manufacturing facility, analogous to agricultural production. Lastly, a tile-brick design demonstration is carried out with the use of artificial intelligence to generate custom-made printing paths from traditional motifs, and the final digital models are used to produce a large-scale demonstrator exhibited at the 2025 Venice Architecture Biennial. This work critically imagines natural building futures that engage computational design and digital fabrication, while honoring vernacular traditions and speculating on radically circular construction practices.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "research-methods"
+      ],
+      "has_full_text": true,
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13885969/",
       "source": "PubMed"
     },
     {
@@ -34149,8 +34930,8 @@
         "electrophysiology",
         "neurology"
       ],
-      "has_full_text": false,
-      "full_text_url": null,
+      "has_full_text": true,
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13887410/",
       "source": "PubMed"
     },
     {
@@ -34176,8 +34957,8 @@
       "topics": [
         "infectious"
       ],
-      "has_full_text": false,
-      "full_text_url": null,
+      "has_full_text": true,
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13887403/",
       "source": "PubMed"
     },
     {
@@ -34212,8 +34993,8 @@
       "topics": [
         "neurology"
       ],
-      "has_full_text": false,
-      "full_text_url": null,
+      "has_full_text": true,
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13887507/",
       "source": "PubMed"
     },
     {
@@ -34241,8 +35022,8 @@
       "topics": [
         "neurology"
       ],
-      "has_full_text": false,
-      "full_text_url": null,
+      "has_full_text": true,
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13887416/",
       "source": "PubMed"
     },
     {
@@ -34512,8 +35293,8 @@
       "topics": [
         "critical-care"
       ],
-      "has_full_text": false,
-      "full_text_url": null,
+      "has_full_text": true,
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13886281/",
       "source": "PubMed"
     },
     {
@@ -38742,8 +39523,8 @@
       "topics": [
         "imaging"
       ],
-      "has_full_text": false,
-      "full_text_url": null,
+      "has_full_text": true,
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13885965/",
       "source": "PubMed"
     },
     {
@@ -39594,8 +40375,8 @@
       "topics": [
         "heart-failure"
       ],
-      "has_full_text": false,
-      "full_text_url": null,
+      "has_full_text": true,
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13885977/",
       "source": "PubMed"
     },
     {
@@ -39703,8 +40484,8 @@
       "topics": [
         "nephrology"
       ],
-      "has_full_text": false,
-      "full_text_url": null,
+      "has_full_text": true,
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13885972/",
       "source": "PubMed"
     },
     {
@@ -41257,8 +42038,8 @@
         "prevention",
         "pulmonary-vascular"
       ],
-      "has_full_text": false,
-      "full_text_url": null,
+      "has_full_text": true,
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13886209/",
       "source": "PubMed"
     },
     {
@@ -41286,8 +42067,8 @@
       "topics": [
         "gastro-hepatology"
       ],
-      "has_full_text": false,
-      "full_text_url": null,
+      "has_full_text": true,
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13886140/",
       "source": "PubMed"
     },
     {
@@ -47870,6 +48651,34 @@
       "source": "PubMed"
     },
     {
+      "id": "pmid:43216930",
+      "pmid": "43216930",
+      "doi": "10.1186/s12909-026-11131-8",
+      "title": "Quality of medication management on an interprofessional training ward vs. conventional care in gastroenterology and hepatology: a 2-year cohort study.",
+      "authors": [
+        "Fleischmann D",
+        "Graf V",
+        "Schlosser-Hupf S",
+        "Tews HC",
+        "Schmid S",
+        "Müller M",
+        "Kratzer A"
+      ],
+      "journal": "BMC medical education",
+      "date": "2026-12-17",
+      "year": 2026,
+      "abstract": "BACKGROUND: Drug-related problems (DRPs) are a leading cause of preventable inpatient harm. Interprofessional training wards prepare future physicians and nurses for collaborative practice, but whether they also provide safe medication management is unknown. We therefore compared the need for clinical pharmacist interventions, as a measure of the process quality of medication management, and DRP characteristics between an interprofessional training ward and a conventional ward.\n\nMETHODS: This retrospective cohort study analyzed prospectively documented pharmacist-led medication reviews from weekly interprofessional ward rounds on 2 gastroenterology and hepatology wards of a German university hospital (June 2024 to June 2026). On the interprofessional training ward A-STAR (Ausbildungsstation Regensburg), final-year medical students and nursing trainees treat patients under supervision. The primary outcome was the rate of pharmacist interventions per prescribed drug; secondary outcomes were interventions per review and DRP characteristics according to the Anatomical Therapeutic Chemical (ATC), Pharmaceutical Care Network Europe (PCNE) and National Coordinating Council for Medication Error Reporting and Prevention (NCC MERP) classifications.\n\nRESULTS: Overall, 946 medication reviews were analyzed (interprofessional training ward, 540 reviews/351 patients; conventional ward, 406 reviews/344 patients). Age, sex, length of stay and comorbidity were comparable, and liver cirrhosis was the leading diagnosis on both wards. Although more drugs were prescribed per review on the interprofessional training ward (median [IQR], 13 [9-17] vs. 12 [8-16]; P = .006), fewer pharmacist interventions were required (11.8 vs. 15.0 per 100 prescribed drugs; adjusted incidence rate ratio [IRR], 0.80; 95% CI, 0.72-0.90; P < .001), robust to adjustment for disease severity. Drug classes affected by a DRP, DRP causes, acceptance of recommendations, problem resolution and DRP severity were similar. Only excessive treatment duration, mainly of anti-infectives, was more frequent on this ward (6.8% vs. 3.5% of causes; q = 0.03).\n\nCONCLUSIONS: Care on an interprofessional training ward was associated with fewer pharmacist interventions, indicating high process quality of medication management, and a DRP profile comparable to conventional care. Interprofessional training wards with embedded clinical pharmacists combine medication safety and high-quality care with interprofessional education; antimicrobial stewardship is a priority learning target, given the more frequent excessive treatment duration of anti-infectives.\n\nTRIAL REGISTRATION: Not applicable (retrospective observational study; approved by the Ethics Committee of the University of Regensburg, No. 26-4816-104).",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "gastro-hepatology"
+      ],
+      "has_full_text": true,
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13887454/",
+      "source": "PubMed"
+    },
+    {
       "id": "pmid:43216542",
       "pmid": "43216542",
       "doi": "10.1016/j.phymed.2026.159050",
@@ -48217,8 +49026,8 @@
       "topics": [
         "critical-care"
       ],
-      "has_full_text": false,
-      "full_text_url": null,
+      "has_full_text": true,
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13887500/",
       "source": "PubMed"
     },
     {
@@ -48249,8 +49058,8 @@
         "critical-care",
         "systematic-reviews"
       ],
-      "has_full_text": false,
-      "full_text_url": null,
+      "has_full_text": true,
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13887466/",
       "source": "PubMed"
     },
     {
@@ -284953,6 +285762,143 @@
       "source": "PubMed"
     },
     {
+      "id": "pmid:43217572",
+      "pmid": "43217572",
+      "doi": "10.1002/ccr3.74114",
+      "title": "Acute Common Hepatic Artery Thrombosis With Concurrent Acute Pancreatitis Despite Therapeutic Apixaban: A Case Report.",
+      "authors": [
+        "Khan N",
+        "Irtaza A",
+        "Israr F",
+        "Khan SY",
+        "Usman H"
+      ],
+      "journal": "Clinical case reports",
+      "date": "2026-12-01",
+      "year": 2026,
+      "abstract": "Our case highlights two rare, clinically significant events: Spontaneous hepatic artery thrombosis occurring despite chronic apixaban therapy. Evidence-based management strategies are lacking, with treatment guided by clinician's apprehension and patient-specific factors. Although heparin based anticoagulation is reasonable, further research is needed to define optimal anticoagulation approaches in such cases.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "hematology"
+      ],
+      "has_full_text": true,
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13888403/",
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43217527",
+      "pmid": "43217527",
+      "doi": "10.7759/cureus.121374",
+      "title": "Knowledge, Attitudes, and Practices Regarding Diabetic Retinopathy Screening Among Family Physicians Working in Saudi Arabia: A Cross-Sectional Study.",
+      "authors": [
+        "Alanazi BA",
+        "Aldawsari NA",
+        "Almuhaydili AO",
+        "Alangari AK",
+        "Alobidan A",
+        "Altamimi SM",
+        "Amer MG",
+        "Alsuliman MN"
+      ],
+      "journal": "Cureus",
+      "date": "2026-12-01",
+      "year": 2026,
+      "abstract": "Background Diabetic retinopathy is a common microvascular complication of diabetes and one of the leading causes of avoidable blindness. Physicians involved in the treatment of patients with diabetes can help identify risk factors, provide advice to patients, and arrange ophthalmology consultations. Objective This study's objective is to assess knowledge of diabetic retinopathy, attitudes toward ophthalmology referral, and self-reported screening and referral practices among family physicians in Saudi Arabia. Methods A cross-sectional questionnaire-based survey was conducted among 326 family physicians. The questionnaire assessed demographic information, knowledge about diabetes-related diseases of the eyes, risk factors for diabetic retinopathy, symptoms and signs, treatment options, the necessity of referring patients with different types of diabetes to an ophthalmologist, and the frequency of performing eye exams and consultations. Knowledge score was calculated out of 100 and classified into low, average, and high categories. The associations between knowledge category and various demographic characteristics were tested using a chi-square test. Results The average knowledge score was 52.1, suggesting moderate knowledge among physicians. The knowledge category was statistically significantly associated with age (χ² = 48.78; p < 0.001), nationality (χ² = 9.28; p = 0.010), and years of clinical experience (χ² = 42.23; p < 0.001), but not gender (χ² = 4.28; p = 0.118). Almost all physicians (320 (98.2%)) identified uncontrolled blood glucose levels, the presence of diabetes for a long time (299 (91.7%)), and hypertension (281 (86.2%)) as risk factors for diabetic retinopathy; however, only a third (108 (33.1%)) pointed out that pregnancy was such a risk factor. Most physicians (295 (90.5%)) believed that patients with type 2 diabetes should immediately be referred to an ophthalmologist; there was no consensus concerning type 1 diabetes. At the same time, despite the fact that most of the physicians stated that they referred all their patients with diabetes to an ophthalmologist, less than half of the respondents admitted that they performed an eye exam at least once. Conclusion Family medicine physicians in Saudi Arabia showed moderate overall knowledge, with good recognition of major risk factors and of the need for referral in type 2 diabetes, but gaps in knowledge and eye-examination practice.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "endocrine",
+        "prevention"
+      ],
+      "has_full_text": true,
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13888378/",
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43217474",
+      "pmid": "43217474",
+      "doi": "10.7759/cureus.121421",
+      "title": "Implementation of a Lean Real-Time Structured Reporting Workflow in Outpatient Vascular Ultrasound: A Blueprint for Operational Efficiency and Rapid Clinical Turnaround.",
+      "authors": [
+        "Oliveira A"
+      ],
+      "journal": "Cureus",
+      "date": "2026-12-01",
+      "year": 2026,
+      "abstract": "Diagnostic delays in outpatient vascular ultrasound frequently stem from administrative bottlenecks, manual reporting backlogs, and fragmented communication with referring physicians, potentially delaying critical interventions such as anticoagulation for deep vein thrombosis or revascularization planning. This technical report describes the design, implementation, and 12-month operational metrics of a Lean healthcare workflow integrating pre-visit insurance eligibility verification and prior authorization, dedicated in-room medical scribes, guideline-based structured reporting, and instant digital and printed report delivery in a high-volume outpatient vascular imaging center. A four-stage standardized protocol was evaluated over 12 consecutive months (December 2025 to November 2026) across a three-room outpatient vascular diagnostic facility performing an average of 600 examinations per month (approximately 7,200 examinations over the evaluation period), tracking workflow metrics, including examination duration, post-scan report generation time, and total patient length of stay, without accessing individual patient clinical data. The standardized workflow reduced total patient length of stay from a historical institutional baseline of 60-90 minutes to a maximum of 30 minutes, representing a 50% to 67% reduction. Mean examination duration was 20 minutes, while post-scan report verification, printing, and signature required only 2 to 3 minutes while the patient dressed, achieving immediate report delivery to both patients and referring physicians at discharge. Integrating real-time structured reporting with in-room nursing scribes and pre-visit prior authorization eliminates administrative and reporting bottlenecks without compromising guideline adherence, offering a reproducible operational blueprint that may streamline front-end check-in workflows, reduce clerical burden, and facilitate timely clinical communication, although downstream clinical and economic outcomes were not directly evaluated.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "hematology"
+      ],
+      "has_full_text": true,
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13888273/",
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43217340",
+      "pmid": "43217340",
+      "doi": "10.1002/fsn3.72686",
+      "title": "METS-IR as a Nutrition-Related Metabolic Marker for Mortality Risk Stratification in Adults With NAFLD.",
+      "authors": [
+        "Gu Y",
+        "Fang L",
+        "Song H",
+        "Shan X",
+        "Huang X",
+        "Yu H"
+      ],
+      "journal": "Food science & nutrition",
+      "date": "2026-12-01",
+      "year": 2026,
+      "abstract": "Nonalcoholic fatty liver disease (NAFLD) is closely associated with insulin resistance (IR) and cardiovascular mortality. Because direct IR assessment is impractical in routine settings, surrogate IR indices are widely used. We compared four IR surrogates, including TyG, METS-IR, TG/HDL-C, and HOMA-IR, for predicting all-cause and cardiovascular mortality in adults with NAFLD. Adults aged ≥ 18 years with NAFLD, defined by a United States Fatty Liver Index score ≥ 30, were identified from NHANES 2001-2018. Mortality through 2019 was determined by linkage to the National Death Index. Associations were examined using survey-weighted Cox models. Restricted cubic splines, piecewise Cox models, and competing-risk models were used to assess non-linearity and cause-specific mortality. Machine-learning models evaluated incremental predictive value using cross-validation and temporal hold-out validation. GBD 2021 comparative risk assessment data were additionally used to contextualize the population-level contributions of metabolic and behavioral risk factors to NAFLD-related deaths and disability-adjusted life years. Among 2402 adults with NAFLD, 356 all-cause deaths and 119 cardiovascular deaths occurred during a mean follow-up of approximately 98 months. In fully adjusted Cox models, continuous METS-IR was not significantly associated with all-cause mortality (HR, 1.083; 95% CI, 0.966-1.213; p = 0.171) or cardiovascular mortality (HR, 1.008; 95% CI, 0.981-1.035; p = 0.580), and its quartile trends were also non-significant. Restricted cubic splines indicated non-linearity for METS-IR for all-cause (p for non-linearity = 0.006) and cardiovascular mortality (p for non-linearity = 0.043). An exploratory two-piecewise model identified an inflection point of 40.249, although the slopes above this point were not statistically significant. Adding METS-IR to the XGBoost baseline model increased the AUROC from 0.825 to 0.836 for all-cause mortality (p = 0.004) and from 0.817 to 0.831 for cardiovascular mortality (p = 0.045); the other indices showed no statistically significant AUROC increases over the baseline model. METS-IR showed non-linear associations with mortality, although linear Cox estimates were not statistically significant. It was also the only index to yield small, statistically significant AUROC gains in exploratory machine-learning analyses. Its non-linear pattern and potential threshold require prospective and external validation before clinical use.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "gastro-hepatology"
+      ],
+      "has_full_text": true,
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13887034/",
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43217329",
+      "pmid": "43217329",
+      "doi": "10.1002/ccr3.74145",
+      "title": "Double Outlet Right Ventricle in a Neonate With Clinically Suspected Edwards Syndrome (Trisomy 18): A Case Report and Review of the Literature.",
+      "authors": [
+        "Okejomoe AO",
+        "Ishimwe MPS",
+        "Achiro K",
+        "Muhumuza A",
+        "Derrick A",
+        "Otto J",
+        "Otto KA",
+        "Adoch CO",
+        "Nteziyaremye T",
+        "Hakizimana T"
+      ],
+      "journal": "Clinical case reports",
+      "date": "2026-12-01",
+      "year": 2026,
+      "abstract": "We report a preterm neonate with clinically suspected Edwards syndrome (Trisomy 18) who presented with severe intrauterine growth restriction, persistent fetal bradycardia, polyhydramnios, and multiple dysmorphic features, including clenched hands, overlapping fingers, micrognathia, and rocker-bottom feet. Postnatal echocardiography demonstrated a double outlet right ventricle associated with a large ventricular septal defect, atrial septal defect, patent foramen ovale, and patent ductus arteriosus. Edwards's syndrome was clinically suspected from the characteristic phenotype but remained unconfirmed because cytogenetic testing was unavailable. Echocardiography confirmed double outlet right ventricle and associated cardiac abnormalities. This case illustrates the diagnostic uncertainty and management challenges encountered when complex congenital heart disease coexists with a suspected chromosomal disorder in a resource-limited setting.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "congenital",
+        "imaging"
+      ],
+      "has_full_text": true,
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13887085/",
+      "source": "PubMed"
+    },
+    {
       "id": "pmid:43214666",
       "pmid": "43214666",
       "doi": "10.1002/vro2.70057",
@@ -357564,956 +358510,6 @@
       ],
       "has_full_text": true,
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13740857/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42996991",
-      "pmid": "42996991",
-      "doi": "10.1016/j.apjon.2026.101031",
-      "title": "Building cardio-oncology nursing capacity in Asia: Current practice and future directions.",
-      "authors": [
-        "Liu X",
-        "Yang M",
-        "Reehal P",
-        "Lee GA"
-      ],
-      "journal": "Asia-Pacific journal of oncology nursing",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "Cardio-oncology has developed rapidly as cancer survival improves and cardiovascular complications related to cancer treatment receive increasing attention. In Asia, however, the development of cardio-oncology nursing remains uneven. This narrative review summarizes the available evidence on cardio-oncology services and nursing practice in Asia, with most of the published literature coming from China, Japan, and South Korea, together with reports from other Asian settings where available. Current evidence is largely derived from tertiary or specialist centers. Nursing roles, educational preparation, models of care, and nursing-sensitive outcomes are not consistently described. Reported nursing activities include cardiovascular risk assessment, symptom monitoring, patient education, treatment adherence support, care coordination, and survivorship care. Common challenges include limited specialist education, fragmented oncology and cardiology services, unequal access to specialist care, differences in nursing regulation and scope of practice, and limited nursing research from Asian settings. Based on the available regional evidence and relevant international experience, we propose competency-based and service-capacity frameworks to guide local service development and future evaluation. Initial development should focus on staff preparation and clear pathways for cardiovascular risk identification, referral, and escalation. More specialized nursing roles, including nurse-led and advanced-practice services, may be developed where workforce capacity, professional regulation, and clinical governance allow.",
-      "publication_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "topics": [
-        "cardio-oncology"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13740881/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42996828",
-      "pmid": "42996828",
-      "doi": "10.1210/jcemcr/luag344",
-      "title": "Serial metabolic profiling and liver transplantation in concurrent maple syrup urine disease and type 1 diabetes.",
-      "authors": [
-        "Wang EY",
-        "DeCherney GS",
-        "Adams MC",
-        "Stiles AR",
-        "Williams M",
-        "Matson BC"
-      ],
-      "journal": "JCEM case reports",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "Maple syrup urine disease (MSUD) and type 1 diabetes (T1D) require careful attention to dietary composition and predispose to ketoacidosis. The co-occurrence of these metabolic disorders therefore compounds these challenges. Here, we present a 29-year-old man with prenatally diagnosed MSUD and childhood-onset T1D who, despite extreme metabolic vulnerability, did well until his mid-20s, when he was admitted to the hospital 8 times for metabolic decompensation, with the latter 7 times occurring within a 12-month period. Most laboratory evaluations were suggestive of MSUD crisis rather than diabetic ketoacidosis. Ultimately, the patient underwent liver transplantation for definitive treatment of MSUD. The case illustrates the complexity of comanaging T1D with an inborn error of metabolism requiring dietary modification that challenges glycemic management.",
-      "publication_types": [
-        "Case Reports",
-        "Journal Article"
-      ],
-      "topics": [
-        "endocrine"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13740500/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42996579",
-      "pmid": "42996579",
-      "doi": "10.1210/jcemcr/luag339",
-      "title": "Delayed recognition of primary thyroid lymphoma with progressive thyroid enlargement and cardiopulmonary symptoms.",
-      "authors": [
-        "Tovar YE",
-        "Elsayed AG",
-        "Pragani M",
-        "Romanoski PT",
-        "Kaur R",
-        "Jun JY"
-      ],
-      "journal": "JCEM case reports",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "Primary thyroid lymphoma (PTL) is a rare thyroid malignancy that may present with respiratory symptoms overlapping with cardiopulmonary disease, contributing to delayed diagnosis. We report a 78-year-old woman with chronic lymphocytic thyroiditis, chronic obstructive pulmonary disease, heart failure, and prior lung cancer whose worsening dyspnea was repeatedly attributed to underlying cardiopulmonary conditions. She subsequently developed dysphonia and dysphagia with a rapidly enlarging thyroid mass requiring tracheostomy for airway protection. Prior computed tomography imaging obtained during multiple evaluations for cardiopulmonary symptoms incidentally demonstrated subtle thyroid enlargement with progressive interval growth on retrospective review. Core biopsy confirmed diffuse large B-cell lymphoma, and staging established stage IIIE disease. Given her age and comorbidities, a dose-reduced regimen of rituximab, cyclophosphamide, doxorubicin, vincristine, and prednisone was initiated. Despite treatment, her condition deteriorated rapidly, and she died shortly thereafter. This case underscores how overlapping comorbidities can obscure PTL presentation until advanced airway compromise develops. In patients with persistent respiratory symptoms despite appropriate cardiopulmonary management, careful review of prior imaging is critical because subtle thyroid enlargement may otherwise be overlooked.",
-      "publication_types": [
-        "Case Reports",
-        "Journal Article"
-      ],
-      "topics": [
-        "heart-failure",
-        "respiratory"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13740506/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42995410",
-      "pmid": "42995410",
-      "doi": "10.1111/liv.70954",
-      "title": "Radiation-Induced Liver Disease: From Mechanistic Paradigms to Systems-Level Prevention and Management.",
-      "authors": [
-        "Zhang D",
-        "Sun X",
-        "Zhang Y",
-        "Xu N",
-        "Ren Y"
-      ],
-      "journal": "Liver international : official journal of the International Association for the Study of the Liver",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "Radiation-induced liver disease (RILD) is a critical dose-limiting toxicity of abdominal tumour radiotherapy. Non-classical RILD (ncRILD)-characterized by poorly understood mechanisms, a paucity of biomarkers and limited therapeutic strategies-poses an urgent clinical challenge. Building on a systematic review of differences in clinical phenotypes, pathological processes and established mechanisms such as reactive oxygen species (ROS) overload-mediated DNA damage between classical and ncRILD, this review provides a comprehensive integration and in-depth analysis of three emerging pathogenic mechanisms: (1) m6A epigenetic modification drives innate immune dysregulation through the ALKBH5-HMGB1-STING axis (functionally validated in RILD models); (2) epidermal growth factor receptor (EGFR) emerges as a top-ranked hub protein in irradiated liver sinusoidal endothelial cells, suggesting a reversal from a protective signal to a pro-injury switch (proteomic evidence; functional validation pending); and (3) a proposed crosstalk among taurine metabolic dysregulation, ferroptosis and disulfidptosis, which may clarify the role of metabolic cell death in RILD progression (theoretical hypothesis). The review further analyzes bidirectional interactions between RILD and the liver microenvironment, tumour microenvironment and immune response and constructs an end-to-end management framework encompassing pharmacological prevention and treatment, precision radiotherapy and the three-tier prevention hierarchy, refining the existing expert-guidance-based system. It also evaluates the translational potential of METTL3 inhibitors and liver sinusoid-targeted interventions for hepatoprotection, and taurine transporter (TAUT) blockade for tumour radiosensitization. Finally, this review highlights that integrating liver-on-a-chip technology, high-throughput omics and artificial intelligence may drive a paradigm shift in RILD research from 'post-injury response' to full-spectrum precision prevention and management.",
-      "publication_types": [
-        "Journal Article",
-        "Systematic Review"
-      ],
-      "topics": [
-        "gastro-hepatology"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42995204",
-      "pmid": "42995204",
-      "doi": "10.1038/s41575-026-01282-w",
-      "title": "Publisher Correction: Conceptual framework and expert guidance on intrapancreatic fat deposition: the Melbourne consensus.",
-      "authors": [
-        "Petrov MS",
-        "Yamazaki H",
-        "Lu G",
-        "Al-Mrabeh AH",
-        "Luchini C",
-        "Dong X",
-        "Hamada T",
-        "Liu Y",
-        "Oyama H",
-        "Rospleszcz S",
-        "Chawla S",
-        "Shen Y",
-        "Cerit ET",
-        "Labayen I",
-        "Virostko J",
-        "Li T",
-        "Cadenas-Sanchez C",
-        "Alexandre-Heymann L",
-        "Albadawy R",
-        "Budimir Mršić D",
-        "Della Pepa G",
-        "Huang Z",
-        "Ko J",
-        "Li X",
-        "Priya S",
-        "Souza M",
-        "Global Intrapancreatic FaT (GIFT) Alliance"
-      ],
-      "journal": "Nature reviews. Gastroenterology & hepatology",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "",
-      "publication_types": [
-        "Published Erratum"
-      ],
-      "topics": [
-        "guidelines"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42994337",
-      "pmid": "42994337",
-      "doi": "10.1016/j.cryobiol.2026.105908",
-      "title": "Short-term whole-body cooling during fasting affects fine motor skills and modulates neuromuscular control in females: a quasi-randomized crossover trial.",
-      "authors": [
-        "Solianik R",
-        "Roelands B",
-        "Brazaitis M"
-      ],
-      "journal": "Cryobiology",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "This study aimed to determine whether 2 consecutive days with 10-min whole-body exposures to 14 °C water would attenuate the fasting-evoked decline in fine motor skills, and whether cold exposure would alter fasting-induced adaptive responses at the spinal or supraspinal level. Thirteen young females completed 2 days of fasting with two 10-min cold-water immersions (FAST-COLD), 2 days of fasting without cold exposure (FAST), 2 days of usual diet with cold exposure, and 2 days of usual diet without cold exposure (CON) in a randomized crossover design. Changes in catecholamines, fine motor skills, reflex responses (V-wave, H-wave, M-wave), involuntary muscle torque, central activation ratio (CAR), maximal voluntary contraction (MVC), and drop-jump (DJ) performance were assessed. Catecholamine concentrations and the time to complete the fine motor skills test increased only in the FAST trial, whereas test time decreased in the CON trial. Although DJ performance and MVC remained unchanged across trials, both FAST and FAST-COLD increased Vsup latency and reduced the Hmax/Mmax ratio. However, only FAST decreased CAR and Mmax amplitude. To conclude, fasting activated the sympathetic nervous system and impaired fine motor skills in females, whereas combining fasting with cold exposure may attenuate this decline. However, all interventions prevented the practice-related improvement observed in the CON trial. Cold exposure prevented fasting-induced impairments in central activation and sarcolemmal excitability, yet it did not counteract the fasting-related reductions in spinal excitability. Despite these physiological alterations, ankle MVC and jump performance remained preserved across all conditions.",
-      "publication_types": [
-        "Journal Article",
-        "Randomized Controlled Trial"
-      ],
-      "topics": [
-        "clinical-trials"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42994312",
-      "pmid": "42994312",
-      "doi": "10.1016/j.msard.2026.108033",
-      "title": "Mandatory national clinical audits as a tool to drive improvements in multiple sclerosis outcomes.",
-      "authors": [
-        "Giovannoni G",
-        "Zaratin P",
-        "Samadzadeh S",
-        "Drulovic J",
-        "Thomas L",
-        "Stross R",
-        "Helme A",
-        "Reyes S",
-        "Ziemssen T",
-        "Hobart J"
-      ],
-      "journal": "Multiple sclerosis and related disorders",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "Multiple sclerosis (MS) is a complex, time-critical neuroinflammatory condition where diagnostic delays and suboptimal treatment lead to irreversible disability. Despite an international consensus on best practices, equitable access to specialist care remains highly variable. We explore how implementing mandatory, continuous national clinical audit can potentially eradicate unwarranted clinical variation, drive systemic policy reform, secure targeted investment in specialist MS services, and create a positive feedback loop over time as services evolve. Drawing upon the highly successful models in stroke and cancer, we demonstrate how continuous, prospective data collection functions as an agent of change. We apply these mechanisms to MS care, using the internationally endorsed MS Brain Health: Time Matters policy recommendations, consensus quality standards, and their associated Quality Improvement tool as a blueprint for a potential mandatory national audit. Other recent initiatives, such as the Norwegian MS Registry, German implementation surveys and the UK MS Trust's Generating Evidence in MS Services (GEMSS) programme, provide proof of concept that standardised measurement improves operational efficiency, reduces non-elective emergency admissions, and generates robust health economic data necessary for strategic MS-related healthcare commissioning. To ensure equitable, cost-effective care and unlock funding for multidisciplinary teams, healthcare systems should be encouraged to invest in the infrastructure required for mandatory, continuous national audits of MS and other brain health conditions.",
-      "publication_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "topics": [
-        "neurology"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42994282",
-      "pmid": "42994282",
-      "doi": "10.1016/j.ejon.2026.103356",
-      "title": "Consensus-based guidelines for Clinical Nurse Specialists providing psychological support in cancer care: A modified Delphi study.",
-      "authors": [
-        "Cranstoun D",
-        "Merdian HL",
-        "Rennoldson M",
-        "Dewa R",
-        "Baliousis M"
-      ],
-      "journal": "European journal of oncology nursing : the official journal of European Oncology Nursing Society",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "PURPOSE: Psychological distress is common among people with cancer and affects quality of life, treatment engagement, and survivorship. Clinical Nurse Specialists are well placed to provide psychological support, yet no consensus-based best practice guidelines exist for the role. This study aimed to develop expert consensus best practice guidelines for Clinical Nurse Specialists providing psychological support to people with cancer.\n\nMETHODS: We conducted a modified Delphi study. A preliminary phase combined a literature review with interviews with five Clinical Psychologists working in cancer care to generate initial guideline statements. This was followed by a three-round Delphi process with 20 panellists (11 people with cancer, nine Clinical Nurse Specialists). Of these, 17, 14 and 11 completed Rounds 1, 2 and 3. Ratings were analysed using descriptive statistics and free-text responses using qualitative content analysis. Consensus was defined a priori at ≥75% and used to classify guidelines as Essential or Important.\n\nRESULTS: The panel endorsed 38 guidelines, 15 Essential and 23 Important, covering communication, assessment and care planning, individual needs, training and supervision. The research team organised them into seven domains within two broader groupings: a holistic view of the person, and mobilisation of a psychologically informed system.\n\nCONCLUSIONS: The guidelines provide a consensus-based framework to support Clinical Nurse Specialist practice, training, supervision, and service development in cancer care. They clarify the relational skills and the organisational conditions needed to deliver psychologically informed care. Further research should examine their implementation, adaptation, and sustainability across clinical contexts.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "guidelines"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42994113",
-      "pmid": "42994113",
-      "doi": "10.1016/j.jemermed.2026.09.018",
-      "title": "Spontaneous Coronary Artery Dissection: An Emergency Medicine-Focused Narrative Review.",
-      "authors": [
-        "Long B",
-        "Tannenbaum L",
-        "Sandefur BJ"
-      ],
-      "journal": "The Journal of emergency medicine",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "BACKGROUND: Spontaneous coronary artery dissection (SCAD) is a nontraumatic, noniatrogenic dissection of a coronary artery.\n\nOBJECTIVE: This narrative review provides emergency clinicians with a focused overview of the presentation, evaluation, and management of SCAD.\n\nDISCUSSION: SCAD is an underrecognized and potentially deadly disease that can result in coronary artery occlusion and acute coronary syndrome (ACS). It traditionally affects young-to-middle aged females, with increased risk in the peripartum period. Patients with SCAD most commonly present with signs and symptoms consistent with ACS, and a significant proportion of patients will have ST elevation myocardial infarction on electrocardiogram. Emergent cardiology consultation for angiography is necessary for diagnosis. Following diagnosis, a conservative approach is often followed, as most lesions heal spontaneously without intervention. Revascularization in the form of percutaneous coronary artery intervention or coronary artery bypass grafting is necessary in those with ongoing or recurrent ischemia with electrocardiogram or troponin changes, hemodynamic instability, ventricular dysrhythmias, or dissection of the left main coronary artery. Patients can have recurrence of SCAD, and noninvasive imaging modalities, such as coronary computed tomography, may be considered to diagnose recurrence.\n\nCONCLUSIONS: Emergency physicians should consider SCAD in patients presenting with ACS, particularly younger women and those without traditional cardiovascular risk factors. Early recognition and prompt consultation with cardiology to guide selection of conservative vs. revascularization strategies are essential to optimize patient outcomes.",
-      "publication_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "topics": [
-        "coronary"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42994067",
-      "pmid": "42994067",
-      "doi": "10.1016/j.injury.2026.113877",
-      "title": "Aspirin is safe and effective for prevention of deep vein thrombosis following acetabular fracture surgery.",
-      "authors": [
-        "Dinesh A",
-        "Poursalehian M",
-        "Billow D",
-        "Peirish RW",
-        "Cereijo C",
-        "Padubidri A",
-        "Patterson B",
-        "Vallier HA"
-      ],
-      "journal": "Injury",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "BACKGROUND: Patients with acetabular fractures are at significant risk for venous thromboembolism (VTE), yet the optimal chemoprophylactic agent remains undefined. Emerging evidence from elective arthroplasty and general orthopaedic trauma populations suggests that aspirin (ASA) may be a safe and effective alternative to traditional anticoagulants. The purpose of this study was to evaluate the safety and efficacy of ASA compared to other anticoagulants for deep vein thrombosis (DVT) prevention following acetabular fracture surgery.\n\nMETHODS: A retrospective cohort analysis was performed using a global, web-based health research network that provides on-demand access to de-identified, real-world data from electronic health records and claims. Adult patients (≥18 years) who underwent surgical treatment for acetabular fractures between January 2014 and December 2025 and received VTE prophylaxis within 14 days of surgery were identified. Patients were stratified into ASA (n = 1189) and other anticoagulant (n = 5478) cohorts. Propensity score matching (1:1) was performed to balance baseline characteristics, yielding 1174 patients per cohort. Rates and odds of DVT, emergency department (ED) visits, deep infection, stroke, and readmission were assessed at 14-, 30-, and 90-day postoperative intervals. Temporal trends in VTE prophylaxis utilization were also analyzed.\n\nRESULTS: Compared to other anticoagulants, ASA was associated with significantly lower odds of DVT at 14 days (1.11% vs. 2.22%; odds ratio [OR]: 0.494; 95% confidence interval [CI]: 0.253-0.967; P = 0.036), 30 days (1.45% vs. 2.73%; OR: 0.524; 95% CI: 0.290-0.950; P = 0.030), and 90 days (2.56% vs. 4.34%; OR: 0.577; 95% CI: 0.365-0.913; P = 0.018). ASA was also associated with significantly lower odds of ED visits at 90 days (OR: 0.741; 95% CI: 0.570-0.963; P = 0.024). There were no significant differences in deep infection, stroke, or readmission rates. ASA utilization increased from 7.2% in 2014-39.5% in 2025.\n\nCONCLUSIONS: ASA is safe and effective for DVT prevention following acetabular fracture surgery and is associated with fewer ED visits compared to other anticoagulants. These findings support the growing adoption of ASA as a VTE prophylactic agent in the acetabular fracture population.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "hematology",
-        "neurology"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42994001",
-      "pmid": "42994001",
-      "doi": "10.1016/j.eplepsyres.2026.107951",
-      "title": "Real-world efficacy and safety profile of sulthiame treatment in drug-resistant childhood epilepsy.",
-      "authors": [
-        "Yeniay Süt N",
-        "Yıldırım M",
-        "Tabanlı FP",
-        "Bektaş Ö",
-        "Teber S"
-      ],
-      "journal": "Epilepsy research",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "OBJECTIVE: Sulthiame (STM) is a potent carbonic anhydrase inhibitor primarily used in focal epilepsy syndromes; however, clinical data regarding its efficacy and safety in broader drug-resistant childhood epilepsy remain limited. This study aimed to evaluate the clinical efficacy, electroencephalographic response, and safety profile of STM in a cohort of pediatric patients with drug-resistant epilepsy.\n\nMETHODS: A retrospective medical chart review was conducted for patients under 18 years of age treated with STM at a tertiary pediatric neurology clinic between 2011 and 2024. Data including demographic characteristics, etiology, seizure semiology, epilepsy syndromes, treatment duration, and dosage were analyzed. Electroencephalographic (EEG) findings were assessed using EEG recordings obtained within 1-3 months after initiation of sulthiame therapy. Seizure frequency outcomes were assessed by comparing baseline seizure frequency with seizure frequency at the final available clinical follow-up.\n\nRESULTS: Sixty-one patients (55.7% female; median seizure onset: 14 months) were included. A structural etiology was identified in 50.8% of patients, and 62.3% had a well-defined epilepsy syndrome. At the final available clinical follow-up, 41% (n = 25) of patients achieved complete seizure freedom, while 16.4% (n = 10) showed a ≥ 50% reduction in seizure frequency. Conversely, 42.6% demonstrated a < 50% reduction. A higher number of previously failed anti-seizure medications (ASMs) was significantly associated with a poorer treatment response (p = 0.014). EEG improvement was observed in 44.3% of the cohort. Notably, focal seizure semiology was associated with favorable EEG outcomes, whereas combined semiology was linked to electroencephalographic worsening (p = 0.026). STM was generally well-tolerated; adverse effects were reported in only nine patients, with treatment discontinuation required in only two cases (3.2%).\n\nCONCLUSIONS: Sulthiame is an effective and well-tolerated therapeutic option for children with drug-resistant epilepsy, particularly those with focal semiology. Our findings suggest that a higher burden of prior ASM treatment negatively impacts response rates, highlighting the potential benefit of considering STM earlier in the treatment algorithm for specific pediatric populations.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "neurology"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42993999",
-      "pmid": "42993999",
-      "doi": "10.1016/j.eplepsyres.2026.107949",
-      "title": "MRgFUS for drug-resistant epilepsy: Preliminary report for prospective clinical trial.",
-      "authors": [
-        "Su YH",
-        "Chen YH",
-        "Shih YC",
-        "Chou CC",
-        "Yu HY",
-        "Chen C",
-        "Chen HH",
-        "Lee CC"
-      ],
-      "journal": "Epilepsy research",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "OBJECTIVE: To assess the safety, feasibility, and preliminary clinical outcomes of magnetic resonance-guided focused ultrasound (MRgFUS) for drug-resistant epilepsy (DRE).\n\nMETHODS: This TFDA-regulated, open-label study enrolled four adults with DRE. MRgFUS targeted the anterior nucleus of the thalamus (ANT), the centromedian nucleus (CM), the posterior corpus callosum (CC), or the hypothalamic hamartoma (HH). The primary endpoints were safety and feasibility, while secondary endpoints included seizure frequency, EEG results, and postoperative MRI findings.\n\nRESULTS: The mean age of the patients was 34.7 years and the mean SDR was 0.38. Two of the procedures were performed under local anesthesia and three under general anesthesia. No serious adverse events, permanent neurological deficit, or postoperative cognitive decline were observed. At follow-up ranging from 3 to 15 months, seizure outcomes varied. The CM-treated patient showed stable overall seizure frequency with a 42.6% reduction in focal seizures. Posterior CC lesioning reduced interhemispheric EEG synchrony and was associated with a 15.9% reduction in generalized seizures. The HH case displayed a decrease in epileptiform activity on EEG and a 55.5% reduction of gelastic seizures, despite the absence of a definitive lesion. In the ANT case, the initial procedure was discontinued prior to reaching therapeutic temperatures, and the repeat treatment under general anesthesia was associated with a 66.0% seizure reduction at final follow-up.\n\nCONCLUSIONS: MRgFUS achieved lesion formation at selected epilepsy-related targets, including the first reported applications to the posterior CC and CM for epilepsy. However, the ability to achieve therapeutic temperatures and produce a definitive lesion varied among patients and was influenced by skull characteristics of the anatomical target. Given the small, heterogeneous cohort and limited follow-up, the observed clinical outcomes should be considered preliminary. Larger studies with longer follow-up are needed to establish efficacy and optimize treatment parameters.",
-      "publication_types": [
-        "Journal Article",
-        "Clinical Trial"
-      ],
-      "topics": [
-        "clinical-trials"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42993729",
-      "pmid": "42993729",
-      "doi": "10.1080/08037051.2026.2754674",
-      "title": "Rethinking hypertension in the brain: from blood pressure control to temporal blood pressure stability-a scoping review.",
-      "authors": [
-        "Chakraborty S",
-        "Pai AR"
-      ],
-      "journal": "Blood pressure",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "BACKGROUND: Temporal blood pressure variability (BPV) may contribute to cerebrovascular injury beyond mean blood pressure (BP), yet the mechanisms linking antihypertensive treatment patterns to temporal BP instability remain incompletely understood. This scoping review synthesised evidence linking treatment instability, pharmacodynamic determinants of BP control, temporal BPV, and cerebrovascular vulnerability.\n\nMETHODS: PubMed and Embase were searched for studies evaluating antihypertensive medication adherence, pharmacodynamic persistence, BPV, and cerebrovascular outcomes. Data were charted using a standardised form and synthesised narratively according to predefined thematic domains.\n\nRESULTS: The available evidence suggests that inconsistent antihypertensive exposure and reduced pharmacodynamic persistence may contribute to increased temporal BPV. Generally BP fluctuations are associated with cerebral small vessel disease, white matter injury, vascular cognitive impairment, and other manifestations of cerebrovascular vulnerability independent of mean BP. This review investigates the relationship between treatment instability, pharmacodynamic determinants, and temporal BPV and proposes a hypothesis-generating conceptual framework to facilitate future individualised risk stratification and guide prospective investigation.\n\nCONCLUSIONS: Current evidence supports expanding hypertension management beyond achieving mean BP targets to include optimisation of temporal BP stability. Recognising treatment persistence and pharmacodynamic coverage as determinants of BP stability provides a clinically relevant framework for improving cerebrovascular protection and individualised risk assessment. These findings support consideration of temporal BP stability as a potential complementary dimension of hypertension management for preventing chronic cerebrovascular injury and vascular cognitive dysfunction.",
-      "publication_types": [
-        "Journal Article",
-        "Scoping Review"
-      ],
-      "topics": [
-        "prevention"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42993296",
-      "pmid": "42993296",
-      "doi": "10.1080/21505594.2026.2757983",
-      "title": "Functional involvement of AMPK in Lumpy skin disease virus replication and associated cellular stress responses.",
-      "authors": [
-        "Zhong L",
-        "Li C",
-        "Ren J",
-        "Tang F",
-        "Dai J",
-        "Xue F"
-      ],
-      "journal": "Virulence",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "Lumpy skin disease virus (LSDV) infection induces extensive cellular stress responses and metabolic reprogramming in host cells. However, the regulatory mechanisms linking these changes to viral replication remain unclear. In this study, MAC-T cells were used as an in vitro infection model to investigate LSDV-induced cellular stress responses and their impact on viral replication. Transcriptomic analysis revealed that LSDV infection activated pathways associated with energy stress, oxidative stress, and endoplasmic reticulum (ER) stress, suggesting disruption of cellular energy homeostasis and redox balance. Transmission electron microscopy further demonstrated mitochondrial structural damage in infected cells. Subsequent analyses showed that the ATP/AMP ratio and lactate metabolism decreased during infection, accompanied by elevated mitochondrial calcium levels and excessive reactive oxygen species accumulation. Mechanistically, LSDV infection activated the PERK-eIF2α-ATF4-CHOP and IRE1α-JNK-BECN1 pathways, indicating induction of ER stress-related signaling. Given the role of AMP-activated protein kinase (AMPK) as a central metabolic stress sensor, we further examined its function during LSDV infection. LSDV infection enhanced AMPK activation, as evidenced by increased phosphorylation of Thr172. Inhibition of energy stress, oxidative stress, or ER stress reduced AMPK phosphorylation to varying degrees, suggesting that multiple stress responses collectively contribute to AMPK activation. Furthermore, AMPK inhibition impaired LSDV replication, while downstream analysis revealed that AMPK activation promotes autophagosome formation. Collectively, these findings demonstrate that LSDV-induced cellular stress responses activate AMPK signaling to facilitate viral replication, providing new insights into host metabolic regulation and identifying AMPK as a potential antiviral target.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "infectious"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13757693/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42993057",
-      "pmid": "42993057",
-      "doi": "10.1530/ETJ-26-0314",
-      "title": "Revisiting the role of chemotherapy in advanced medullary thyroid carcinoma: a case report and review of the literature.",
-      "authors": [
-        "Trevisan M",
-        "Puxeddu G",
-        "Violati M",
-        "Lugaresi M",
-        "Moneta C",
-        "De Luca A",
-        "De Leo S",
-        "Moroni M",
-        "Fugazzola L"
-      ],
-      "journal": "European thyroid journal",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "BACKGROUND: Chemotherapy has been always considered scarcely or completely ineffective in the treatment of metastatic and progressive MTCs.\n\nCASE REPORT: We report a case of a 45-year-old man who underwent total thyroidectomy and lymphadenectomy in May 2023 for bilateral MTC with extrathyroidal extension and 2/23 metastatic lymph nodes. Germline and somatic RET genetic analyses were negative. From July 2023 to February 2024, tumour markers progressively increased and an 18F-DOPA PET/CT revealed metastases in the cervical region and mediastinal inlet. Therefore, cabozantinib was started, obtaining a partial response, but after 1 year of treatment, disease progression at the cervicomediastinal level was documented, despite dosage increase. Thus, an off-label treatment with lenvatinib was started, achieving a transient stabilization. In October 2025, a further disease progression was diagnosed. The patient started off-label chemotherapy consisting of 5-fluorouracil (5-FU) 400 mg/m2 intravenous (IV) bolus, followed by 5-FU 2,400 mg/m2 as a 48-h infusion, combined with dacarbazine 800 mg/m2 IV in 30 min, every 14 days for the first month and then every 21 days for the following months. Chemotherapy was very well tolerated. At the last visit, after 17 cycles, tumour markers returned to the normal range (CA19-9: 22.9 kU/L; CEA: 2.5 μg/L) and PET/CT scanning showed a complete response.\n\nCONCLUSION: In conclusion, this case shows that, although treatment with multikinase inhibitors is actually the first choice for advanced RET-wild-type MTCs, conventional chemotherapy can be effective at least in some patients and should always be considered, especially in case of failure of other approaches.",
-      "publication_types": [
-        "Journal Article",
-        "Case Reports",
-        "Review"
-      ],
-      "topics": [
-        "imaging"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13797920/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42993025",
-      "pmid": "42993025",
-      "doi": "10.1056/AIoa2600112",
-      "title": "Randomized Evaluation of an Autoimmune Disease Prediction Model - AURA (AUtoimmune Risk Assessment).",
-      "authors": [
-        "Barnado A",
-        "Moore RP",
-        "Domenico HJ",
-        "Grace E",
-        "Green S",
-        "Suh A",
-        "Nikolova N",
-        "Han B",
-        "McCoy AB",
-        "Byrne DW"
-      ],
-      "journal": "NEJM AI",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "BACKGROUND: No evidence-based guidance exists for triaging individuals with positive antinuclear antibody (ANA) tests for rheumatology referral. We developed and deployed an interpretable clinical prediction model to predict which individuals with incident positive ANA tests will develop systemic autoimmune disease and evaluated its effect on time to autoimmune disease diagnosis in a 2-year randomized pragmatic study.\n\nMETHODS: The model was integrated into the electronic health record (EHR) at a single academic health system. All ANA-positive individuals were randomly assigned 1:1 independently of risk scores. In the intervention group, individuals with high-risk scores were invited for expedited rheumatology evaluation. In the control group, risk scores were calculated but not acted on. All participants received standard of care and could be referred to rheumatology. Chart reviews every 6 months assessed whether patients had undergone rheumatology evaluation and received a diagnosis of autoimmune disease. The primary outcome, time from positive ANA test to diagnosis, was analyzed using a Cox proportional-hazards model. Among individuals evaluated by rheumatology within 6 months of the positive ANA, the proportion diagnosed with an autoimmune disease was compared between study groups.\n\nRESULTS: Of 2385 randomly assigned individuals, 954 were analyzed in the intervention group and 1006 in the control group after postrandomization exclusions. Individuals in the intervention group had a significantly shorter time to autoimmune disease diagnosis from the date of positive ANA (hazard ratio, 1.9; 95% confidence interval, 1.3 to 2.7; P<0.001). Among individuals diagnosed with an autoimmune disease, the median time to diagnosis was 43 days in the intervention group and 138 days in the control group. Among those evaluated by rheumatology within 6 months of a positive ANA test, 23% in the intervention group and 16% in the control group were diagnosed with an autoimmune disease (P=0.07).\n\nCONCLUSIONS: In this randomized pragmatic study, the intervention incorporating the clinical prediction model was associated with a significantly shorter time to autoimmune disease diagnosis. (Funded by the National Institutes of Health and others.).",
-      "publication_types": [
-        "Journal Article",
-        "Randomized Controlled Trial",
-        "Pragmatic Clinical Trial"
-      ],
-      "topics": [
-        "clinical-trials",
-        "rheumatology"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42993021",
-      "pmid": "42993021",
-      "doi": "10.1056/AIe2601363",
-      "title": "Design is Everything.",
-      "authors": [
-        "Hogan JW"
-      ],
-      "journal": "NEJM AI",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "AbstractThe use of risk prediction models to guide clinical decision-making is becoming more common in practice. Evaluating their effectiveness is often done after implementation and without the benefit of an experimental design. Although evaluations based on observational data can yield useful information, they are prone to multiple sources of potential bias. Randomized trials, such as the one conducted by Barnado and colleagues and published in this issue, represent the highest standard of evidence for establishing causal effects of interventions. Their study provides evidence that model-guided referral to early rheumatology evaluation can expedite the diagnosis of autoimmune disease. The study also demonstrates the feasibility of implementing trials in care settings to generate rigorous, real-world assessments of model- and AI-guided clinical workflows on patient-level end points. Using predictive models impacts patient outcomes by prompting a sequence of decisions or interventions. In the AUtoimmune Risk Assessment (AURA) study, for example, risk classification is the first step; the second step is selective referral for expedited rheumatology evaluation. Generating an earlier diagnosis depends on whether the model is flagging the right patients for early referral, and whether early referral itself yields more diagnoses. Building on the contribution of Barnado and colleagues, this Editorial describes a design that can isolate the separate effects of each sequential step of the overall intervention. More generally, it highlights the fundamental importance of trial design for understanding not just whether a model-guided intervention works, but also how.",
-      "publication_types": [
-        "Editorial",
-        "Comment"
-      ],
-      "topics": [
-        "rheumatology"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42992985",
-      "pmid": "42992985",
-      "doi": "10.1080/20565623.2026.2757077",
-      "title": "Obstetric pharmacometabolomics.",
-      "authors": [
-        "Eke AC"
-      ],
-      "journal": "Future science OA",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "INTRODUCTION: Pregnancy-related physiologic and metabolic changes influence drug exposure and response. Yet therapeutic decisions often lack individualized biologic guidance. Obstetric pharmacometabolomics uses endogenous metabolic signatures to investigate and potentially predict and monitor drug response in pregnancy.\n\nAREAS COVERED: PubMed/MEDLINE and Google Scholar were searched from inception through October 12, 2026, using terms related to metabolomics, pharmacometabolomics, medication exposure, treatment response, maternal-placental-fetal metabolism, pharmacokinetics, pharmacodynamics, and obstetric medications. Human pregnancy studies, longitudinal investigations, drug-perturbation experiments, and mechanistic preclinical studies were prioritized. This review examines pregnancy-specific metabolic adaptations, analytical approaches, and potential applications involving aspirin, antihypertensives, antidiabetic therapies, antiretrovirals, antimicrobials, corticosteroids, and psychiatric medications. It also considers pharmacometabolic approaches to preeclampsia, gestational diabetes mellitus, preterm birth, fetal growth disorders, obesity, and HIV-associated pregnancy.\n\nEXPERT OPINION: Obstetric pharmacometabolomics offers a promising framework for individualized therapeutics, but clinical implementation requires longitudinal studies, standardized biospecimen collection, rigorous exposure assessment, validated biomarkers, and diverse populations. Integration with pharmacogenomics, pharmacomicrobiomics, pharmacoproteomics, and model-informed drug development can improve therapeutic precision, provided that clinical utility is demonstrated.",
-      "publication_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "topics": [
-        "endocrine"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42992718",
-      "pmid": "42992718",
-      "doi": "10.1080/07853890.2026.2754577",
-      "title": "Cervicovaginal microbiome modulates HPV genotype-specific clearance/persistence: role of bacterial dysbiosis in cervical carcinogenesis.",
-      "authors": [
-        "Zhang J",
-        "Ji M",
-        "Lv N",
-        "Zhou Y"
-      ],
-      "journal": "Annals of medicine",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "OBJECTIVES: This study focuses on the distinct epidemiological features of high-risk human papillomavirus (hrHPV) genotypes in Asian populations: HPV52/56/58 show uniquely high prevalence and strong correlation with cervical intraepithelial neoplasia, but their detection rates drop sharply in invasive cervical cancer, a pattern clearly different from the persistent dominance of HPV16/18 throughout malignant progression.\n\nMETHODS: To further elucidate the potential host-microbe interactions underlying these epidemiological observations, we integrated a 16S rRNA-sequenced cross-sectional discovery cohort and an independent longitudinal validation cohort from a Chinese population, with strict experimental quality control throughout the workflow.\n\nRESULT: The preliminary analytical results demonstrate that a Lactobacillus-dominant cervicovaginal microbiome (CVM) is significantly and positively associated with HPV viral clearance, while enriched abundance of Gardnerella, Saccharofermentans and Atopobium exhibits a robust correlation with persistent HPV52/56/58 infection. Three undercharacterized microbial taxa-Chryseobacterium, Sphingobacterium and Enhydrobacter are closely linked to sustained HPV16/18 prevalence across advanced disease stages, and show negative correlation with the above obligate anaerobes, which aligns with the sharp decline of HPV52/56/58 in tumor tissues. A hormone-linked Chryseobacterium enrichment were also identified, a taxon with previously reported progesterone-degrading functional properties.\n\nCONCLUSION: While further longitudinal studies are required to establish causal relationships, our results indicate that CVM dysbiosis may modulate the natural history of these high-burden HPV genotypes, and provide a foundational rationale for subsequent development of genotype-specific, microbiota-targeted cervical disease intervention strategies.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "infectious"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13757928/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42992678",
-      "pmid": "42992678",
-      "doi": "10.1152/ajpcell.90222.2026",
-      "title": "Right heart remodeling in Sugen/hypoxia rat model of severe pulmonary hypertension.",
-      "authors": [
-        "Olejnickova V",
-        "Kvasilova A",
-        "Naidu P",
-        "Perera N",
-        "Gregorovicova M",
-        "Bartos M",
-        "Miklovic M",
-        "Melenovský V",
-        "Talacko P",
-        "Papoušek F",
-        "Hrdlička J",
-        "Eckhardt A",
-        "Kolar F",
-        "Sedmera D"
-      ],
-      "journal": "American journal of physiology. Cell physiology",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "Pulmonary hypertension (PH) directly impacts the right heart through pressure overload. Unlike well-characterized remodeling of the left ventricle in systemic hypertension, PH-induced changes in the right heart are less understood. Here, we investigate chamber-specific alterations in the right atrium (RA) and right ventricle (RV) in a rat model of PH. PH was induced in 6-wk-old male Wistar rats using Sugen/hypoxia (SuHx) treatment. Right heart pressure overload was confirmed by catheterization. Cardiac remodeling was characterized using confocal microscopy, micro-CT, optical mapping, and proteomic mass spectrometry. The increase in right-heart mass was predominantly attributable to cardiomyocyte hypertrophy, with concomitant extracellular-matrix remodeling. Hypertrophy was associated with significantly elevated right heart pressures after SuHx treatment, further progressing during the subsequent normoxia. At the end of the PH protocol, electrophysiological analysis showed significant prolongation of the action potential in both the RA and RV. Proteomic analysis revealed pronounced alterations in the RV, with substantial overlap with the RA and LV, and more upregulated than downregulated proteins. GO analysis indicated increased expression of sarcomeric and fibrillar proteins and reduced expression of proteins related to oxidative energy production. In conclusion, myocardial remodeling in PH is based on cardiomyocyte hypertrophy rather than cell proliferation. Electrophysiological changes, along with increased pressure in the right atrium might contribute to phenotype progression. Changes in the proteome show commonalities and differences in RA and RV pressure-induced pathways that warrant therapeutic exploration.NEW & NOTEWORTHY In a Sugen-hypoxia rat model of severe pulmonary hypertension, right-sided pressure overload manifests as prolonged action potentials and decreased anisotropy of impulse propagation. At the cell level, the increase in myocardial mass is predominantly associated with cardiomyocyte hypertrophy, with no evidence for a substantial contribution of cardiomyocyte proliferation. Proteomic analysis confirmed not only the obvious and expected metabolic adaptations but also suggested novel pathways converging on the cellular cytoskeleton and cell-substrate junctions.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "pulmonary-vascular"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42992649",
-      "pmid": "42992649",
-      "doi": "10.1152/ajpheart.90243.2026",
-      "title": "GCN5L1 depletion promotes left ventricular fibrosis in failing hearts via upregulation of RAB7A.",
-      "authors": [
-        "Sharifi-Sanjani M",
-        "Zhang M",
-        "Thapa D",
-        "Stoner MW",
-        "Bugga P",
-        "Manning JR",
-        "Mushala BAS",
-        "Bhattarai N",
-        "Scott I"
-      ],
-      "journal": "American journal of physiology. Heart and circulatory physiology",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "Pathologic cardiac fibrosis is one of the key determinants of adverse remodeling and progression to heart failure. Although GCN5-like 1 (GCN5L1) is documented to regulate cardiac metabolic homeostasis, its role in myocardial remodeling and fibrosis is unknown. In a murine transverse aortic constriction (TAC) pressure overload model, GCN5L1 protein abundance was significantly reduced in the left ventricular (LV) tissues from wild-type (WT) mice. This finding was concurrent with increased collagen 1α1 expression in the same tissues. Interestingly, LVs from cardiomyocyte-specific GCN5L1 knockout (GCN5L1 cKO) mice showed exacerbated TAC-induced collagen 1α1 expression among profibrotic genes identified by bulk RNA sequencing, when compared with corresponding WT mice. These findings are consistent with our previous report of increased fibrotic tissue and decreased fractional shortening (a marker of contractile function) in GCN5L1 cKO mice under TAC stress. Consistently, analysis of human hearts with heart failure with reduced ejection fraction demonstrated reduced GCN5L1 expression accompanied by increased collagen 1α1, revealing a conserved inverse relationship. In vitro, we further demonstrate that conditioned media collected from GCN5L1-depleted AC16 human ventricular cardiomyocyte-like cells induced upregulation of collagen 1α1 expression in human cardiac fibroblasts. Proteomic profiling of WT and GCN5L1 cKO cardiac tissues aligned with our in vitro findings in WT and GCN5L1 knockout mouse embryonic fibroblasts, revealing increased expression of lysosomal, endolysosomal, and autophagy markers (including RAB7A) in response to GCN5L1 deficiency. In vivo, RAB7A protein was increased following TAC, which was exacerbated in GCN5L1-deficient hearts under the same conditions. Furthermore, in human ventricular fibroblasts, transforming growth factor-β1 (TGF-β1) stimulated RAB7A and collagen 1α1 expression. Importantly, RAB7A knockdown attenuated TGF-β1-induced collagen 1α1, whereas GCN5L1 knockdown altered expression of fibrosis-related markers and increased RAB7A without directly altering collagen 1α1 expression. Collectively, these findings identify GCN5L1 as a negative regulator of pressure overload-induced cardiac fibrosis, and implicate a GCN5L1-RAB7A axis linking lysosomal pathways to collagen deposition in ventricular remodeling. These findings highlight a potential therapeutic target to attenuate LV fibrosis.NEW & NOTEWORTHY GCN5L1 is reduced in pressure-overloaded mouse hearts and human HFrEF, inversely correlating with collagen 1α1 abundance. Cardiomyocyte-specific GCN5L1 deletion exacerbates TAC-induced fibrotic gene expression. GCN5L1-deficient cardiomyocytes promote fibroblast collagen production via paracrine signaling. Proteomic and functional analyses identify increased Rab7a and lysosomal/autophagy pathways in heart failure. Rab7a mediates TGF-β1-induced collagen expression, and its knockdown attenuates fibrosis, defining a GCN5L1-Rab7a axis regulating cardiac fibrosis.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "heart-failure"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42992647",
-      "pmid": "42992647",
-      "doi": "10.1152/ajpcell.90144.2026",
-      "title": "Direct patch-clamp recording reveals TRPML2-dependent cation conductance across pathogen-containing vacuole membranes.",
-      "authors": [
-        "Wang HT",
-        "Fu CH",
-        "Ko D",
-        "Yao CY",
-        "Tsai YH",
-        "Chang SJ",
-        "Chen CC"
-      ],
-      "journal": "American journal of physiology. Cell physiology",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "Transient receptor potential mucolipin 2 (TRPML2), a cation channel encoded by MCOLN2 and localized to endolysosomal compartments, has been implicated in restricting Salmonella enterica replication through regulation of the Salmonella-containing vacuole (SCV). However, direct electrophysiological evidence of TRPML2 activity on the SCV membrane has been lacking. Using S. enterica serovar Typhi as a model, we optimized infection and patch-clamp conditions to directly access SCVs in infected THP-1 cells and record vacuolar ion currents. SCVs from wild-type cells exhibited robust inward currents at negative potentials that were reduced in TRPML2-knockout (KO) cells and enhanced by TRPML2 agonists. Under Mg2+-permeant conditions, SCVs displayed TRPML2-dependent Mg2+ conductance, supporting a role for TRPML2 in regulating Mg2+ availability during S. Typhi infection. Ca2+-permeant recordings further showed agonist-responsive inward currents on SCVs, indicating that SCV-localized TRPML2 retains broader divalent-cation conductance. Basal currents were also better maintained on SCVs than on bacteria-negative vacuoles isolated from uninfected bystander cells within the same cultures. PI3P reduced current rundown, suggesting that the phosphoinositide environment of SCVs may help sustain TRPML2 activity. Together, these findings provide the first direct electrophysiological characterization of a pathogen-containing vacuole and establish a tractable platform for investigating host ion-channel function at the host-pathogen interface.NEW & NOTEWORTHY We establish direct patch-clamp recording of pathogen-containing vacuoles and identify endogenous transient receptor potential mucolipin 2 (TRPML2)-dependent ion conductance across the vacuolar membrane. TRPML2 supports both Mg2+- and Ca2+-permeant currents, whereas the Salmonella-containing vacuole environment supports greater current stability than bacteria-negative vacuoles. These findings extend organelle electrophysiology to a pathogen-remodeled intracellular compartment and provide direct functional access to host ion-channel activity at the host-pathogen interface.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "electrophysiology"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42992574",
-      "pmid": "42992574",
-      "doi": "10.3892/ijmm.2026.6041",
-      "title": "Emodin ameliorates diabetic cardiomyopathy by regulating mitochondrial dynamics of fission and fusion and ferroptosis through the AHR‑Nrf2 pathway.",
-      "authors": [
-        "Yu X",
-        "Lou H",
-        "Zhou J",
-        "Lin H",
-        "Yang J",
-        "Chi J"
-      ],
-      "journal": "International journal of molecular medicine",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "Emodin, a natural anthraquinone with known antioxidant properties, has not been fully investigated in diabetic cardiomyopathy (DCM), a condition marked by oxidative stress, ferroptosis and metabolic disturbance, and lacking specific therapies. A DCM model was induced by streptozotocin and a high‑fat diet. Cardiac function after emodin treatment was assessed via echocardiography, while myocardial injury, fibrosis and myocardial iron concentration were evaluated histologically. Mitochondrial fission‑fusion dynamics were examined using transmission electron microscopy and confocal imaging. In vitro functional rescue experiments using Ferrostatin‑1 and aryl hydrocarbon receptor (AHR) knockdown via small interfering RNA or AAV9 was performed to determine its role in emodin‑regulated ferroptosis, lipid peroxidation, mitochondrial dynamics and Nrf2 signaling. Emodin improved left ventricular systolic function, attenuated metabolic disorders, reduced myocardial iron concentration and fibrosis, and suppressed excessive mitochondrial fission and lipid peroxidation in DCM mice. These effects were largely reversed by AHR knockdown. Mechanistically, emodin promoted Nrf2 nuclear translocation and upregulated antioxidant molecules, while AHR silencing abrogated these protective effects, thereby exacerbating ferroptosis and mitochondrial dynamic imbalance. In conclusion, emodin protects against high glucose‑induced cardiac injury and improves mitochondrial function by limiting ferroptosis and restoring mitochondrial fission‑fusion homeostasis, effects that are mediated through the AHR‑Nrf2 pathway. These findings suggest emodin and the AHR‑Nrf2 axis as potential therapeutic targets for DCM.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "heart-failure",
-        "imaging"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13766670/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42992566",
-      "pmid": "42992566",
-      "doi": "10.3892/mmr.2026.14058",
-      "title": "Elabela in pregnancy: Physiology, associated disorders and translational perspectives (Review).",
-      "authors": [
-        "Xie Y",
-        "Yang S",
-        "Meng C",
-        "Chen X",
-        "Long H",
-        "Wu H",
-        "Wang T"
-      ],
-      "journal": "Molecular medicine reports",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "Elabela (ELA) has emerged as a critical regulator of reproductive success, signaling through the cognate apelin receptor (APJ) (encoded by the APLNR gene) to orchestrate embryonic development and placental function. The present narrative review summarizes evidence spanning from molecular mechanisms to clinical phenotypes, evaluating the role of ELA in both physiological pregnancy and major complications, including preeclampsia, fetal growth restriction and gestational diabetes, as well as emerging associations with placental disorders and early pregnancy loss. The present review addresses three key challenges: i) The receptor paradox in APJ‑low or APJ‑negative contexts; ii) inconsistencies among clinical ELA measurements; and iii) the need to distinguish direct ELA evidence from inference drawn from apelin studies. Current findings position ELA as a candidate biomarker and experimental therapeutic target; however, its clinical utility remains unproven due to pre‑analytical variability across sample types (plasma vs. serum), inconsistencies between detection platforms (ELISA vs. immunohistochemistry), and biological heterogeneity across specific disease subtypes (such as preeclampsia and heart failure). Future work should focus on defining receptor‑ and isoform‑specific signaling, standardizing ELA measurement and establishing pharmacokinetics, dose‑response relationships, delivery strategies and maternal‑fetal safety.",
-      "publication_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "topics": [
-        "endocrine",
-        "heart-failure"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13771514/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42992565",
-      "pmid": "42992565",
-      "doi": "10.3892/ijmm.2026.6035",
-      "title": "Roles of TRIM proteins in cardiovascular diseases: From pathogenesis to therapeutic targeting (Review).",
-      "authors": [
-        "Wang F",
-        "Xing Z",
-        "Gao Y",
-        "Gai Y"
-      ],
-      "journal": "International journal of molecular medicine",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "Cardiovascular diseases are driven by sustained mechanical stress, metabolic derangement, inflammation and oxidative injury, which progressively disrupt cellular homeostasis within the heart and vasculature. Although current therapeutic strategies have substantially improved clinical outcomes, most interventions primarily target downstream pathological manifestations rather than upstream regulatory mechanisms that determine stress adaptation and tissue remodeling. Tripartite motif (TRIM) proteins constitute a large family of E3 ubiquitin ligases characterized by a highly conserved RBCC domain architecture and diversified C‑terminal regions. By catalyzing distinct ubiquitin chain topologies and functioning as molecular scaffolds, TRIM proteins broadly regulate protein turnover, inflammatory signaling, metabolic adaptation and cell fate determination. Emerging evidence identifies TRIM proteins as context‑dependent regulators whose biological effects are shaped by cell type, disease stage and microenvironmental conditions. Multiple TRIM family members have been linked to a wide spectrum of cardiovascular diseases, including atherosclerosis, vascular calcification, myocardial infarction, cardiac hypertrophy and metabolic cardiomyopathy. At the cellular level, TRIM proteins influence disease initiation and progression by modulating endothelial dysfunction, vascular smooth muscle cell phenotypic remodeling, cardiomyocyte survival and metabolic homeostasis, fibroblast activation and immune‑inflammatory responses. The present review summarized the biochemical characteristics and cell‑specific functions of TRIM proteins and delineates their mechanistic roles in cardiovascular pathogenesis. In addition, it discussed their emerging potential as diagnostic biomarkers and therapeutic targets, highlighting both translational opportunities and context‑dependent challenges.",
-      "publication_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "topics": [
-        "heart-failure"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13747186/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42992558",
-      "pmid": "42992558",
-      "doi": "10.3892/ijmm.2026.6040",
-      "title": "Macrophage polarization reprogramming by resveratrol: A novel mechanism for protecting the intestinal mucosal barrier in sepsis (Review).",
-      "authors": [
-        "Tan Y",
-        "Xia J",
-        "Qian CY",
-        "Su MX",
-        "Gao SJ",
-        "Zhu YL",
-        "Yang XY",
-        "Zhang W",
-        "Liu MW"
-      ],
-      "journal": "International journal of molecular medicine",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "Sepsis is characterized by a life‑threatening organ dysfunction caused by a dysregulated host response to infection. A key clinical feature of sepsis is disruption of the intestinal mucosal barrier, which not only increases intestinal permeability but also facilitates the translocation of bacteria and toxins, thereby exacerbating systemic inflammatory responses. M1/M2 macrophage polarization imbalance as an important contributor to sepsis‑induced intestinal mucosal injury. M1 macrophages promote tissue damage primarily through proinflammatory mechanisms during sepsis, whereas M2 macrophages contribute to tissue repair and inflammation resolution through anti‑inflammatory responses. However, dysregulated M1/M2 macrophage polarization during sepsis may aggravate intestinal inflammation and impair barrier function. Resveratrol, a natural plant compound, has demonstrated anti‑inflammatory, antioxidant and immunomodulatory properties and has been reported to alleviate various pathological conditions, including sepsis‑induced intestinal mucosal barrier dysfunction. Resveratrol may mitigate the inflammatory environment in sepsis and promote intestinal mucosal barrier repair through modulation of macrophage polarization. However, most current evidence is derived from experimental studies and further investigation is required to clarify its clinical applicability. The present review aimed to comprehensively examine the mechanisms underlying sepsis‑induced intestinal mucosal barrier damage and its association with M1/M2 macrophage polarization and to explore the potential role of resveratrol in regulating macrophage polarization and alleviating sepsis‑associated intestinal injury. By synthesizing current research, the present review identified critical gaps in knowledge and discusses future directions for understanding the role of resveratrol‑mediated immunomodulation in sepsis‑associated intestinal barrier dysfunction.",
-      "publication_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "topics": [
-        "critical-care",
-        "infectious"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13766671/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42992556",
-      "pmid": "42992556",
-      "doi": "10.3892/ijmm.2026.6037",
-      "title": "Fatty acid‑binding proteins at the inflammation‑cancer interface: Isoform‑specific metabolic‑immune mechanisms and therapeutic implications (Review).",
-      "authors": [
-        "Hah YS",
-        "Ju YT",
-        "Lee SJ",
-        "Hwang J",
-        "Kwag SJ"
-      ],
-      "journal": "International journal of molecular medicine",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "Fatty acid‑binding proteins (FABPs) comprise ten mammalian isoforms (FABP1‑FABP9 and FABP12), each a small intracellular lipid chaperone traditionally viewed as a mediator of fatty acid uptake, trafficking and metabolic partitioning. Evidence from metabolic disease, immunology and oncology indicates that selected FABP isoforms also regulate inflammatory signaling, immune‑cell metabolism and tumor‑stromal crosstalk. Prior reviews have mainly emphasized single isoforms of FABPs or single disease categories. The present narrative review organized FABP biology as a context‑specific evidence map across the inflammation‑cancer interface, in which each principal claim is reported together with the experimental system, with the outcome and limits of extrapolation described. The main mechanistic focus was FABP4, FABP5 and FABP7. The structural determinants of isoform specificity, ligand routing to nuclear receptors and the non‑classical secretion of FABP4 as a circulating adipokine were summarized. The evidence supports a model in which FABPs may contribute to, rather than fully explain, the progression from metabolic stress to chronic low‑grade inflammation, premalignant remodeling and the establishment of the tumor microenvironment. In the present model, FABP4 links adipocytes, macrophages, endothelial cells and tumor cells through fatty acid shuttling and inflammasome/cytokine signaling; FABP5 connects retinoic acid and peroxisome proliferator‑activated receptor β/δ signaling with tumor‑cell growth and T helper/regulatory T‑cell balance; and FABP7 regulates neural‑lineage tumor plasticity through ligand‑dependent retinoid X receptor α signaling. In addition, translational evidence was stratified into clinically observed biomarkers, preclinical therapeutic targets and conceptual future technologies. Particular attention was paid to biomarker confounding by obesity, diabetes, age and sex, and to the therapeutic paradox in which FABP5 inhibition may suppress T helper 17 cell‑driven inflammation while enhancing regulatory T‑cell‑mediated immunosuppression in cancer. This synthesis provides a restrained conceptual framework for stage‑, isoform‑ and cell‑type‑specific FABP research.",
-      "publication_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "topics": [
-        "endocrine"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13747185/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42992552",
-      "pmid": "42992552",
-      "doi": "10.3892/ijmm.2026.6044",
-      "title": "MEX3B leads to aberrant expression of VCAN, aggravating the thoracic aortic dissection by contributing to the phenotype transformation of VSMCs.",
-      "authors": [
-        "Hong J",
-        "Xu B",
-        "Wang S",
-        "He F"
-      ],
-      "journal": "International journal of molecular medicine",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "Thoracic aortic dissection (TAD) is a lethal condition due to the risk of aortic rupture and malperfusion of arterial branches. Currently, effective treatments are unavailable due to the unclear pathogenic mechanisms; therefore, it is essential to explore the underlying mechanisms of TAD to find novel therapeutic targets. The present study aimed to explore the effects of Mex3 RNA‑binding family member B (MEX3B) on TAD pathogenesis. A murine model of TAD was established with β‑aminopropionitrile monofumarate and angiotensin II. Hematoxylin and eosin and elastic Van Gieson staining were performed to assess the TAD formation and fragmentation of elastic fibers. Echocardiography was applied to measure the diameter of thoracic aorta. RT‑qPCR, western blot, and immunohistochemistry were employed to detect the expression of phenotypic transformation markers of vascular smooth muscle cells (VSMCs). mRNA sequencing was performed to further explore the downstream factors of MEX3B. MEX3B was upregulated following TAD induction. Knockdown of MEX3B alleviated TAD formation, as evidenced by decreased diameter and hematomas of thoracic aorta, as well as the enhanced integrity of the aortic structure and decreased thrombi in the false lumens. Loss of MEX3B mitigated the TAD‑induced depletion and fragmentation of elastic fibers. In vitro, small interfering RNA pool‑mediated MEX3B downregulation triggered VSMC switching from a synthetic towards a contractile phenotype. High‑throughput transcriptomics demonstrated that the MEX3B knockdown reduced the expression of versican (VCAN). MEX3B potentiated VCAN mRNA stability by binding to its 3'untranslated region. VCAN downregulation induced a contractile phenotype of VSMCs. In conclusion, the loss of MEX3B protected against TAD, potentially via its contribution to VSMC phenotype switching, which may be associated with the downregulation of VCAN. The present study preliminarily demonstrated the function and mechanism of MEX3B in TAD. These findings provide a theoretical basis for understanding TAD pathogenesis.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "imaging"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13766676/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42992530",
-      "pmid": "42992530",
-      "doi": "10.1080/22221751.2026.2761170",
-      "title": "Development of an accurate CRISPR/Cas13 diagnostic system for Wuchereria bancrofti.",
-      "authors": [
-        "MacGregor SR",
-        "Bradbury RS",
-        "Jones MK",
-        "Seeler A",
-        "Mayfield HJ",
-        "Graves PM",
-        "Rigby L",
-        "Hedtke SM",
-        "Colella V",
-        "Martine BM",
-        "Bi Y",
-        "Thomsen R",
-        "Viali S",
-        "Lau CL",
-        "You H"
-      ],
-      "journal": "Emerging microbes & infections",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "Disease surveillance is critical for WHO's Global Programme to Eliminate Lymphatic Filariasis (LF), but current field-ready diagnostics exhibit insufficient sensitivity and/or specificity in low-endemic settings. We aim to develop an ultra-sensitive and field-friendly CRISPR/Cas13-based SHERLOCK (Specific High-sensitivity Enzymatic Reporter unLOCKing) tool for point-of-care detection of Wuchereria bancrofti infection. The SHERLOCK assay, combining recombinase polymerase amplification (RPA) with CRISPR/Cas13a detection, was performed in two-step and one-pot formats, with sensitivity compared to qPCR (the emerging gold standard). The W. bancrofti SHERLOCK assays achieved a detection limit of 0.1 fg/μL gBlock DNA and showed no cross-reaction with five other filarial species. Assays were validated using 149 pooled mosquito and 185 human blood samples from Samoa, which were previously tested for LF antigen using WHO-recommended Filariasis Test Strips (FTS) and microscopically examined for microfilariae (Mf). For both mosquito and human samples, the two-step SHERLOCK assay reached 100% sensitivity and specificity, while one-pot SHERLOCK showed 94.0-96.4% sensitivity and 100% specificity. To improve the field deployability of the assay, we also used lyophilized one-pot SHERLOCK master mix and assessed its thermostability after storage at 25, 4, and -20°C. The lyophilized one-pot SHERLOCK mix maintained a detection limit of 10 fg/μL W. bancrofti gBlock after 10 days at 25°C, indicating reduced reliance on cold-chain for reagent storage and transport. However, when testing human blood samples with lyophilized SHERLOCK, reduced sensitivity (59.7%) was observed. This CRISPR-based platform offers a promising field-ready next-generation approach to LF diagnostics, potentially addressing current limitations, enhancing surveillance, and elimination efforts.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "infectious"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13772064/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42992479",
-      "pmid": "42992479",
-      "doi": "10.1097/MEG.0000000000003287",
-      "title": "Therapeutic plasma exchange improves survival in alcohol-related acute-on-chronic liver failure: a randomized controlled trial.",
-      "authors": [
-        "Sareen M",
-        "Sharma PN",
-        "Maharshi S",
-        "Sharma KK",
-        "Tak V",
-        "Nijhawan S",
-        "Pokharna R",
-        "Sharma SS",
-        "Singh G",
-        "Malhotra V"
-      ],
-      "journal": "European journal of gastroenterology & hepatology",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "OBJECTIVES: Acute-on-chronic liver failure (ACLF) is associated with high short-term mortality and limited therapeutic options. Therapeutic plasma exchange (PLEX) may improve outcomes by removing inflammatory mediators, but randomized evidence in ACLF is limited. This study evaluated the efficacy of PLEX in alcohol-related ACLF (A-ACLF).\n\nMETHODS: In this randomized controlled trial, 100 patients with A-ACLF were randomized (1 : 1) to PLEX plus standard medical therapy (SMT) or SMT alone. PLEX was performed for up to three sessions. Coprimary outcomes were in-hospital mortality and 30-day survival. Secondary outcomes included hospital stay, ventilator requirement, and longitudinal changes in disease severity scores and laboratory parameters.\n\nRESULTS: All 100 patients (PLEX n = 50; SMT n = 50) completed follow-up. In-hospital mortality was lower with PLEX [24 vs. 52%; P = 0.007], with an absolute risk reduction of 28% (number needed to treat: 3.6). Thirty-day survival was higher with PLEX (72 vs. 36%; P < 0.001), with an adjusted hazard ratio for mortality of 0.43 (P = 0.003). Significant improvements were observed in the model for end-stage liver disease sodium, Asian Pacific Association for the Study of the Liver ACLF Research Consortium, and Child-Turcotte-Pugh scores, and in international normalized ratio, creatinine, lactate, ammonia, and von Willebrand factor (all P < 0.001 for interaction). Hospital stay was shorter with PLEX (19 vs. 24 days; P = 0.023). No major PLEX-related adverse events were observed.\n\nCONCLUSION: PLEX improves short-term survival and disease severity in A-ACLF and may be a valuable therapeutic option where transplantation is limited.",
-      "publication_types": [
-        "Journal Article",
-        "Randomized Controlled Trial"
-      ],
-      "topics": [
-        "clinical-trials",
-        "gastro-hepatology"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42992345",
-      "pmid": "42992345",
-      "doi": "10.1055/a-2846-3245",
-      "title": "Contemporary Diagnosis of Heart Failure: Integrating Traditional Tools and Emerging Biomarkers.",
-      "authors": [
-        "Kaur J",
-        "Staroselsky M",
-        "Berman L",
-        "Kelschenbach K",
-        "Oprysko C",
-        "Materia A",
-        "Makaryus AN",
-        "Zeltser R"
-      ],
-      "journal": "The International journal of angiology : official publication of the International College of Angiology, Inc",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "Heart failure (HF) is a diverse clinical syndrome resulting from structural or functional cardiac abnormalities, leading to impaired cardiac output and increased filling pressures. Early and accurate diagnosis is crucial to guide therapy, improve prognosis, and reduce morbidity and mortality. This review outlines a contemporary stepwise diagnostic framework that reflects a real-world approach, integrating clinical evaluation, laboratory testing, imaging, and hemodynamic assessment. Particular emphasis is placed on biomarkers, including B-type natriuretic peptide (BNP) and N-terminal proBNP (NT-proBNP), and echocardiography, which remain the backbone of HF diagnosis, while advanced imaging, genetic testing, and cardiopulmonary exercise testing are used to resolve diagnostic uncertainty in select complex cases. Rather than treating HF as a single entity, this review highlights specific etiologies, including ischemic, genetic, inflammatory, infiltrative, endocrine, and arrhythmogenic causes, and their specific diagnostic considerations. Novel biomarkers, implanted pressure monitoring, and artificial intelligence are examples of emerging techniques that are beginning to complement traditional testing and offer opportunities for early detection, individualized treatment, and preventive measures. By combining traditional and innovative diagnostic tools, clinicians can identify HF promptly, tailor therapy to underlying causes, and ultimately improve patient outcomes and quality of life.",
-      "publication_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "topics": [
-        "heart-failure",
-        "imaging"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13739446/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42992337",
-      "pmid": "42992337",
-      "doi": "10.1055/a-2830-0203",
-      "title": "Heart Transplantation: A Review of Evolution, Current Status, and Persistent Challenges.",
-      "authors": [
-        "Stegall C",
-        "Ramaiah C",
-        "Akat KM"
-      ],
-      "journal": "The International journal of angiology : official publication of the International College of Angiology, Inc",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "Heart transplantation (HTx) remains the gold-standard therapy for select patients with end-stage heart failure, offering significant improvements in survival and quality of life. Since its clinical introduction in 1967 in South Africa by Christiaan Barnard, advancements in surgical techniques, immunosuppressive regimens, and posttransplant care have improved 1-year survival rates from 81% before the year 2000 to over 90%. However, long-term survival is still limited by formidable complications such as chronic rejection, most notably cardiac allograft vasculopathy, malignancy, and the nephrotoxic effects of chronic immunosuppression. This review outlines the historical milestones, current clinical practice, including patient selection and immunosuppression, and discusses the major challenges that continue to drive research in the field.",
-      "publication_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "topics": [
-        "heart-failure"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13739440/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42992324",
-      "pmid": "42992324",
-      "doi": "10.1055/a-2856-4635",
-      "title": "Heart Failure: An Updated Review of Classification, Etiology, and Pathophysiology.",
-      "authors": [
-        "Bensimhon HF",
-        "Min DB"
-      ],
-      "journal": "The International journal of angiology : official publication of the International College of Angiology, Inc",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "Heart failure (HF) is a heterogeneous clinical syndrome that remains a leading cause of morbidity, mortality, and health care utilization worldwide. Contemporary efforts to standardize HF terminology have culminated in updated consensus definitions that integrate clinical symptoms and signs with objective corroboration by natriuretic peptide elevation and/or evidence of cardiogenic congestion from imaging, diagnostic modalities, or hemodynamic assessment. In parallel, modern classification frameworks emphasize complementary domains that capture disease trajectory and phenotype, including stage of disease (risk through advanced HF), functional limitation, and left ventricular ejection fraction-based categories. This review summarizes the evolution and current state of HF definitions and classification systems and highlights their implications for clinical care, research design, and trial generalizability. We then synthesize the major etiologic pathways leading to HF, spanning ischemic heart disease, hypertensive and valvular remodeling, genetic and nonischemic cardiomyopathies, inflammatory and infectious causes, toxic/metabolic/endocrine injury, infiltrative and storage disorders, and peripartum cardiomyopathy. Finally, we outline shared pathophysiologic mechanisms that link diverse causes to a common final phenotype, including maladaptive ventricular remodeling, neurohormonal and autonomic activation, inflammation and endothelial dysfunction, microvascular and mitochondrial derangements, cardiorenal and cardiohepatic interactions, and systemic consequences such as skeletal muscle dysfunction and frailty. By integrating definition, classification, etiology, and pathophysiology, this review provides a pragmatic framework to improve diagnostic precision, refine phenotyping, and support mechanism-based prevention and therapy across the HF spectrum.",
-      "publication_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "topics": [
-        "heart-failure"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13739444/",
       "source": "PubMed"
     }
   ]
