@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T15:43:03.323301+00:00",
+  "generated_at": "2026-12-20T20:08:49.932014+00:00",
   "articles": [
     {
       "id": "pmid:43212758",
@@ -28119,6 +28119,373 @@
       "source": "PubMed"
     },
     {
+      "id": "pmid:43217699",
+      "pmid": "43217699",
+      "doi": "10.1002/jmri.70653",
+      "title": "Deuterium Metabolic Imaging: A Scoping Review of Tracer Strategies, Technical Evolution, and Emerging Applications.",
+      "authors": [
+        "Xie Z",
+        "Chen Z",
+        "Lin Z",
+        "Fang J",
+        "Yang Z",
+        "Li W",
+        "Fang L",
+        "Hang L",
+        "Jiang G"
+      ],
+      "journal": "Journal of magnetic resonance imaging : JMRI",
+      "date": "2026-12-20",
+      "year": 2026,
+      "abstract": "This scoping review aimed to map the evidence on deuterium metabolic imaging (DMI) across tracer strategies, technical approaches, and application domains and identify gaps relevant to clinical translation. PubMed, Embase, Scopus, and Web of Science were searched for English-language publications published between January 1, 2000, and May 31, 2026. Ninety-eight original studies were included and synthesized using descriptive statistics, thematic analysis, exploratory subgroup mapping, and sensitivity analysis, with reporting guided by PRISMA-ScR. Glucose-based tracers were used in 81 studies, non-glucose tracers in 30, and both in 13; oncology was represented in 40 publications, while neurological and metabolic diseases were each represented in eight publications; disease-domain categories were not mutually exclusive. Patient data were reported in 15 publications, with patient sample sizes of 1-10 per publication; dosing, acquisition, and quantification methods varied across studies. DMI has progressed from feasibility studies toward early clinical translation, but patient evidence remains limited and methodological variability constrains cross-study comparison. Further translation requires reproducible acquisition and quantification methods and clinical validation across centers.",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "topics": [
+        "research-methods"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43217693",
+      "pmid": "43217693",
+      "doi": "10.1080/23279095.2026.2781541",
+      "title": "TOMMe10 as a brief measure of performance validity.",
+      "authors": [
+        "Benjamin TB",
+        "Spencer RJ",
+        "Mazurek CE",
+        "Hale AC"
+      ],
+      "journal": "Applied neuropsychology. Adult",
+      "date": "2026-12-20",
+      "year": 2026,
+      "abstract": "The Test of Memory Malingering (TOMM) is the most frequently used standalone performance validity test (PVT). Examining the number of errors on the first 10 items of TOMM Trial 1 (TOMMe10) has been investigated to increase the brevity of administration. In this systematic review, we searched the literature to find published studies from which to calculate positive and negative predictive values at individual TOMMe10 scores to improve clinical applicability. We transformed the aggregate base rates (BRs) of PVT performance for five TOMMe10 scores (0, 1, 2, 3, and ≥4) into BRs commonly encountered in professional settings (10%, 20%, 30%, and 40%). Eight articles met our selection criteria, which included using an additional standalone PVT as an external criterion and detailing classification statistics at TOMMe10 cutoffs of 1, 2, 3, and 4. In 20% and 30% BR contexts, TOMMe10 scores of ≥4 were associated with 79.5% and 86.9% probabilities of invalid responding on criterion tests, respectively. At a 40% BR, a TOMMe10 score of 3 provided a 76.5% chance of invalidity, while scores of ≥4 indicated a 91.2% chance. The benchmark of 90% probability of invalidity was only reached at the 40% BR level with TOMMe10 scores of ≥4. All TOMMe10 scores were associated with at least 90% chance of performance validity in all settings, except for 3 at 40% BR and ≥4 at 20%, 30%, and 40% BRs. Future research should investigate higher error scores to find a threshold in which 90% probability is observed across various assessment contexts.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "research-methods"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43217676",
+      "pmid": "43217676",
+      "doi": "10.1111/jgs.70904",
+      "title": "Inpatient Mobility, Recalled Encouragement, and Walking Beliefs Among Older Veterans: A Secondary Analysis.",
+      "authors": [
+        "Harker K",
+        "Stechuchak KM",
+        "Kilpatrick KW",
+        "Kappler C",
+        "Hastings SN"
+      ],
+      "journal": "Journal of the American Geriatrics Society",
+      "date": "2026-12-20",
+      "year": 2026,
+      "abstract": "BACKGROUND: Inactivity during hospitalization has been linked to multiple undesirable events despite physical activity being an accepted component of healthy aging. Research on communication interventions to influence physical activity behaviors among adult populations has not yet reported the role of encouragement to walk during hospitalization. This study aims to (1) describe walking experiences among community-dwelling older adults during hospitalization at Veterans Affairs Medical Centers, and (2) examine the relationship between patient-perceived walking encouragement and patient-perceived importance of walking to recovery.\n\nMETHODS: A secondary analysis of survey data from a stepped-wedge implementation study of a hospital-based mobility program at 8 Veterans Affairs hospitals was performed using descriptive statistics (aim 1) and a multivariable ordered logistic regression model (Aim 2).\n\nRESULTS: The analytic cohort consisted of 580 participants with a mean age of 70.5 years (SD = 7.3) and 95.3% were male. Most respondents, 80.1%, reported ≥ 1 walk outside of their room during admission. Respondents reported encouragement to walk and education on walking importance at lower rates, 41.1% and 55.7% respectively. Receiving encouragement to walk was associated with higher perceived importance of walking (OR = 1.73, 95% CI: 1.12, 2.69).\n\nCONCLUSIONS: Walking experiences among respondents indicate supportive inpatient mobility practices and highlight the potential for encouragement as a communication intervention to support inpatient mobility.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "research-methods"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43217675",
+      "pmid": "43217675",
+      "doi": "10.1111/ijd.70825",
+      "title": "Disseminated Cutaneous Mycobacterial Spindle Cell Pseudotumor Mimicking Malignancy.",
+      "authors": [
+        "Kutomi Y",
+        "Miyauchi T",
+        "Qin Y",
+        "Inamura E",
+        "Watanabe S",
+        "Ujiie H"
+      ],
+      "journal": "International journal of dermatology",
+      "date": "2026-12-20",
+      "year": 2026,
+      "abstract": "",
+      "publication_types": [
+        "Letter"
+      ],
+      "topics": [
+        "imaging",
+        "infectious"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43217669",
+      "pmid": "43217669",
+      "doi": "10.1093/humrep/deag192",
+      "title": "There are no male or female sex hormones: so why do we still teach them?",
+      "authors": [
+        "Elmelund E",
+        "Svingen T"
+      ],
+      "journal": "Human reproduction (Oxford, England)",
+      "date": "2026-12-20",
+      "year": 2026,
+      "abstract": "The classification of steroid hormones as 'male' (androgens) or 'female' (estrogens and progestogens) remains deeply embedded in research, education, scientific communication, and public discourse. Although these labels serve well to communicate average differences in hormone profiles between the sexes, they also risk obscuring the fact that all major steroid hormones play important biological roles in both males and females. Males also rely on estrogens, as do female on androgens. Instead, sex hormones are best understood as shared signaling molecules whose effects arise primarily from differences in concentration, timing, receptor expression, local metabolism, and tissue context rather than from sex-specific hormone identities. In this Opinion, we examine why binary hormone terminology persists despite evidence demonstrating extensive overlap and interaction among steroid signaling pathways. We argue that describing hormones as inherently 'male' or 'female' may encourage categorical interpretations of endocrine biology that underemphasize the context-dependent mechanisms driving developmental and physiological outcomes. By emphasizing sex-specific hormone identities, traditional terminology may also underappreciate the extent to which sex differences emerge from quantitative variation within shared endocrine systems, including substantial variation within sexes and overlap between them. We thus suggest that the ways in which steroid hormone biology is taught and communicated more broadly would benefit from more focus on their shared nature, while preserving recognition of biologically meaningful sex differences.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "endocrine"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43217663",
+      "pmid": "43217663",
+      "doi": "10.1111/imj.70738",
+      "title": "Safety and efficacy of transjugular intrahepatic portosystemic shunt in patients over the age of 70: an Australian cohort study.",
+      "authors": [
+        "Tang A",
+        "Pow R",
+        "Crane H",
+        "Ng R",
+        "Roseverne L",
+        "Maher S",
+        "Shaheen SSB",
+        "Gofton C"
+      ],
+      "journal": "Internal medicine journal",
+      "date": "2026-12-20",
+      "year": 2026,
+      "abstract": "BACKGROUND: Portal hypertension from advanced cirrhosis leads to the development of potentially life-threatening complications, including splanchnic varix formation and haemorrhage, ascites and hepatic hydrothorax. Transjugular intrahepatic portosystemic shunt (TIPS) is considered in patients whose disease cannot be controlled despite initial medical therapies; however, there are significant risks involved. Previous studies observed that older patients had a higher risk of developing hepatic encephalopathy (HE) and TIPS-related complications.\n\nAIM: To compare outcomes after TIPS in patients aged <70 to those aged >70, including differences in treatment failure, development of complications and mortality.\n\nMETHODS: We conducted a retrospective study of TIPS cases at our institution between 2016 and 2022. All patients who underwent TIPS had key demographic and clinical data recorded in a secure database. Patients were identified from this database, and those lost to follow-up within 1 year of TIPS were excluded. Further data were collected retrospectively from medical records, including the development of complications such as HE, indication recurrence, stent-related complications and death. Aetiology of liver disease and TIPS indication was also recorded.\n\nRESULTS: We analysed 39 patients with 27 (69%) <70 years and 12 (31%) ≥70 years. The median model for end-stage liver disease (MELD) of the <70 group was 15, with the most common indication being variceal bleeding. By contrast, median MELD of the ≥70 group was 10.5, and refractory ascites was the most common indication. There was no difference between the two groups for any complications (66% vs 42%, P = 0.174), HE (33% vs 25%, P = 0.719), stent-related complications (22% vs 17%, P = 1.00) and recurrence of indication (25% vs 17%, P = 0.446). There was no difference in 30-day (4% vs 8%, P = 0.526) and 1-year mortality (11% vs 25%, P = 0.221).\n\nCONCLUSION: Advanced age alone should not be considered a contraindication for TIPS. Carefully selected older patients may derive clinically significant benefit without increased risk of complications. Candidacy should be considered on a case-by-case basis, using age and MELD scores as part of risk stratification to guide decision-making.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "gastro-hepatology",
+        "prevention"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43217660",
+      "pmid": "43217660",
+      "doi": "10.1111/all.70594",
+      "title": "Asthma Remission in Context: A Systematic Review of Definitions and Comparative Remission Frameworks Across Long-Term Conditions.",
+      "authors": [
+        "Lee Qiyu M",
+        "Kurukulaaratchy R",
+        "Paulson S",
+        "E-Shen CY",
+        "Horsaengchai P",
+        "Telford T",
+        "Ademokoya O",
+        "Brightling C",
+        "Khaleva E",
+        "Roberts G"
+      ],
+      "journal": "Allergy",
+      "date": "2026-12-20",
+      "year": 2026,
+      "abstract": "Asthma remission is increasingly proposed as a treatment goal, yet definitions remain inconsistent. We aimed to identify and synthesise definitions of asthma remission and compare them with remission frameworks used across other long-term conditions. Two PROSPERO-registered systematic reviews were conducted and reported in accordance with the PRISMA 2020 statement. Trials, observational studies, reviews, guidelines, consensus reports, task force statements, and position papers proposing, applying, or describing remission definitions were eligible. MEDLINE, Embase, the Cochrane Library, Web of Science, and trial registries were searched; the asthma review was updated to 24 March 2026. Six reviewers independently screened records, extracted data, and assessed risk of bias using a modified CREDES-based tool. The asthma review included 100 reports containing 130 unique definitions. Symptoms, systemic corticosteroid use, exacerbations, and lung function were the most common domains, whereas biomarkers, bronchial hyperresponsiveness, healthcare utilisation, quality of life, treatment burden, and patient-clinician agreement were less frequently included. The long-term-condition review included 27 reports and identified 48 definitions across 26 diseases, commonly describing remission as a sustained, multidimensional state incorporating clinical resolution, objective normalisation, treatment context, and durability. Asthma remission definitions require standardisation, validation, patient involvement, and explicit distinction between remission on and off treatment. Trial Registration: PROSPERO: CRD420251009337; CRD420251037442.",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "topics": [
+        "respiratory"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43217659",
+      "pmid": "43217659",
+      "doi": "10.1080/10640266.2026.2777422",
+      "title": "Treatment outcomes in patients with binge eating disorder: a comparison between patients with type 2 diabetes mellitus and without diabetes mellitus.",
+      "authors": [
+        "Postma TP",
+        "Danner UN",
+        "van der Veer N"
+      ],
+      "journal": "Eating disorders",
+      "date": "2026-12-20",
+      "year": 2026,
+      "abstract": "Binge eating disorder (BED) increases the risk of type 2 diabetes mellitus (T2DM). Due to physiological and psychological interactions, comorbid T2DM may affect the extent to which patients benefit from Cognitive Behavioral Therapy (CBT) for BED. This naturalistic study examines treatment outcomes in patients with BED and obesity, comparing those with T2DM to those without DM. Data from 418 patients, including 48 with T2DM, who underwent a one-year, group-based, multidisciplinary CBT program incorporating behavioral weight loss (BWL) strategies between 2009 and 2024 were analyzed. Primary outcomes were binge eating severity and treatment dropout, exploratory outcome was body mass index (BMI), assessed pre- and post-treatment. Both groups showed similar and significant reductions in binge eating severity and BMI. There were no significant differences between the T2DM and non-DM groups in dropout rates. Patients with T2DM were on average older and included fewer females. Patients with BED, obesity, and T2DM did not significantly differ in treatment outcomes after receiving group CBT with BWL components as compared to those without DM. These results support the applicability of guideline treatment for BED for patients with T2DM. Further research with larger and more diverse samples is recommended.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "endocrine"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43217658",
+      "pmid": "43217658",
+      "doi": "10.1080/09593985.2026.2775458",
+      "title": "Physical therapists' perspectives on mental health and psychosocial concerns in Parkinson's disease.",
+      "authors": [
+        "Babarinde AA",
+        "Navalta JW",
+        "Poston B",
+        "John SE",
+        "Lekhak N",
+        "Landers MR"
+      ],
+      "journal": "Physiotherapy theory and practice",
+      "date": "2026-12-20",
+      "year": 2026,
+      "abstract": "BACKGROUND: Non-motor symptoms, including mental health and psychosocial concerns, are common in Parkinson's disease (PD) and may limit the ability of persons with Parkinson's disease (PwPD) to engage in physical therapy, leading to poor adherence and suboptimal rehabilitation outcomes.\n\nPURPOSE: To characterize physical therapists' (PTs) experiences with mental health and psychosocial concerns in PwPD; assess PTs' knowledge, attitudes, practice approaches, and perceived barriers; and examine whether clinical experience and specialty training predict knowledge and attitudes toward these concerns.\n\nMETHODS: A cross-sectional web-based survey was completed by 592 United States licensed PTs with recent experience treating PwPD. Descriptive statistics, Spearman correlations, Mann-Whitney U tests, and regression analyses were used.\n\nRESULTS: PTs reported that 80.4% of PwPD experience psychosocial concerns, most commonly fear of falling (77.9%), fear of disease progression (71.7%), and depression (70%). Although most PTs reported being knowledgeable, fewer expressed confidence in identifying, evaluating, or referring PwPD. Overall, 81.9% addressed these concerns, primarily through resource provision or referral to physicians, with time constraints, inadequate training, and limited access to mental health professionals identified as major barriers. Greater clinical experience was associated with higher confidence in identifying (ρ = 0.150, p < .001), evaluating (ρ = 0.169, p < .001), and referring (ρ = 0.117, p = .004) PwPD. Specialty training modestly improved recognition of psychosocial impact (p = .006) and support for timely referral (p = .015). Regression analyses showed that age and home health practice setting predicted knowledge, while age, post-professional degree status, clinical experience and specialty training predicted attitudes, explaining 18% of the variance in knowledge (χ2(20) = 45.047, p = .001) and 9.6% of the variance in attitude scores (χ2(20) = 43.052, p  = .002).\n\nCONCLUSION: These findings highlight the need for more comprehensive mental health training within physical therapy education and continuing education, alongside systemic changes to strengthen referral pathways and interprofessional collaboration for improved quality of care for PwPD.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "research-methods"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43217657",
+      "pmid": "43217657",
+      "doi": "10.1111/jocn.70724",
+      "title": "Kinesiophobia and Psychosocial Profiles After Atrial Fibrillation Ablation in Young and Middle-Aged Adults: A Cross-Sectional Study.",
+      "authors": [
+        "Wang S",
+        "Ling Y",
+        "Xu Y",
+        "Dong X",
+        "Chen X",
+        "Xu X",
+        "Shen Z",
+        "Lin Y"
+      ],
+      "journal": "Journal of clinical nursing",
+      "date": "2026-12-20",
+      "year": 2026,
+      "abstract": "AIM: To identify psychosocial profiles of kinesiophobia and related characteristics after radiofrequency catheter ablation for atrial fibrillation, and examine associated factors.\n\nDESIGN: Cross-sectional study.\n\nMETHODS: A survey was conducted among 285 adults aged ≥ 18 and < 60 years who had undergone ablation within the previous year at a tertiary hospital in Shanghai, China. Participants completed measures of kinesiophobia, exercise self-efficacy, perceived exercise benefits and barriers, social support, anxiety and depression. Latent profile analysis and multinomial logistic regression were used.\n\nRESULTS: Overall, 79.6% met the prespecified threshold for marked kinesiophobia. Four profiles were identified: relatively lower fear and distress (17.5%); average fear with stronger exercise-related resources (30.5%); fear near the sample average with lower perceived exercise benefits (29.5%); and higher fear with greater emotional distress (22.5%). Symptom severity, education, income, residence, insurance type and cardiac functional class were associated with profile membership.\n\nCONCLUSION: Kinesiophobia after atrial fibrillation ablation is common and occurs in heterogeneous psychosocial patterns. Multidimensional assessment may better characterize rehabilitation needs than fear assessment alone.\n\nIMPACT: The four profiles demonstrate psychosocial heterogeneity after ablation and may inform individualized nursing assessment and rehabilitation planning.\n\nREPORTING METHOD: The study was reported in accordance with the Strengthening the Reporting of Observational Studies in Epidemiology guidelines.\n\nPATIENT OR PUBLIC CONTRIBUTION: Patients participated in this study by completing questionnaires but were not involved as partners in the study design, data analysis, interpretation, or dissemination of the findings.\n\nIMPLICATION TO PRACTICE: The study identified four psychosocial profiles after atrial fibrillation ablation, highlighting the need for multidimensional assessment and individualized rehabilitation support.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "electrophysiology"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43217654",
+      "pmid": "43217654",
+      "doi": "10.1002/ajh.70572",
+      "title": "Multicenter Real-World Outcomes in Limited-Stage Large B-Cell Lymphoma Treated With Abbreviated Immunochemotherapy.",
+      "authors": [
+        "Cherng HJ",
+        "Gerber D",
+        "Nze C",
+        "Bhayani S",
+        "Alnughmush A",
+        "Kille K",
+        "Qualls D",
+        "DeStephano D",
+        "Brooks JB",
+        "Ramirez JC",
+        "Zhang Y",
+        "Granger KM",
+        "Duarte C",
+        "Ma S",
+        "Mackay A",
+        "Rai M",
+        "Lee BJ",
+        "Doh J",
+        "Altomare N",
+        "Carter J",
+        "Ryan RP",
+        "Thiruvengadam SK",
+        "Skarbnik A",
+        "Choi Y",
+        "Samaeekia R",
+        "Ip A",
+        "Ma H",
+        "Bond DA",
+        "Tiger YK",
+        "Landsburg DJ",
+        "Karmali R",
+        "Brem E",
+        "Spurgeon S",
+        "Hu B",
+        "Spinner MA",
+        "Major A",
+        "Antel K",
+        "Chavez JC",
+        "Tolu SS",
+        "Amengual JE",
+        "Bock AM",
+        "Merryman R",
+        "Wallace DS",
+        "Hampel PJ",
+        "Russler-Germain D",
+        "Herrera AF",
+        "Pro B"
+      ],
+      "journal": "American journal of hematology",
+      "date": "2026-12-20",
+      "year": 2026,
+      "abstract": "Multiple prospective studies for limited-stage large B-cell lymphoma (LS-LBCL) have demonstrated that abbreviated immunochemotherapy with 4 cycles of rituximab, cyclophosphamide, doxorubicin, vincristine, and prednisone (R-CHOP) leads to durable progression-free survival (PFS) rates > 90%, but excluded patients with bulky tumors, elevated international prognostic index (IPI), and/or partial metabolic response (PMR) on interim PET/CT (iPET) scan. To characterize real-world outcomes outside of the clinical trial context, we performed a multicenter retrospective study of 418 patients with LS-LBCL treated with 4 cycles of R-CHOP; 15% had elevated lactate dehydrogenase (LDH), 5% had bulky tumor > 7 cm, 9% had B-symptoms, 42% had extranodal disease, and 78% had an iPET performed with a PMR rate of 9%. Bulky disease (OR 5.85, p = 0.001) was associated with iPET PMR. After a median follow-up of 3.5 years, the 3-year PFS rate was 91%. Multivariable analysis found that ECOG performance status ≥ 2 (HR 5.19, p = 0.043), extranodal disease (HR 2.83, p = 0.015) and iPET PMR (HR 3.85, p = 0.004) remained significantly associated with inferior PFS. iPET after cycle 2 had a stronger association with PFS (HR 5.19, p = 0.009) than iPET after cycle 3 (HR 3.41, p = 0.051). Competing risks analysis identified that double expressor lymphoma, B-symptoms, diagnosis-to-treatment interval, and iPET PMR were associated with LBCL progression, while performance status, age > 60, and elevated LDH were associated with non-relapse mortality. Presented is the largest real-world cohort to date of LS-LBCL treated with abbreviated immunochemotherapy; 4 cycles of R-CHOP are appropriate for patients with IPI risk factors present but may be insufficient if iPET demonstrates PMR.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "imaging"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43217605",
+      "pmid": "43217605",
+      "doi": "10.1080/14622416.2026.2777646",
+      "title": "SGLT2 inhibitor pharmacogenomics in the Kinh Vietnamese population: a population genetics analysis of drug exposure determinants.",
+      "authors": [
+        "Duong Thi Thu H",
+        "Nguyen Thi Minh H",
+        "Nguyen Lan X"
+      ],
+      "journal": "Pharmacogenomics",
+      "date": "2026-12-20",
+      "year": 2026,
+      "abstract": "AIMS: Sodium-glucose cotransporter 2 inhibitors (SGLT2i) are prescribed increasingly in Vietnam, yet no Vietnamese allele frequencies exist for SLC5A2 or UGT1A9, and one panel alone covers the other disposition genes. We characterized 12 variants in the Kinh majority.\n\nPATIENTS AND METHODS: Variants across 10 genes were pre-classified as pharmacokinetic, pharmacodynamic or disease-susceptibility loci. Frequencies came from the 1000 Genomes Kinh cohort (n = 99) with Wilson 95% intervals, compared with East Asian and European references by FST; ABCG2 rs2231142 was checked against two further Vietnamese datasets. A scenario analysis propagated uncertainty in allele frequency, genotype effect size and residual variability.\n\nRESULTS: ABCG2 Q141K reached 34.3% in Kinh Vietnamese against 11.6% in Europeans, intervals disjoint, with both published Kinh Vietnamese estimates between 34.3% and 35.9%. Under Hardy-Weinberg assumptions 58.9% would carry at least one copy. The UGT1A9 promoter variant rs2741045 was 18-fold rarer than in Europeans (1.5% versus 27.8%). Under every non-null effect size tested, more of the simulated Kinh than European cohort exceeded each exposure threshold, though absolute proportions varied widely.\n\nCONCLUSIONS: Kinh Vietnamese differ from Europeans at two loci in genes governing SGLT2i disposition. These are allele frequency observations, not measured exposures; genotype-stratified pharmacokinetic studies must precede any prescribing inference.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "endocrine"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
       "id": "pmid:43217583",
       "pmid": "43217583",
       "doi": "10.1002/smll.77371",
@@ -33727,6 +34094,122 @@
       ],
       "topics": [
         "critical-care"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43217619",
+      "pmid": "43217619",
+      "doi": "10.15403/jgld-7152",
+      "title": "Changes in peripheral blood lymphocyte subtypes after transjugular intrahepatic portosystemic shunt in patients with decompensated liver cirrhosis: a prospective cohort study.",
+      "authors": [
+        "Gu L",
+        "Wu Q",
+        "Mao Q",
+        "Fang Y",
+        "Zhang X"
+      ],
+      "journal": "Journal of gastrointestinal and liver diseases : JGLD",
+      "date": "2026-12-18",
+      "year": 2026,
+      "abstract": "",
+      "publication_types": [
+        "Letter"
+      ],
+      "topics": [
+        "gastro-hepatology"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43217613",
+      "pmid": "43217613",
+      "doi": "10.15403/jgld-6962",
+      "title": "Diagnostic Accuracy of Fecal Calprotectin for the Detection of Pouchitis after Ileal Pouch-Anal Anastomosis: A Systematic Review of Diagnostic Accuracy Studies.",
+      "authors": [
+        "Triantafillidis JK",
+        "Malgarinos K",
+        "Kontrarou G"
+      ],
+      "journal": "Journal of gastrointestinal and liver diseases : JGLD",
+      "date": "2026-12-18",
+      "year": 2026,
+      "abstract": "BACKGROUND AND AIMS: Pouchitis is the most common long-term complication following restorative proctocolectomy with ileal pouch-anal anastomosis. Non-invasive biomarkers that may assist in diagnosis and monitoring are highly desirable. We aimed to systematically review and analyze existing data on the role of FC in determining pouch inflammation, to define the most appropriate diagnostic levels, and to determine its use in monitoring patients with pouchitis.\n\nMETHODS: A systematic review was conducted according to PRISMA 2020 guidelines. PubMed/MEDLINE, Embase, and Cochrane databases were searched for studies evaluating fecal calprotectin in patients with pouchitis. Primary diagnostic accuracy studies were included without performing a formal meta-analysis due to heterogeneity and limited study numbers. Additional observational studies were summarized qualitatively.\n\nRESULTS: Five primary studies met the inclusion criteria for the systematic review. Of these, three independent diagnostic accuracy studies provided sufficient data for analysis. Fecal calprotectin levels were consistently higher in patients with pouchitis compared to those in remission. Sensitivity was generally moderate to high, whereas specificity showed greater variability. Additional observational studies supported an association between elevated fecal calprotectin levels and endoscopic or clinical pouchitis activity.\n\nCONCLUSIONS: Fecal calprotectin appears to be a useful non-invasive biomarker for the assessment of pouch inflammation after ileal pouch-anal anastomosis. Heterogeneity in study design, outcome definitions, and cut-off values limits diagnostic accuracy estimates. Standardized prospective studies are warranted before widespread clinical implementation.",
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "topics": [
+        "systematic-reviews"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43217612",
+      "pmid": "43217612",
+      "doi": "10.15403/jgld-6965",
+      "title": "N-Acetylcysteine in Non-acetaminophen-induced Acute Liver Failure: An Umbrella Review of Systematic Reviews and Meta-Analyses.",
+      "authors": [
+        "Sultany A",
+        "Chakinala RC",
+        "Chikatimalla R",
+        "Karmani VK",
+        "Rao A",
+        "Grover S",
+        "Kumar A",
+        "Gondal A",
+        "Chnadrala CK"
+      ],
+      "journal": "Journal of gastrointestinal and liver diseases : JGLD",
+      "date": "2026-12-18",
+      "year": 2026,
+      "abstract": "BACKGROUND AND AIMS: Non-acetaminophen-induced (NAI) acute liver failure (ALF) remains a clinical challenge with high morbidity and mortality. While N-acetylcysteine (NAC) is well established for acetaminophen toxicity, its efficacy in NAI-ALF remains uncertain. This umbrella review aims to critically evaluate existing meta-analyses on NAC use in NAI-ALF, assess methodological quality, quantify study overlap, and synthesize findings related to efficacy and safety.\n\nMETHODS: A comprehensive search of the literature was performed using PubMed, Google Scholar, Scopus, and Web of Science from their inception to April 2025 to identify eligible systematic reviews and meta-analyses. Studies were included if they involved adult patients with NAI-ALF who received NAC by any administration route. The quality of the included reviews was evaluated using the AMSTAR-2 tool, and the degree of overlap among primary studies was determined using the corrected covered area (CCA).\n\nRESULTS: Five meta-analyses comprising a total of 3,778 participants were included in the review. Across these analyses, NAC demonstrated a significant improvement in transplant-free survival in four of the five studies and was associated with shorter hospital stays in three. Mortality outcomes were mixed: some reviews demonstrated significant reductions, while others found non-significant trends. The CCA revealed very high study overlap (15%), and AMSTAR-2 assessments indicated moderate to low methodological quality across reviews. Adverse effects were generally mild and infrequent.\n\nCONCLUSIONS: NAC appears to improve transplant-free survival and reduce hospitalization duration in NAI-ALF, though evidence for mortality reduction remains inconsistent. Despite promising trends, findings are limited by overlapping studies and methodological variability. Further high-quality randomized controlled trials are needed to confirm these benefits and guide clinical decision-making.",
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "topics": [
+        "systematic-reviews"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43217611",
+      "pmid": "43217611",
+      "doi": "10.15403/jgld-6721",
+      "title": "Tailored Culture / PCR-Guided Therapy vs Concomitant Quadruple for H. pylori: An Updated Bayesian Systematic Review and Meta-Analysis.",
+      "authors": [
+        "Das A",
+        "Khan AS",
+        "K Patel S",
+        "Shah HP",
+        "Hsin WK",
+        "Patel R",
+        "Murad S",
+        "Chandran A",
+        "Kumar Veldi VD",
+        "Arif Abdul Rahuman AS",
+        "Vinod T"
+      ],
+      "journal": "Journal of gastrointestinal and liver diseases : JGLD",
+      "date": "2026-12-18",
+      "year": 2026,
+      "abstract": "BACKGROUND AND AIMS: Helicobacter pylori (H. pylori) infection affects half the global population, causing gastritis, ulcers, and gastric cancer. Declining efficacy of empirical therapies like concomitant quadruple due to antibiotic resistance necessitates susceptibility-guided approaches. This updated meta-analysis evaluated PCR/culture-tailored therapy versus empirical concomitant quadruple or bismuth-augmented triple therapy for H. pylori eradication.\n\nMETHODS: Following PRISMA and Cochrane guidelines, we searched PubMed, Embase, Scopus, Web of Science, and Cochrane CENTRAL to August 2025. We included RCTs and observational studies assessing eradication rates (urea breath test negative 4-8 weeks post-treatment), adverse events, and compliance. Risk of bias was evaluated using RoB 2 and Newcastle-Ottawa Scale. Frequentist (random-effects) and Bayesian meta-analyses (non-informative priors, 10,000 simulations) were performed using R software.\n\nRESULTS: Eleven studies were included. Tailored therapy showed superior eradication (RR=1.05, 95%CI: 1.01-1.08; Bayesian log-RR 0.046, 95%CrI: 0.005-0.092; moderate heterogeneity I²=52%). Adverse events (AEs) were reduced (any AE: RR=0.73, 95%CI: 0.63-0.85; moderate-severe AEs: RR=0.47, 95%CI: 0.29-0.76). Non-compliance decreased (RR=0.64, 95%CI: 0.44-0.93). GRADE certainty was low-to-moderate.\n\nCONCLUSIONS: PCR/culture-guided tailored therapy outperforms empirical regimens in efficacy, safety, and adherence, supporting its adoption in resistance-prevalent settings to optimize H. pylori management and reduce cancer risk.",
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "topics": [
+        "infectious",
+        "systematic-reviews"
       ],
       "has_full_text": false,
       "full_text_url": null,
@@ -358039,477 +358522,6 @@
       ],
       "has_full_text": true,
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13743424/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42998718",
-      "pmid": "42998718",
-      "doi": "10.1016/j.biosystems.2026.106003",
-      "title": "Information, mass, and energy principles: A biophysical and ecological framework for understanding the brain.",
-      "authors": [
-        "Peñuelas J",
-        "Galiano-Landeira J"
-      ],
-      "journal": "Bio Systems",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "The brain is a highly complex biological system whose structure, function, and evolution are constrained by material resources and energy availability, as any other natural system. Here, we extend the ecological Information-Mass-Energy (IME) framework (Peñuelas, 2024) to neuroscience. In contrast to purely computational models, we propose that the brain is an information-organizing system constrained by mass availability, energetic expenditure, and thermodynamic efficiency. Through comparative analyses across mammalian species, we identify a superlinear scaling relationship between white and grey matter volumes, alongside a positive association between white matter volume and inhibitory-control performance. This suggests that neural organization contributes to cognitive capacities beyond brain size alone. Integrating these findings with metabolic scaling principles, we propose that brain evolution involves trade-offs between increasing informational complexity and the material and energetic costs required to sustain it. Within this framework, we formulate testable hypotheses concerning how informational organization may scale with neural material and energetic expenditure. Furthermore, we introduce a quantitative disturbance-recovery model that incorporates carrying capacity, recovery rate, and disturbance magnitude and duration, generating testable predictions for neurological conditions such as stroke and neurodegeneration. By combining empirical scaling relationships with a mathematical framework for neural organization, energetic constraints, and resilience, the IME framework offers a novel biophysical and ecological perspective on brain evolution and function. This framework also provides a foundation for investigating energetically sustainable information processing in biological and artificial systems.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "neurology"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42998626",
-      "pmid": "42998626",
-      "doi": "10.1016/j.trre.2026.101069",
-      "title": "Prevalence and prognostic significance of respiratory failure before or at liver transplantation in acute-on-chronic liver failure: A systematic review and meta-analysis.",
-      "authors": [
-        "Ni B",
-        "Wu W"
-      ],
-      "journal": "Transplantation reviews (Orlando, Fla.)",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "Respiratory failure (RF) is an important organ failure phenotype in acute-on-chronic liver failure (ACLF), but its prevalence and prognostic significance among liver transplant (LT) recipients remain uncertain. We searched PubMed, Embase, and the Web of Science Core Collection for observational studies through August 17, 2026. Of 33 included study reports, clinically comparable data were pooled using random-effects meta-analysis; other evidence was synthesized narratively. Pooled RF prevalence was 7.5% (95% CI: 2.1%-23.0%) at earlier pretransplant assessment, 13.5% (5.7%-28.5%) among recipients with EASL-CLIF ACLF assessed on the day of LT, and 28.9% (9.7%-60.6%) among recipients with ACLF-3 assessed near LT. A broad analysis of 21 reports yielded 12.9% (9.0%-18.1%; 95% prediction interval: 3.3%-38.9%). Across three independent cohorts, pooled 1-year post-LT survival was 55.3% (20.0%-86.0%) in RF-positive recipients and 82.1% (66.9%-91.2%) in RF-negative recipients. RF-positive recipients had higher 1-year mortality (unadjusted RR = 2.41, 95% CI: 1.50-3.90). One study reported 6-month mortality RRs versus non-ACLF recipients of 2.02 (95% CI: 1.23-3.30) without RF and 6.96 (95% CI: 4.84-10.00) with RF. Overall, RF was consistently associated with higher post-transplant mortality, but adjusted evidence remains insufficient to establish its independent prognostic value. Interpretation should account for RF assessment timing, ACLF severity, concurrent organ failures, and transplant selection practices.",
-      "publication_types": [
-        "Journal Article",
-        "Systematic Review",
-        "Meta-Analysis",
-        "Review"
-      ],
-      "topics": [
-        "respiratory",
-        "systematic-reviews"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42998393",
-      "pmid": "42998393",
-      "doi": "10.1016/j.phymed.2026.158909",
-      "title": "Qiliqiangxin Capsule ameliorates post-myocardial infarction heart failure: associations with gut microbiota remodeling, altered fecal short-chain fatty acid profiles, and myocardial HDAC3-associated histone acetylation and JNK/TGF-β-related signaling.",
-      "authors": [
-        "Liu K",
-        "Liu Y",
-        "Wan H",
-        "He Y"
-      ],
-      "journal": "Phytomedicine : international journal of phytotherapy and phytopharmacology",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "BACKGROUND: Qiliqiangxin Capsule (QLQX) is a guideline-recommended adjunctive therapy for heart failure with reduced ejection fraction, but mechanisms underlying post-myocardial infarction heart failure (post-MI HF) remain incompletely defined, particularly gut-heart microbial metabolism.\n\nPURPOSE: This study aimed to characterize the gut microbial and fecal short-chain fatty acid (SCFA) alterations associated with the cardioprotective effects of QLQX and to determine whether gut-associated factors contribute functionally to its therapeutic effects in post-MI HF.\n\nMETHODS: A rat model of post-MI HF was established by permanent ligation of the left anterior descending coronary artery. Cardiac function, ventricular remodeling, histopathological injury, and inflammatory indices were evaluated after QLQX treatment. An integrated analytical strategy comprising fecal 16S rRNA gene sequencing, targeted fecal SCFA quantification, untargeted fecal and myocardial metabolomics, myocardial transcriptomics, and targeted protein analyses was used to characterize gut and cardiac responses. A publicly available human ST-segment elevation myocardial infarction transcriptomic dataset was included for exploratory pathway-level comparison. Spearman correlation analysis with Benjamini-Hochberg false discovery rate correction was performed to examine associations among microbial taxa, SCFAs, inflammatory markers, and cardiac functional indices. Molecular docking and molecular dynamics simulations were used to assess the structural plausibility of selected candidate interactions, and surface plasmon resonance (SPR) was performed to experimentally evaluate the predicted interaction between isobutyrate and JNK1. Antibiotic treatment and fecal microbiota transplantation (FMT) were further performed to evaluate the functional contribution and transferability of gut-associated fecal factors.\n\nRESULTS: QLQX improved cardiac dysfunction, adverse ventricular remodeling, myocardial injury, and inflammatory responses in post-MI HF rats. Treatment reshaped the fecal microbial community and altered the fecal SCFA profile, including restoration of butyrate and isobutyrate. Selected SCFAs and bacterial taxa were associated with inflammatory markers and cardiac functional indices. Integrated omics and protein analyses further showed that these gut-associated alterations were accompanied by coordinated changes in myocardial cAMP, nuclear HDAC3 abundance, histone H3 acetylation, AMPK/mTOR signaling, and JNK/TGF-β related molecular indices. SPR analysis further demonstrated concentration-dependent binding of isobutyrate to JNK1, with an equilibrium dissociation constant (KD) of 5.89 × 10⁻⁵ M. Antibiotic treatment attenuated the therapeutic response to QLQX, whereas FMT from QLQX-treated donors partially transferred the protective phenotype, supporting a functional contribution of fecally transferable gut-associated factors.\n\nCONCLUSION: QLQX ameliorated post-MI HF in association with remodeling of the gut microbial ecosystem, alterations in fecal SCFA profiles, and coordinated myocardial metabolic, epigenetic, and stress-signaling responses. The antibiotic and FMT experiments suggest that gut-associated factors partly contribute to the cardioprotective effects of QLQX. Butyrate and isobutyrate emerged as prioritized candidate metabolites, with SPR providing direct binding evidence for the isobutyrate-JNK1 interaction, although their broader causal roles and myocardial exposure require further validation.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "heart-failure"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42998304",
-      "pmid": "42998304",
-      "doi": "10.1002/msc.70299",
-      "title": "Paraspinal Muscle Quality and Functional Outcomes Following Lumbar Fusion: A Systematic Review.",
-      "authors": [
-        "Tu T",
-        "Kelhofer N",
-        "Cheng C",
-        "Shrestha R",
-        "Huang L",
-        "Jan YK"
-      ],
-      "journal": "Musculoskeletal care",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "PURPOSE: Lumbar interbody fusion (LIF) procedures are associated with postoperative paraspinal muscle atrophy and fatty infiltration (FI), which may influence long-term pain and functional recovery. However, the relationship between muscle quality, both pre- and postoperatively, and patient-reported outcomes remains unclear for patients undergoing lumbar fusion. This correlation was compared between minimally invasive surgery (MIS) and conventional open surgery (COS) approaches to assess differences in postoperative muscle preservation and functional outcomes.\n\nMETHODS: A systematic review, conducted following PRISMA guidelines and registered in PROSPERO (CRD420250650064), examined studies found in PubMed, Scopus, and Web of Science through February 2025. Studies were included if they assessed adult patients undergoing LIF with preoperative CT or MRI evaluation of the multifidus (MF) or erector spinae (ES) and reported postoperative cross-sectional area (CSA), FI, or patient-reported outcome measures (PROMs).\n\nRESULTS: Twenty studies met inclusion criteria; risk of bias was assessed with ROBINS-I for 19 non-randomized studies and RoB 2 for one randomized trial. Seven of nine COS intervention studies found significant pre- to postoperative muscle damage, including all three COS-only studies, measured by CSA and FI. Two of twelve MIS intervention studies found significant pre- to postoperative muscle damage, with four of six direct comparisons found smaller declines in CSA, increases in FI, or both after MIS compared to COS in at least one muscle or setting. Higher preoperative muscle quality, particularly lower FI, and smaller pre- to postoperative muscle changes were associated with greater PROM improvements. Across the PROM-focused studies, four of the five reported that higher preoperative CSA or lower FI predicted better postoperative improvements in functional outcomes, with one identifying that MF FI of 61% or greater as a threshold for failing to achieve clinically meaningful ODI improvements.\n\nCONCLUSION: MIS techniques were associated with a decrease in pre- to postoperative FI compared with COS, although PROM improvement occurred across both approaches. While preoperative paraspinal muscle quality and size decreases are generally smaller with better functional outcomes following postoperative LIF, this relationship is not consistently observed across all studies or surgical techniques. These findings suggest that the current imaging-based biomarkers may not fully capture the multifactorial nature of functional recovery and underscore the need for further research into additional predictors of muscle recovery.",
-      "publication_types": [
-        "Journal Article",
-        "Systematic Review"
-      ],
-      "topics": [
-        "systematic-reviews"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13744417/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42998055",
-      "pmid": "42998055",
-      "doi": "10.1056/EVIDoa2600373",
-      "title": "Extended Analyses of Pelacarsen and Cardiovascular Outcomes in Patients with High Lipoprotein(a).",
-      "authors": [
-        "Nissen SE",
-        "Cho L",
-        "Frndak S",
-        "Wolski K",
-        "Wang J",
-        "Manning B",
-        "Leitersdorf E",
-        "Landmesser U",
-        "McCluskey J",
-        "Blaha MJ",
-        "Lincoff AM",
-        "Zhao Z",
-        "Mueller-Edenborn B",
-        "Nuehrenberg TG",
-        "Tsimikas S",
-        "Lesogor A",
-        "Cao H",
-        "Kalahasti V",
-        "Laufs U",
-        "Baum S",
-        "Stroes ES",
-        "Shapiro MD",
-        "Nordestgaard BG",
-        "Nicholls SJ"
-      ],
-      "journal": "NEJM evidence",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "BACKGROUND: Pelacarsen is an antisense oligonucleotide that reduces serum levels of lipoprotein(a). In a randomized placebo-controlled trial in patients with established cardiovascular disease, pelacarsen did not reduce the risk of major adverse cardiovascular events compared to placebo. We further investigated the association of pelacarsen treatment with cardiovascular outcomes.\n\nMETHODS: We report the association of pelacarsen treatment with a primary composite end point of death from cardiovascular causes, nonfatal myocardial infarction, nonfatal stroke, or urgent coronary revascularization. Analyses included on-treatment, uninterrupted treatment, total primary end point events (first and recurrent events), landmark analyses classified by changes in and achieved lipoprotein(a) at 3 months, and key subgroups including baseline lipoprotein(a), low-density lipoprotein (LDL) cholesterol, high-sensitivity C-reactive protein (CRP), and time from qualifying event to enrollment.\n\nRESULTS: For participants on treatment, a primary end point occurred in 434 participants (10.4%) randomly assigned to placebo and 380 participants (9.1%) assigned to pelacarsen (hazard ratio, 0.98; 95% confidence interval [CI], 0.85 to 1.12). When evaluating participants with uninterrupted treatment, a primary end point event occurred in 167 participants (11.0%) in the pelacarsen group and 204 participants (10.1%) in the placebo group (hazard ratio, 1.09; 95% CI, 0.89 to 1.34). When evaluating total primary end point events, there were 644 events in the pelacarsen group and 646 events in the placebo group (rate ratio, 1.00; 95% CI, 0.87 to 1.14). In landmark analyses evaluating participants alive and free of the composite end point at 3 months, when compared to placebo there was no association between pelacarsen treatment and the primary end point either in participants with reduction in lipoprotein(a) greater than or equal to the median (170 nmol/l) (hazard ratio, 1.09; 95% CI, 0.92 to 1.29) or in participants who achieved lipoprotein(a) lower than or equal to the median (69.5 nmol/l) (hazard ratio, 1.10; 95% CI, 0.93 to 1.29). There was also no association between pelacarsen treatment and the primary end point in any of the evaluated key subgroups including classification by median baseline lipoprotein(a), LDL cholesterol, high-sensitivity CRP, or time from qualifying cardiovascular disease to enrollment.\n\nCONCLUSIONS: Pelacarsen was not associated with a reduction in major adverse cardiovascular events when evaluated by treatment exposure, changes in or achieved lipoprotein(a) levels at 3 months, considering total events, or within subgroups of baseline lipoprotein(a), LDL cholesterol, or high-sensitivity CRP levels.",
-      "publication_types": [
-        "Journal Article",
-        "Randomized Controlled Trial"
-      ],
-      "topics": [
-        "clinical-trials",
-        "neurology"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42998038",
-      "pmid": "42998038",
-      "doi": "10.1002/cpt.70553",
-      "title": "Implementation of Pharmacogenomics in Pediatric-Focused Institutions Within the Pharmacogenomics Global Research Network.",
-      "authors": [
-        "Ramsey LB",
-        "Bousman C",
-        "Brand R",
-        "Cook K",
-        "Gregornik DB",
-        "Haidar CE",
-        "Hakooz N",
-        "Keuler N",
-        "Lamb N",
-        "Nagy M",
-        "Nguyen JQ",
-        "Paetznick C",
-        "Schultz A",
-        "Smith DM",
-        "Tsermpini EE",
-        "Elchynski AL"
-      ],
-      "journal": "Clinical pharmacology and therapeutics",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "Descriptions of how pediatric-focused institutions implement pharmacogenomic testing are scarce, and often not differentiated from adult-focused institutions. We aimed to provide a detailed description of how pediatric-focused institutions across the world implemented pharmacogenomic testing in clinical practice. A survey was distributed to members of the Pharmacogenomics Global Research Network to assess program infrastructure, implementation efforts, genes tested, method of testing, and clinical decision support. The survey was completed by 43 institutions that have implemented pharmacogenomics: 12 pediatric-focused, 10 adult-focused, and 21 institutions serving all ages. All pediatric-focused institutions provide testing for CYP2C19, CYP2C9, CYP2D6, CYP3A5, NUDT15, and TPMT. Psychiatry and hematology/oncology were the specialties most commonly reported as implementing pharmacogenomics at pediatric-focused institutions. Most institutions have clinical decision support incorporated into their electronic health record and a similar number of compensated employees contributing to the program, regardless of age group focus. All pediatric-focused institutions were non-profit and often received programmatic funding from internal sources. A higher proportion of pediatric-focused sites provided patient education (92%) compared to adult-focused (60%) and those caring for all ages (76%). Pediatric-focused institutions interested in implementing or expanding their pharmacogenomic services will encounter many of the same opportunities and considerations as adult institutions. The results of this survey highlight additional unique considerations for pediatric-focused pharmacogenomic implementation and may serve as a roadmap for pediatric institutions interested in implementing or expanding pharmacogenomic services.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "hematology"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13744161/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42997847",
-      "pmid": "42997847",
-      "doi": "10.1016/j.radcr.2026.10.016",
-      "title": "Subarachnoid hemorrhage caused by a paradoxical septic embolism from pacemaker lead infection: A case report.",
-      "authors": [
-        "Yamashiro T",
-        "Sakima H",
-        "Yamashiro T",
-        "Nakamatsu M",
-        "Kusunose K"
-      ],
-      "journal": "Radiology case reports",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "Subarachnoid hemorrhage resulting from a paradoxical septic embolism associated with right-sided cardiac infection has not been previously reported. An 85-year-old woman with a history of aortic valve replacement and right ventricular pacemaker implantation 7 years earlier presented with sudden-onset left upper limb weakness and a small subarachnoid hemorrhage over the right frontal convexity. Contrast-enhanced computed tomography revealed a small aneurysm in the distal right middle cerebral artery. Transthoracic echocardiography revealed vegetation on the right ventricular pacemaker lead, and blood cultures showed growth of Listeria monocytogenes. Transesophageal echocardiography revealed a patent foramen ovale without evidence of infection in the left cardiac chambers or bioprosthetic aortic valve. The patient was diagnosed with subarachnoid hemorrhage due to the rupture of an infectious intracranial aneurysm, presumably caused by a paradoxical septic embolism originating from the pacemaker lead vegetation. After antibiotic therapy, follow-up transthoracic echocardiography revealed complete resolution of the lead vegetation. To our knowledge, this is the first reported case of subarachnoid hemorrhage resulting from a presumed paradoxical septic embolism associated with a pacemaker lead infection.",
-      "publication_types": [
-        "Case Reports",
-        "Journal Article"
-      ],
-      "topics": [
-        "imaging",
-        "infectious"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13742841/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42997829",
-      "pmid": "42997829",
-      "doi": "10.1016/j.ncrna.2026.08.002",
-      "title": "Long non-coding RNAs in monocyte/macrophage-mediated immune dysregulation and organ injury in sepsis: mechanistic insights and therapeutic potential.",
-      "authors": [
-        "Li W",
-        "Xie Z",
-        "Yang D",
-        "Liu Y",
-        "Zhou Y",
-        "Yu M",
-        "Fan Y",
-        "Xue M",
-        "Yang Y",
-        "Huang W"
-      ],
-      "journal": "Non-coding RNA research",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "Sepsis is a life-threatening organ dysfunction characterized by a dysregulated host response that oscillates between hyperinflammation and immunosuppression. Monocytes and macrophages are pivotal players in the immunopathogenesis of sepsis, driving both the initial cytokine storm and the subsequent state of immunosuppression. There remains an urgent need for new therapeutic approaches that effectively target monocytes and macrophages. As some of the most promising targets for RNA therapeutics (RNATx), which regulate molecular networks in a cell type-restricted manner, long non-coding RNAs (lncRNAs) are emerging as critical regulators of monocyte and macrophage functions, influencing their polarization and alterations during sepsis. This review systematically synthesizes current knowledge on how lncRNAs regulate the two immune states of sepsis-hyperinflammation and immunosuppression-in these monocytes and macrophages. We also examine the organ-specific effects of lncRNA-mediated macrophage dysfunction in sepsis-induced lung, liver, kidney, cardiac, and brain injury. By clarifying the molecular mechanisms of lncRNA action, we discuss their potential as therapeutic targets, providing insight into novel precision medicine strategies for sepsis management.",
-      "publication_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "topics": [
-        "critical-care"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13742852/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42997813",
-      "pmid": "42997813",
-      "doi": "10.1016/j.ijcrp.2026.200723",
-      "title": "Suspected nimesulide-associated hypersensitivity myocarditis presenting as ST-elevation myocardial infarction: A case report.",
-      "authors": [
-        "Wang W",
-        "Xie P"
-      ],
-      "journal": "International journal of cardiology. Cardiovascular risk and prevention",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "Hypersensitivity myocarditis caused by NSAIDs can mimic acute STEMI, yet nimesulide as the trigger of primary myocardial injury has rarely been documented. This article reports a 57-year-old male who developed rash and persistent chest pain after taking nimesulide for fever due to respiratory syncytial virus infection. Electrocardiogram revealed ST-segment elevation in leads V2-V3, and the patient was admitted with acute heart failure and shock. Norepinephrine was administered to maintain circulation. Suspected nimesulide-associated hypersensitivity myocarditis was considered based on elevated eosinophil count, medication history and rash. Following methylprednisolone therapy and hemodynamic stabilization, coronary angiography showed no vascular lesions. Cardiac magnetic resonance demonstrated myocardial edema and mid-wall injury of the interventricular septum. Continued glucocorticoid treatment resulted in marked improvement in the patient's symptoms and laboratory findings, with SCAI shock stage improving from stage C on admission to stage A at discharge.Follow-up cardiac magnetic resonance at 3-month after onset showed complete resolution of myocardial injury without fibrosis. Clinicians should be alert to this rare cardiac adverse reaction of nimesulide.",
-      "publication_types": [
-        "Case Reports",
-        "Journal Article"
-      ],
-      "topics": [
-        "heart-failure",
-        "imaging"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13742473/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42997599",
-      "pmid": "42997599",
-      "doi": "10.1002/puh2.70437",
-      "title": "Helicobacter pylori, Betel Quid Chewing, and Endoscopic Pathology in Dyspeptic Patients: A Cross-Sectional Analytical Study.",
-      "authors": [
-        "Ahmed MU",
-        "Ahmad I",
-        "Tanu S",
-        "Mithila MT",
-        "Haque ANMI",
-        "Athina RT",
-        "Bhowmik RC",
-        "Jahangir Alam M",
-        "Asaduzzaman M"
-      ],
-      "journal": "Public health challenges",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "BACKGROUND: Helicobacter pylori (H. pylori) infection and betel quid (BQ) chewing are both highly prevalent in South Asia and are independently implicated in upper gastrointestinal mucosal injury, yet their joint contribution to endoscopic pathology in dyspeptic patients is poorly characterised. We aimed to describe the exposure profile of dyspeptic patients with and without endoscopic pathology, quantify the individual and joint associations of H. pylori and BQ use with pathology and explore trends with BQ exposure.\n\nMETHODS: In this cross-sectional analytical study, 211 consecutive dyspeptic patients attending a tertiary gastroenterology department were classified as having endoscopic pathology (Group A, n = 141) or a normal endoscopic examination (Group B, n = 70). H. pylori status, BQ exposure (including a cumulative 'BQ-Quid-Years' index), and body mass index (BMI) were recorded, and multivariable logistic regression, additive-interaction analysis and dose-response modelling were performed.\n\nRESULTS: Group A patients were older (median 40 vs. 31 years, p = 0.009) and more often male (58.2% vs. 41.4%, p = 0.039) than Group B. Pathology prevalence rose stepwise from 52.2% in patients negative for both H. pylori and BQ use to 72.5% in patients positive for both (trend p = 0.076). The relative excess risk due to interaction (RERI) showed no clear evidence of departure from additivity (-0.16, 95% confidence interval [CI] -1.14 to 0.39), although the wide interval does not exclude synergistic or sub-additive effects. After multivariable adjustment, male sex (adjusted odds ratio [aOR] 3.01, 95% CI 1.50-6.04, p = 0.002) and, more modestly, age (aOR 1.02, 95% CI 1.00-1.05, p = 0.039) were independently associated with pathology; H. pylori (aOR 1.38, p = 0.353) and BQ use (aOR 1.66, p = 0.219) showed positive but non-significant associations.\n\nCONCLUSIONS: Male sex was the most robust, independently associated correlate of endoscopic pathology in dyspeptic patients, and age showed a more modest, independent association.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "gastro-hepatology",
-        "infectious"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13742375/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42997559",
-      "pmid": "42997559",
-      "doi": "10.1016/j.ejro.2026.100824",
-      "title": "Ultra-high-pitch photon-counting computed tomography (PCCT) versus ultra-high-pitch dual-source computed tomography (DSCT) for coronary artery disease evaluation in transcatheter aortic valve implantation (TAVI) patients.",
-      "authors": [
-        "Mecking I",
-        "von der Stück M",
-        "Corban E",
-        "Frick M",
-        "Schröder J",
-        "Iwa R",
-        "Kuhl CK",
-        "Dirrichs T"
-      ],
-      "journal": "European journal of radiology open",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "RATIONALE AND OBJECTIVES: To compare radiation dose and image quality of coronary artery reconstructions obtained from non-coronary-dedicated transcatheter aortic valve implantation (TAVI) planning CT scans using ultra-high-pitch photon-counting CT (PCCT) and ultra-high-pitch energy-integrating detector dual-source CT (EID-DSCT; hereafter referred to as DSCT), including assessment of the feasibility of coronary artery evaluation according to the Coronary Artery Disease Reporting and Data System (CAD-RADS).\n\nMATERIALS AND METHODS: Retrospective study on consecutive patients with aortic valve stenosis (AS) undergoing contrast-enhanced TAVI planning CT, either PCCT or DSCT between August 2021 and June 2023. CT dose index (CTDI) and dose length product (DLP) were used to calculate the effective radiation dose (eRD). Signal-to-noise ratio (SNR) and contrast-to-noise ratio (CNR) were calculated using standardized region-of-interest (ROI) analysis. Coronary arteries were evaluated by three independent radiologists using 5-point Likert scales followed by a classification according to the CAD-RADS system.\n\nRESULTS: 187 patients (83 female, median age 82, IQR: 76-84) underwent 190 CT-examinations, 103 PCCT (54.2%) and 87 (45.8%) DSCT. Three patients underwent both PCCT and DSCT for clinical reasons. Mean CTDI and DLP were significantly lower in PCCT compared to DSCT (21.9 vs. 52.8 and 607.9 vs. 906.8, respectively; both p < 0.001), with a correspondingly lower mean effective radiation dose (eRD) in PCCT compared to DSCT (10.3 ± 5.4 mSv vs. 15.4 ± 5.6 mSv, p < 0.001). While both SNR and CNR were lower in PCCT than in DSCT (SNR: 35.28 ± 11.63 in PCCT vs. 45.6 ± 16.3 in DSCT, p < 0.001; CNR: 49.25 ± 13.31 in PCCT vs. 57.42 v ± 22.55 in DSCT, p = 0.004), PCCT outperformed DSCT in every one of the eleven visual image categories. Overall image quality was rated as good or excellent in 71.8% (74/103) of PCCT vs. 19.5% (17/87) of DSCT scans. Coronary reconstructions were rated as good or excellent in 72.8% (75/103) of PCCT vs. 20.7% of DSCT datasets. CAD-RADS [1-5] rating was possible in 68.9% (71/103) of PCCT vs. 39.1% (34/87) of DSCT datasets.\n\nCONCLUSION: Photon-counting computed tomography (PCCT) allows for significantly improved assessability of the coronary arteries in TAVI planning CT compared with dual-source CT (DSCT), while achieving a substantially lower radiation dose.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "coronary",
-        "imaging"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13742263/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42997061",
-      "pmid": "42997061",
-      "doi": "10.1016/j.jtauto.2026.100409",
-      "title": "Distinct risk factors for thrombosis in systemic lupus erythematosus and primary Sjögren's syndrome: A large Chinese cohort study with arterial-venous distinction.",
-      "authors": [
-        "Xia M",
-        "Peng D",
-        "Xie H",
-        "Song G",
-        "Zhang G",
-        "He S",
-        "Sun H",
-        "Ding Z",
-        "Shen H",
-        "Chen F"
-      ],
-      "journal": "Journal of translational autoimmunity",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "OBJECTIVE: This study aimed to compare the overall incidence and arterial-venous distribution of thrombosis, identify independent predictors of total and subtype-specific events, develop a prediction model, and evaluate the discriminative performance of risk factors in systemic lupus erythematosus (SLE) and primary Sjögren's syndrome (pSS).\n\nMETHODS: This retrospective study included 955 SLE patients and 558 pSS patients from a single center. Cox proportional hazards regression was used to determine independent risk factors for thrombosis. Discriminative ability was assessed using the time-dependent area under the curve (AUC) and Harrell's concordance index (C-index).\n\nRESULTS: Median follow-up was 10 years (interquartile range [IQR] 8-12) for SLE and 9 years (IQR 7-12) for pSS. In multivariable analysis, independent risk factors for total thrombosis in SLE were hypertension (hazard ratio [HR] 1.523, 95% confidence interval [CI] 1.213-2.135, P = 0.03), lupus nephritis (HR 1.822, 95% CI 1.225-2.883, P < 0.0001), smoking history (HR 3.613, 95% CI 2.426-4.631, P < 0.0001), and positive lupus anticoagulant (LA) (HR 3.213, 95% CI 2.311-4.157, P < 0.0001); for pSS, they were diabetes (HR 1.913, 95% CI 1.112-3.245, P = 0.023), elevated platelet count (HR 3.115, 95% CI 1.672-6.779, P = 0.006), and positive LA (HR 2.611, 95% CI 1.697-3.782, P < 0.0001). The SLE prediction model yielded a C-index of 0.752 (95% CI 0.71-0.79), with 3-, 5-, and 10-year time-dependent AUCs of 0.778, 0.761, and 0.755. Beyond conventional discriminative metrics, positive likelihood ratio (LR+) and negative likelihood ratio (LR-) were calculated to evaluate the clinical practicality of the prediction models. In pSS, the combined discriminative capacity was limited, with a C-index of 0.665 (95% CI 0.587-0.743) and corresponding AUCs of 0.600, 0.606, and 0.639.\n\nCONCLUSION: The underlying risk-factor profiles differ fundamentally between SLE and pSS. The SLE prediction model demonstrates acceptable-good discriminative performance and may serve as a guide for thrombotic risk stratification. Routine LA screening, alongside standardized management of modifiable cardiovascular risk factors, should be incorporated into long-term thromboprophylaxis strategies for both diseases.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "hematology"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13740883/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42997056",
-      "pmid": "42997056",
-      "doi": "10.1016/j.plabm.2026.e00564",
-      "title": "From laboratory to point of care: Clinical performance and validation of bSens.INR for prothrombin time and INR monitoring.",
-      "authors": [
-        "Moreira JK",
-        "de Mello Jantzch GV",
-        "da Silva Moraes D",
-        "Serafini BF",
-        "Souza MG",
-        "Hocevar MA",
-        "Bernasconi RR",
-        "Dos Santos FS",
-        "Carreira WH"
-      ],
-      "journal": "Practical laboratory medicine",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "BACKGROUND: Anticoagulant therapy with vitamin K antagonists, particularly warfarin, requires periodic monitoring of prothrombin time (PT) and the International Normalized Ratio (INR) to maintain patients within the therapeutic range and reduce thromboembolic and hemorrhagic risks. Point-of-care (POC) devices may improve the accessibility and frequency of anticoagulation monitoring.\n\nOBJECTIVES: To evaluate the clinical performance of bSens.INR, a POC system for quantitative PT/INR determination, by comparison with a laboratory reference method and assessment of precision and usability.\n\nPATIENTS/METHODS: Clinical validation included 77 participants and 200 capillary blood determinations performed in duplicate (400 bSens.INR tests), with corresponding venous samples analyzed by laboratory reference methods. Accuracy, repeatability, intermediate precision, and usability were assessed. Potential interfering factors were evaluated descriptively and exploratorily.\n\nRESULTS: Overall, 98,5% of results met the predefined accuracy acceptance criteria, demonstrating adequate agreement with the laboratory reference method. Accuracy decreased at INR values above 3.7. All duplicate measurements met the repeatability acceptance criteria, with variability below 10%. Intermediate precision and usability assessments further supported system performance under the evaluated conditions. Exploratory assessment of potential interfering factors did not establish causal relationships but identified factors warranting further investigation.\n\nCONCLUSIONS: bSens.INR demonstrated adequate clinical performance for PT/INR determination under the evaluated conditions. These findings provide clinical evidence supporting its regulatory evaluation by the Brazilian Health Regulatory Agency (ANVISA). Further studies should investigate higher INR ranges, potential interfering factors, and real-world performance, including self-monitoring.",
-      "publication_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "topics": [
-        "hematology"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13740864/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42997048",
-      "pmid": "42997048",
-      "doi": "10.1016/j.ajpc.2026.101694",
-      "title": "Re: Fan J, Hu Y, Zhang J, Chen J, Yuan Y, Yu B. associations between artificial sweeteners and cardiovascular disease, stroke, and diabetes: A Mendelian randomization study. Am J Prev Cardiol 2025;24:101325. DOI: 10.1016/j.ajpc.2025.101325.",
-      "authors": [
-        "Dash S",
-        "Paterson AD"
-      ],
-      "journal": "American journal of preventive cardiology",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "",
-      "publication_types": [
-        "Letter"
-      ],
-      "topics": [
-        "neurology"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13740850/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42997017",
-      "pmid": "42997017",
-      "doi": "10.1016/j.jointm.2026.06.006",
-      "title": "Sepsis-associated atrial fibrillation: Current insights and research priorities for standardized care.",
-      "authors": [
-        "Leslie AC",
-        "Abdelgawwad O",
-        "Hozayen S"
-      ],
-      "journal": "Journal of intensive medicine",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "Sepsis-associated atrial fibrillation (SAAF) is a common but serious complication in critically ill patients that is characterized by new-onset atrial fibrillation (AF) during sepsis. This secondary type of arrhythmia typically resolves with sepsis treatment but is associated with substantial morbidity and mortality, including prolonged hospital stays, high recurrence rates of AF, and increased risks of heart failure, stroke, and short-term and long-term mortality. In contrast to primary AF, no standardized guidelines have been established for SAAF. To support the development of evidence-based protocols, we conducted a comprehensive review to synthesize the current knowledge of SAAF. Here, we highlight the definition, incidence, and risk factors of SAAF and distinguish it from primary AF and other types of secondary AF, including postoperative and post-myocardial infarction AF. We also describe the multifactorial pathophysiologic mechanisms of SAAF involving systemic inflammation, cytokine release, autonomic dysfunction, myocardial injury, and hemodynamic stress. Key outcomes of patients with SAAF and other types of secondary AF are compared, including in-hospital mortality, long-term AF recurrence, and stroke risk. Furthermore, we discuss various management strategies for SAAF, including methods of rhythm control and rate control in patients with SAAF. Anticoagulation recommendations and challenges for patients with SAAF are highlighted, particularly with respect to thrombotic risk, bleeding risk, and anticoagulation use. We propose a process for anticoagulation decisions in SAAF, which are challenging due to the dynamic interplay between sepsis-induced coagulopathy and thromboembolic risk. Finally, we provide a summary of future research priorities to support large-scale, multicenter trials to define evidence-based protocols that are critical for improving outcomes in this high-risk population.",
-      "publication_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "topics": [
-        "electrophysiology",
-        "heart-failure",
-        "hematology",
-        "neurology"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13740840/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42997016",
-      "pmid": "42997016",
-      "doi": "10.1016/j.ajpc.2026.101735",
-      "title": "Dyslipidemia management in athletes: A comparative commentary on the 2026 ACC/AHA/Multisociety Guideline and contemporary sports cardiology recommendations.",
-      "authors": [
-        "Garba DL",
-        "Zahid S",
-        "Blumenthal RS",
-        "Barouch LA"
-      ],
-      "journal": "American journal of preventive cardiology",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "Coronary artery disease (CAD) is the leading cause of exercise-related sudden cardiac death in athletes older than 35 years, and dyslipidemia is one of its principal modifiable drivers. The 2026 ACC/AHA/Multisociety Guideline on the Management of Blood Cholesterol introduces several advances directly relevant to athletes, including restored LDL-C treatment targets, universal lipoprotein(a) [Lp(a)] measurement, the PREVENT-ASCVD risk equations, expanded options for selective coronary artery calcium (CAC) scoring, and a more aggressive approach to lipid-lowering therapy (LLT). However, sports cardiology guidelines and consensus statements offer important caveats that must be reconciled with these general-population recommendations: existing risk calculators, including PREVENT, do not reliably estimate cardiovascular risk in athletes, and routine CAC scoring is not recommended in athletes at low calculated risk. This commentary compares and contrasts general-population dyslipidemia recommendations with athlete-specific guidance from contemporary sports cardiology consensus documents, highlights recent evidence on Lp(a), wearable-derived training load, and risk score performance across the physical activity spectrum, and proposes a five-step clinical framework, refined to reflect athlete-specific risk stratification, for dyslipidemia evaluation and management in this population.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "coronary"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13740857/",
       "source": "PubMed"
     }
   ]
