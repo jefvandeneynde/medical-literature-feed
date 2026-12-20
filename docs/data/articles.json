@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T19:52:13.363802+00:00",
+  "generated_at": "2026-12-20T01:04:11.369397+00:00",
   "articles": [
     {
       "id": "pmid:43212758",
@@ -27363,6 +27363,564 @@
       "source": "PubMed"
     },
     {
+      "id": "pmid:43196837",
+      "pmid": "43196837",
+      "doi": "10.1182/bloodadvances.2026021862",
+      "title": "Measles Prevention in Hematological Malignancy and Cellular Therapy Patients: A FAQ Style Joint Clinical Guidance by ASH and ASTCT.",
+      "authors": [
+        "Shahid Z",
+        "Kamboj M",
+        "Carpenter PA",
+        "Chemaly RF",
+        "Dadwal SS",
+        "Pergam SA",
+        "Pillai AB",
+        "Rana M",
+        "Waghmare A",
+        "King KY"
+      ],
+      "journal": "Blood advances",
+      "date": "2026-12-20",
+      "year": 2026,
+      "abstract": "Measles, a highly contagious vaccine-preventable viral illness, has resurged in the United States amid declining vaccination rates, despite extensive evidence supporting the safety and efficacy of the measles, mumps, and rubella (MMR) vaccine. Recent outbreaks and projections of potential re-endemicity underscore renewed public health risk. Patients with hematologic malignancies and recipients of immunotherapy or hematopoietic cell transplantation are particularly vulnerable to severe outcomes from measles, including death, due to immunosuppression, impaired vaccine responses, and ineligibility for vaccination. Clinical diagnosis in this population may be challenging, as classic manifestations can be absent. In this context, herd immunity is critical to protect these high-risk groups. This joint guidance from the American Society of Hematology and the American Society for Transplantation and Cellular Therapies provides clinician-focused recommendations in a question-and-answer format, synthesizing available cohort data and expert consensus to support prevention, diagnosis, and management of measles in immunocompromised patients.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "hematology"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43181112",
+      "pmid": "43181112",
+      "doi": "10.28920/dhm56.4.498",
+      "title": "Overlapping dive data in a systematic review of 2D cardiac ultrasound protocols for venous gas emboli grading.",
+      "authors": [
+        "Plogmark O",
+        "Hjelte C",
+        "Frånberg O"
+      ],
+      "journal": "Diving and hyperbaric medicine",
+      "date": "2026-12-20",
+      "year": 2026,
+      "abstract": "",
+      "publication_types": [
+        "Letter"
+      ],
+      "topics": [
+        "imaging"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43181109",
+      "pmid": "43181109",
+      "doi": "10.28920/dhm56.4.491-494",
+      "title": "Paroxysmal atrial fibrillation in a saturation diver: clinical management in a remote hyperbaric environment.",
+      "authors": [
+        "Longobardi P",
+        "D'Alessandro F",
+        "Marabotti C"
+      ],
+      "journal": "Diving and hyperbaric medicine",
+      "date": "2026-12-20",
+      "year": 2026,
+      "abstract": "Paroxysmal atrial fibrillation during saturation diving presents a distinctive clinical challenge because definitive hospital assessment and immediate evacuation are not possible while the diver remains under pressure. We report a case of atrial fibrillation occurring in a healthy 41-year-old professional saturation diver during decompression from a maximum storage depth of 143 m. The diver remained haemodynamically stable and the diagnosis was established using a hyperbaric-compatible electrocardiographic monitoring system. Following multidisciplinary remote consultation, accelerated decompression and an increase in inspired oxygen partial pressure were considered but rejected. Rate control with verapamil was prescribed and the standard decompression schedule was maintained. Sinus rhythm was restored and remained stable on serial electrocardiographic monitoring until surfacing, after which the diver was transferred to hospital for cardiological assessment. This case illustrates the importance of diagnostic capability within the saturation system, continuous clinical surveillance and access to remote specialist consultation. In a clinically stable diver, an acute arrhythmia does not necessarily require modification of the planned decompression schedule. Management should balance the cardiovascular condition against the additional physiological and operational risks associated with altering decompression.",
+      "publication_types": [
+        "Case Reports",
+        "Journal Article"
+      ],
+      "topics": [
+        "electrophysiology"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43181107",
+      "pmid": "43181107",
+      "doi": "10.28920/dhm56.4.482-486",
+      "title": "Hyperbaric oxygen therapy after nipple-sparing mastectomy: a potential pressure-related complication associated with indwelling surgical drains.",
+      "authors": [
+        "Tokoçin M",
+        "Pars O"
+      ],
+      "journal": "Diving and hyperbaric medicine",
+      "date": "2026-12-20",
+      "year": 2026,
+      "abstract": "Hyperbaric oxygen therapy (HBOT) is increasingly used to treat ischaemic mastectomy flaps after implant-based breast reconstruction, but the management of closed-suction drains during treatment has received little attention. We describe two patients who developed extensive subcutaneous emphysema immediately after HBOT. Both had undergone bilateral nipple-sparing mastectomy with immediate direct-to-implant reconstruction and received HBOT for suspected flap ischaemia. At the time of treatment, bilateral 100-mL Jackson-Pratt drains remained unclamped and in active suction mode. After the first treatment session, both patients developed abrupt breast swelling with palpable crepitus. Chest radiography demonstrated extensive subcutaneous and periprosthetic air without pneumothorax, consistent with a pressure-related process. In the first patient, delayed wound healing and secondary infection were successfully managed conservatively, and implant removal was avoided. The second patient developed complete wound dehiscence with implant exposure, requiring implant removal and immediate reconstruction of the soft-tissue defect with a pedicled lateral intercostal artery perforator flap. A pressure-related mechanism involving residual air within the drain reservoir is overwhelmingly the most likely explanation. During chamber pressurisation, residual air may have been displaced through the drain tubing into the operative cavity. Reviewing drain status before HBOT and considering temporary clamping during treatment, followed by immediate restoration and confirmation of suction, may help prevent similar complications.",
+      "publication_types": [
+        "Case Reports",
+        "Journal Article"
+      ],
+      "topics": [
+        "infectious"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43181105",
+      "pmid": "43181105",
+      "doi": "10.28920/dhm56.4.459-477",
+      "title": "Benefits and harms of hyperbaric oxygen therapy to treat long COVID: a living systematic review.",
+      "authors": [
+        "Boet S",
+        "Yoo Y",
+        "Kong J",
+        "Cléroux A",
+        "Ly V",
+        "Nehme M"
+      ],
+      "journal": "Diving and hyperbaric medicine",
+      "date": "2026-12-20",
+      "year": 2026,
+      "abstract": "INTRODUCTION: Most patients recover from acute COVID within weeks, but some experience persistent symptoms known as 'long COVID', for which effective treatments remain limited. Hyperbaric oxygen therapy (HBO) has been suggested as a potential intervention based on its physiological mechanisms. This living systematic review provides an update on the benefits and harms of HBO for long COVID.\n\nMETHODS: Medline, Embase, Scopus, CENTRAL, CINAHL, and AMED were searched from December 2019 to November 21, 2025. Independent reviewers screened records, extracted data, and assessed risk of bias. Certainty of evidence was evaluated using the GRADE approach. Data were synthesised narratively.\n\nRESULTS: Of 2,722 references retrieved, 12 publications from eight cohorts (639 patients) met the inclusion criteria, including three randomised controlled trials (RCTs) (95 patients receiving HBO). Clinical effects varied substantially by treatment protocol. An Israeli RCT cohort (40 sessions) reported improvements in clinical symptoms, quality of life, and imaging markers, whereas two European sham-controlled RCTs using 10-session protocols found no significant difference between groups. Observational studies and the large prospective registry generally reported improvement in quality of life, though a minority of patients, particularly those with severe symptoms or post-exertional malaise, experienced functional deterioration. Overall certainty of evidence GRADE was low to very low.\n\nCONCLUSIONS: Evidence from three RCT cohorts is conflicting, and of low to very low certainty, possibly due to protocol heterogeneity, inconsistency, and placebo effects. While one RCT and observational studies using ≥ 40 sessions reported improvements in selected patients, a harm signal in more severely affected individuals highlights the need for careful patient selection and monitoring. Larger well designed multi-centre RCTs with standardised protocols and outcome measures are urgently needed and should include higher session numbers (e.g., 40 sessions), as potential effects might differ according to treatment dose.",
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Review"
+      ],
+      "topics": [
+        "systematic-reviews"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43103687",
+      "pmid": "43103687",
+      "doi": "10.1016/j.pnpbp.2026.112030",
+      "title": "Connectome-based prediction of impulsivity dimensions and selective spatial correspondence with dopamine transporter topography.",
+      "authors": [
+        "Shao J",
+        "Lv Q",
+        "Wang X",
+        "Peng S",
+        "Lin P"
+      ],
+      "journal": "Progress in neuro-psychopharmacology & biological psychiatry",
+      "date": "2026-12-20",
+      "year": 2026,
+      "abstract": "BACKGROUND: Impulsivity is a prevalent behavioral dimension across psychiatric disorders. Three impulsivity subdomains are established, including motor impulsivity (IM), attentional impulsivity (IA), and non-planning impulsivity (InP). However, whether these dimensions rely on dissociable connectomic substrates and map onto distinct molecular profiles remains unclear. Here, we characterized multiscale neural substrates of distinct impulsivity dimensions using connectome-based predictive modeling and spatial molecular analyses.\n\nMETHODS: We recruited 202 participants (122 patients, 80 healthy controls) and acquired resting-state functional magnetic resonance imaging (fMRI) data. We applied connectome-based predictive modeling to estimate individual-level impulsivity from whole-brain functional connectivity. Based on consensus predictive network node strength, we further explored spatial associations with neurotransmitter receptor distributions, transcriptomic profiles, and pathway and cell-type enrichment analyses.\n\nRESULTS: Uncorrected permutation tests suggested significant prediction of IM (r = 0.469, ppermutation = 0.025) and InP (r = 0.419, ppermutation = 0.035) from whole-brain connectivity, but not IA or total scores; neither prediction survived Benjamini-Hochberg correction (FDR-adjusted p = 0.065 and 0.105, respectively). IM and InP predictive networks showed minimal overlap (Jaccard = 0.053). Exploratory analysis identified a negative association between node strength of the positive InP 90% consensus network and dopamine transporter (DAT) density (ρ = -0.190, pspin = 0.0048, FDR-adjusted p = 0.024), with no significant findings for other PET templates, networks, or transcriptomic analyses.\n\nCONCLUSIONS: Overall, the IM and InP consensus edge sets showed modest differentiation, with additional overlap between each dimension and the total-score network. The CPM findings were nominal and did not survive within-phenotype FDR correction. The isolated DAT correspondence was exploratory and requires independent replication before its neurobiological or biomarker implications can be established.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "imaging"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43103686",
+      "pmid": "43103686",
+      "doi": "10.1016/j.pnpbp.2026.112016",
+      "title": "Antistreptococcal and anti-basal ganglia antibody profiles, Toll-like receptor polymorphisms, and childhood GAS-like infections in persistent adult ADHD.",
+      "authors": [
+        "di Girolamo G",
+        "Malandrone F",
+        "Iaia N",
+        "Biasi F",
+        "Giachino DF",
+        "Oliva F"
+      ],
+      "journal": "Progress in neuro-psychopharmacology & biological psychiatry",
+      "date": "2026-12-20",
+      "year": 2026,
+      "abstract": "INTRODUCTION: We examined the association between persistent Attention Deficit/Hyperactivity Disorder (ADHD) and retrospectively reported Group A β-hemolytic Streptococcus (GAS)-like infections, basal ganglia autoimmunity, and genetic susceptibility to altered innate immune response.\n\nMETHODS: Adults with ADHD were compared with non-ADHD controls for childhood GAS-like infection history, anti-streptolysin O (ASO), anti-deoxyribonuclease B (anti-DNase B), and anti-basal ganglia antibody (ABGA) titres, and Toll-like receptor (TLR) 2, 4, and 9 single nucleotide polymorphisms. Sparse SNP tables were analyzed using two-sided Fisher's exact tests with a joint permutation-based minP sensitivity analysis. Firth regression included age and sampling season.\n\nRESULTS: Sixty-four ADHD patients and 36 controls were included. Recurrent childhood infections were more frequent in ADHD (51.6% vs. 27.8%; p = .036). Positivity rates were higher in ADHD for ASO (17.2% vs. 0.0%, p = .014), anti-DNase B (76.6% vs. 2.8%, p < .001), and ABGA (73.4% vs. 27.8%, p < .001), with higher median levels. The TLR9 -1237 T > C comparison was significant by Fisher's exact test (p = .048) but not after minP adjustment (p = .149). In the Firth model, anti-DNase B remained associated with ADHD (AOR = 1.04, 95% CI [1.02, 1.06], p < .001), whereas ABGA did not reach statistical significance (AOR = 1.22, 95% CI [0.99, 1.53], p = .060). TLR9 -1237 T > C was associated with ADHD with a wide confidence interval (AOR = 4.44, 95% CI [1.19, 19.25], p = .026).\n\nDISCUSSION: Persistent ADHD was associated with childhood GAS-like infection history and elevated anti-DNase B and ABGA titres. The TLR9 -1237 T > C finding was supported by the Fisher and multivariable Firth analyses but did not remain significant after correction for multiple SNP comparisons and requires independent replication.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "infectious"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43080077",
+      "pmid": "43080077",
+      "doi": null,
+      "title": "Effect of Spatial Distance From the Crash Scene to a Critical Care Center on Traffic Fatality Rates in Japan.",
+      "authors": [
+        "Iizuka S",
+        "Morita S",
+        "Tsuchiya A",
+        "Miura N",
+        "Yasuoka T"
+      ],
+      "journal": "The Tokai journal of experimental and clinical medicine",
+      "date": "2026-12-20",
+      "year": 2026,
+      "abstract": "OBJECTIVE: To evaluate the association between spatial distance from the traffic-crash scene to the nearest critical care center and traffic-crash fatality in Japan.\n\nMETHODS: Using National Police Agency Traffic Accident Statistics Open Data for 2022-2024, we calculated the great-circle distance from each crash site to the nearest of 312 critical care centers, stratified crashes into 1-km bands, and grouped crashes into < 5 km, 5-15 km, and ≥ 15 km categories to compare fatality rate, crash type, roadway configuration, and time of day.\n\nRESULTS: Fatality rate rose approximately linearly with distance: 0.50% (< 5 km), 0.92% (5-15 km), and 2.29% (≥ 15 km), a 7.1-fold increase beyond 30 km versus the 0-1 km band. Crashes < 5 km were predominantly intersection- and pedestrian-related, whereas crashes ≥ 15 km were disproportionately single-lane, straight-road and single-vehicle events.\n\nCONCLUSION: Spatial distance to the nearest critical care center was strongly and consistently associated with traffic-crash fatality in Japan, reflecting systematic distance-related differences in crash patterns. Because this was an ecological, unadjusted analysis using great-circle distance as a proxy for transport time, an independent causal effect cannot be inferred. As 90% of crashes occur within 15 km of existing centers, time-based distance reduction via HEMS and physician-staffed ambulances appears more realistic than new facility construction.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "critical-care",
+        "research-methods"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43080076",
+      "pmid": "43080076",
+      "doi": null,
+      "title": "SAPHO Syndrome Mimicking Multiple Bone Metastases in a Patient With Breast Cancer.",
+      "authors": [
+        "Suzuki Y",
+        "Mizuno M",
+        "Morioka T",
+        "Saito Y",
+        "Sugiyama T",
+        "Tajiri T"
+      ],
+      "journal": "The Tokai journal of experimental and clinical medicine",
+      "date": "2026-12-20",
+      "year": 2026,
+      "abstract": "A 58-year-old postmenopausal woman was diagnosed with a left breast mass on ultrasonography during a medical checkup and visited our department for a thorough examination. Ultrasonography revealed an irregular hypoechoic mass in the left upper quadrant region with microcalcifications measuring 40 mm in size, and a diagnosis of ductal carcinoma in situ was made by core needle biopsy. Preoperative breast MRI showed a high-signal lesion in the vertebral body that was suspicious of bone metastasis, and vertebral MRI and PET scan showed the same findings. A vacuum assisted biopsy was performed again, but since the diagnosis of non-invasive cancer was made, a systemic examination was performed to suspect metastasis from other organs, but the primary organ was unclear. She had a past medical history of palmoplantar pustulosis for 3 years and this case involved multiple bone lesions in a patient with breast cancer that were clinically considered most consistent with SAPHO syndrome after multidisciplinary clinical evaluation, while acknowledging that histological confirmation of the bone lesions was not obtained.",
+      "publication_types": [
+        "Case Reports",
+        "Journal Article"
+      ],
+      "topics": [
+        "imaging"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43064101",
+      "pmid": "43064101",
+      "doi": "10.1016/j.pnpbp.2026.112014",
+      "title": "Cross-tissue transcriptome-wide association analyses prioritize the 17q21.31 locus in autism spectrum disorder.",
+      "authors": [
+        "Li X",
+        "Zhang Y",
+        "Li R",
+        "Liu Y",
+        "Hu X",
+        "Yang S",
+        "Jin H",
+        "Wang B",
+        "Wang B",
+        "Tian Y",
+        "Liang Z",
+        "Cheng Y",
+        "Shi J",
+        "Liu Y",
+        "Qiu S"
+      ],
+      "journal": "Progress in neuro-psychopharmacology & biological psychiatry",
+      "date": "2026-12-20",
+      "year": 2026,
+      "abstract": "Autism spectrum disorder (ASD) has a complex genetic architecture, and the regulatory transcripts underlying common-variant associations with ASD risks remain incompletely resolved. We integrated ASD genome-wide association summary statistics with genetically predicted expression across 29 GTEx v8 tissues using Joint-Tissue Imputation (JTI) and FUSION, followed by summary-data-based Mendelian randomization (SMR), regional conditional/joint analysis, colocalization and comparison with external ASD molecular evidence. All-tissue false-discovery-rate correction identified 264 significant JTI gene-tissue associations representing 64 genes and 561 FUSION associations representing 128 genes, with an overlap of 40 genes between JTI and FUSION and 152 unique genes in the union set. Brain eQTL and mQTL SMR identified 22 and 21 significant probes, respectively, while analyses across 16 non-brain tissues identified 59 significant probe-tissue associations. TWAS signals converged at 17q21.31. Conditional/joint FUSION retained only the Brain Cerebellar Hemisphere MAPT-AS1 model among 353 significant associations in the primary regional analysis, with the same model retained in an extended-window sensitivity analysis. BrainMeta-ASD colocalization was completed for 23 probes; none met the prespecified criterion for strong colocalization, and MAPT showed the highest PP·H4 (0.5052). Among the 152 union genes, 82 were supported by at least one of the Huang, Matoba or Gandal studies and 15 by at least two; MAPT and XRN2 were the only genes supported by all three data sets. MAPT-AS1 was supported by Matoba et al. in H-MAGMA analysis and is classified as a Category 2 gene in SFARI Gene, while Walker et al. provided additional developmental-brain context through prenatal-brain TWAS. These findings prioritize 17q21.31 as an ASD-associated locus supported across multiple genetic and regulatory evidence layers.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "research-methods"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43035195",
+      "pmid": "43035195",
+      "doi": "10.1016/j.pnpbp.2026.112004",
+      "title": "Differential neural mechanisms of hypnosis and progressive muscle relaxation in reducing social anxiety symptoms.",
+      "authors": [
+        "Ma L",
+        "Wei W",
+        "Deng W",
+        "Chang J",
+        "Xiao M",
+        "Yin W",
+        "Chen M",
+        "Lei H",
+        "Wang K",
+        "Li N",
+        "Li X"
+      ],
+      "journal": "Progress in neuro-psychopharmacology & biological psychiatry",
+      "date": "2026-12-20",
+      "year": 2026,
+      "abstract": "BACKGROUND: Hypnosis (HYP) and progressive muscle relaxation (PMR) are effective for social anxiety disorder (SAD), but their neural mechanisms remain unclear. This study compared their effects on brain activity and connectivity during emotional face processing.\n\nMETHODS: Forty-five participants with high social anxiety symptoms were randomized to HYP (n = 24) or PMR (n = 21) and assessed before and after 6 sessions using the Liebowitz Social Anxiety Scale and fMRI. 23 matched healthy controls (HC) served as baseline controls. Brain activation and generalized psychophysiological interaction (gPPI) analyses were conducted.\n\nRESULTS: At baseline, SAD group versus HC showed higher LSAS scores, slower emotional face RTs, and reduced activation in occipital, postcentral, prefrontal/temporal regions, caudate, putamen, and thalamus. After intervention, both groups had lower LSAS scores. PMR increased RTs while HYP did not. HYP selectively decreased activation in the left superior frontal gyrus (lSFG) for negative stimuli and in the right superior temporal gyrus for neutral stimuli, whereas PMR showed no such effects. Both interventions reduced activation in the caudate, putamen, and thalamus. gPPI revealed that HYP increased lSFG-posterior cingulate cortex connectivity under negative stimuli, while PMR decreased this connectivity.\n\nCONCLUSIONS: Both interventions alleviated SAD symptoms via limbic modulation; however, HYP more strongly targeted fronto-temporal regions and cognitive-attentional networks, suggesting partially distinct neural mechanisms from PMR.\n\nCLINICAL TRIALS REGISTRATION: Chinese Clinical Trial Registry (ChiCTR1900022651).",
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "topics": [
+        "clinical-trials"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43033891",
+      "pmid": "43033891",
+      "doi": "10.1016/j.pnpbp.2026.112006",
+      "title": "Mu (μ) opioid receptors (MOP) in food addiction.",
+      "authors": [
+        "Meir K",
+        "Era IH",
+        "Tolentino L",
+        "Muhammad AB",
+        "Lutfy K"
+      ],
+      "journal": "Progress in neuro-psychopharmacology & biological psychiatry",
+      "date": "2026-12-20",
+      "year": 2026,
+      "abstract": "The 21st century has been plagued with obesity worldwide, mostly in developed countries where access to food is plentiful. Obesity can be a precursor for many other diseases, such as hypertension, hyperlipidemia, type 2 diabetes mellitus, etc. Therefore, the underlying mechanism of obesity must be understood to cease its progression to other morbidities. There are two aspects of food intake: homeostatic feeding, which regulates energy intake so that the organism has a balanced energy level, and the hedonic feeding, which often causes the organism to consume food greater than its metabolic needs due to the food palatability and motivational alterations. The opioid system, specifically the mu (μ) opioid receptor (MOP), has been heavily implicated in playing an important role in both of these feeding processes. This article aims to review the literature regarding the role of the MOP on different aspects of food intake, including homeostatic and hedonic feeding, binge eating, as well as the existence of sexual dimorphism in food intake regulation via MOP.",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "topics": [
+        "endocrine",
+        "prevention"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43008842",
+      "pmid": "43008842",
+      "doi": "10.1016/j.pnpbp.2026.112001",
+      "title": "Neurochemical signatures of morphometric network reorganization in Duchenne muscular dystrophy: Links to cognition and behavior.",
+      "authors": [
+        "Niu X",
+        "Zhang S",
+        "Cheng B",
+        "Xu K",
+        "Zhang X",
+        "Song Y",
+        "Fu H",
+        "Xu R",
+        "Xu T",
+        "Wan J",
+        "Zhou Z",
+        "Zhang H",
+        "Yang C",
+        "Ren Y",
+        "Hu Q",
+        "Wang X",
+        "Cai X",
+        "Guo Y",
+        "Xu H"
+      ],
+      "journal": "Progress in neuro-psychopharmacology & biological psychiatry",
+      "date": "2026-12-20",
+      "year": 2026,
+      "abstract": "OBJECTIVE: Duchenne muscular dystrophy (DMD) is associated with neurocognitive behavior problems and regional morphometric abnormalities, yet large-scale brain network reorganization and its molecular correlations remain unclear. Here, we explored whether remodeling of the individual-level morphological similarity network (MSN) in DMD aligns with specific neurotransmitter systems and associates with cognitive, behavioral, and motor performance.\n\nMETHODS: We studied 111 boys with DMD and 80 age- and sex-matched healthy controls (HCs). Individual MSNs were derived from T1-weighted MRI. Global and nodal graph-theoretical metrics were compared between groups, and network-based statistics (NBS) were used to identify altered subnetworks. Spatial correlations linked altered MSN maps to normative PET/SPECT neurotransmitter maps, and Spearman correlations related MSN alterations and neurochemical indices to clinical measures.\n\nRESULTS: The global small-world organization of MSNs was preserved. However, boys with DMD showed increased degree centrality (DC) in the bilateral hippocampus and left cerebellar lobule 3, and decreased DC in the right cerebellar lobule 7b. NBS identified a cerebellar-frontotemporal-subcortical morphological circuit characterized by reduced morphological similarity. MSN alterations showed significant spatial associations with dopaminergic, serotonergic, GABAergic, glutamatergic, cholinergic, and endocannabinoid systems, and the strength of these associations and network disruption were associated with poorer cognitive, motor, and behavioral performance.\n\nCONCLUSIONS: Children with DMD exhibit MSN remodeling centered on a cerebellar-frontotemporal-subcortical morphological circuit that is neurochemically coupled to specific neurotransmitter systems and linked to cognitive, behavioral, and motor deficits. This study elucidates potential neurochemical mechanisms underlying neurobehavioral abnormalities in DMD and may provide biological insights to inform the development of neuromodulation-based therapeutic strategies.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "imaging",
+        "research-methods"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43003196",
+      "pmid": "43003196",
+      "doi": "10.1016/j.pnpbp.2026.111999",
+      "title": "Structural changes in the dorsolateral prefrontal cortex following a randomized clinical trial of virtual reality-based cognitive remediation in mood and schizophrenia spectrum disorders.",
+      "authors": [
+        "Macoveanu J",
+        "Olde T",
+        "Jespersen AE",
+        "Lumbye A",
+        "Vinberg M",
+        "Glenthøj LB",
+        "Nordentoft M",
+        "Sankar A",
+        "Knudsen GM",
+        "Miskowiak KW"
+      ],
+      "journal": "Progress in neuro-psychopharmacology & biological psychiatry",
+      "date": "2026-12-20",
+      "year": 2026,
+      "abstract": "INTRODUCTION: Cognitive impairments are common in patients with mood disorders (MD) and schizophrenia spectrum disorders (SSD) and impair quality of life. Developing pro-cognitive treatments is hindered by limited understanding of the biology underlying cognitive impairment and improvement. This structural magnetic resonance imaging (MRI) study examined the neural correlates of cognitive improvement following a Virtual-Reality-based Cognitive Remediation Therapy (VR-CRT) intervention.\n\nMETHODS: Patients underwent eight VR-CRT or VR-control treatment sessions during a four-week period. The study population included data from a transdiagnostic subsample of 41 symptomatically stable, cognitively impaired patients with MD or SSD (VR-CRT: n = 22; VR-control: n = 19) with baseline structural MRI data of which 33 (VR-CRT: 20; VR-control: n = 13) also underwent MRI at treatment completion. Neuropsychological assessment was completed both pre- and post-treatment and additionally at three-month post-treatment follow-up.\n\nRESULTS: Gray matter volume in the VR-CRT group increased over time in the right caudal middle frontal gyrus (MFG) compared to VR-control. Secondary hypothesis-driven analysis showed a similar increase in right caudal MFG thickness for VR-CRT patients. These structural changes were not associated with treatment-related cognitive improvement. However, greater left rostral MFG thickness at baseline was associated with more cognitive improvement over time in the VR-CRT group.\n\nCONCLUSION: This study demonstrates treatment-related structural changes in the right caudal MFG and suggests that baseline left rostral MFG thickness may represent a candidate marker of cognitive improvement within the VR-CRT group. These findings support further investigation of MFG structure as a marker of brain response and cognitive treatment outcome. This trial was registered with ClinicalTrials.gov, NCT06038955, and is completed.",
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "topics": [
+        "clinical-trials"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:42993920",
+      "pmid": "42993920",
+      "doi": "10.1200/JCO-25-02761",
+      "title": "Image-Based Consensus Molecular Subtyping Refines Prognostication in Stage II/III Colorectal Cancer: A Retrospective Analysis of the SCOT Trial.",
+      "authors": [
+        "Lafarge MW",
+        "Harkin A",
+        "Iveson T",
+        "Saunders M",
+        "Adams DJ",
+        "Oien K",
+        "Maka N",
+        "Gilroy K",
+        "Hay J",
+        "Hild B",
+        "Berg I",
+        "Edwards J",
+        "Sansom O",
+        "Kelly C",
+        "Tomlinson I",
+        "imCMS Consortium; S:CORT Consortium; TransSCOT Consortium",
+        "Kerr R",
+        "Maughan TS",
+        "Domingo E",
+        "Church D",
+        "Koelzer VH",
+        "imCMS Consortium, S:CORT Consortium, TransSCOT Consortium"
+      ],
+      "journal": "Journal of clinical oncology : official journal of the American Society of Clinical Oncology",
+      "date": "2026-12-20",
+      "year": 2026,
+      "abstract": "PURPOSE: Risk stratification in localized colorectal cancer (CRC) remains inadequate. Transcriptome-based classifiers such as consensus molecular subtyping (CMS) improve this, but are challenging to implement. We determined the performance of a novel image-based method for CRC CMS subtyping (imCMS) using routine pathology images from the SCOT trial and investigated association of imCMS subtypes with clinicopathologic and tumor molecular and immune factors, treatment benefit, and survival.\n\nMETHODS: We applied a novel imCMS classifier to stage II/III CRCs from the SCOT trial (ISRCTN59757862) which examined 3 versus 6 months of adjuvant oxaliplatin-based chemotherapy following curative-intent surgery. We determined correlates of imCMS subgroups and investigated imCMS prognostic and predictive value for CRC recurrence-free interval, overall survival (OS), and survival after CRC recurrence (SAR) by univariable and multivariable Cox regression.\n\nRESULTS: A total of 2,816 cases were informative for imCMS classification, of which 664 (24%) were imCMS1 (immune), 987 (35%) imCMS2 (canonical), 433 (15%) imCMS3 (metabolic), 653 (23%) imCMS4 (mesenchymal), and 79 (3%) of mixed subtype. Analysis confirmed expected associations of imCMS1 with deficient DNA mismatch repair (dMMR) and imCMS3 with KRAS mutation and revealed substantially lower intraepithelial CD8+ and intrastromal FoxP3+ T-cell infiltrate (CD8IE-FoxP3IS) in imCMS4 tumors. imCMS classification was strongly prognostic independent of clinicopathologic factors, dMMR, and CD8IE-FoxP3IS in multivariable analysis but did not predict differential benefit from chemotherapy duration or regimen. The combination of imCMS with CD8IE-FoxP3IS groups defined CRC subgroups with substantially different recurrence risk. Analysis of OS and SAR revealed notable discordance in imCMS3 and imCMS4 prognostic value before and after relapse.\n\nCONCLUSION: imCMS classification improves CRC prognostication beyond existing tumor factors and is potentially deliverable in clinical practice. imCMS prediction of therapeutic benefit requires further study.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "guidelines"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:42970668",
+      "pmid": "42970668",
+      "doi": "10.1200/JCO-26-01393",
+      "title": "Immunochemotherapy for Borderline Resectable or Locally Advanced Pancreatic Cancer: A Randomized Controlled Trial.",
+      "authors": [
+        "Bai X",
+        "Li X",
+        "Chen Y",
+        "Zhang X",
+        "Zhang X",
+        "Zhang Q",
+        "Ma T",
+        "Yu Y",
+        "Luo H",
+        "Yang J",
+        "Jia L",
+        "Qiao G",
+        "Gao S",
+        "Zhang M",
+        "Shen Y",
+        "Wu J",
+        "Yu J",
+        "Que R",
+        "Sun K",
+        "Xiao W",
+        "Xue X",
+        "Jiang T",
+        "Liang T"
+      ],
+      "journal": "Journal of clinical oncology : official journal of the American Society of Clinical Oncology",
+      "date": "2026-12-20",
+      "year": 2026,
+      "abstract": "PURPOSE: The optimal treatment strategy for patients with borderline resectable pancreatic cancer (BRPC) and locally advanced pancreatic cancer (LAPC) remains undefined. We evaluated whether the addition of programmed cell death protein 1 blockade to modified FOLFIRINOX improves outcomes compared with modified FOLFIRINOX alone.\n\nMETHODS: In this open-label, randomized phase II trial, patients with histologically confirmed BRPC or LAPC were randomly assigned (1:1) to receive modified FOLFIRINOX plus toripalimab (immunochemotherapy) or modified FOLFIRINOX alone (chemotherapy). Treatment response was assessed every 2 months, and surgical eligibility was determined by a multidisciplinary team. The primary end point was event-free survival (EFS) in the intention-to-treat population.\n\nRESULTS: Between April 2019 and March 2025, 392 patients were randomly assigned to immunochemotherapy (n = 196) or chemotherapy (n = 196). After a median follow-up of 39.6 months, immunochemotherapy significantly improved EFS compared with chemotherapy (median, 11.1 v 9.6 months; hazard ratio [HR], 0.74 [95% CI, 0.60 to 0.92]; P = .007). The median overall survival (OS) was 20.6 versus 17.1 months (HR, 0.81; 95% CI, 0.63 to 1.03). Objective response rates were 30.1% (59/196) and 18.9% (37/196), respectively. Tumor resection rates were 42.3% (83/196) and 43.9% (86/196), and R0 resection rates were 84.1% (69/82) and 74.7% (62/83), respectively. Prespecified subgroup analyses suggested improved EFS and OS in BRPC but not LAPC. Grade 3 or higher adverse events occurred in 47.9% (93/194) and 49.2% (96/195) of patients receiving immunochemotherapy and chemotherapy, respectively. Grade III or higher postoperative complications occurred in 30.1% (25/83) and 25.6% (22/86) of resected patients.\n\nCONCLUSION: The addition of PD-1 blockade to modified FOLFIRINOX significantly improved EFS without increasing treatment-related toxicity or surgical morbidity in patients with BRPC or LAPC.",
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Clinical Trial, Phase II"
+      ],
+      "topics": [
+        "clinical-trials"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:42918384",
+      "pmid": "42918384",
+      "doi": "10.1016/j.ejphar.2026.179465",
+      "title": "Pharmacodynamic evaluation of the novel vancomycin derivative LYSC98.",
+      "authors": [
+        "Wang XK",
+        "Li X",
+        "Lu FF",
+        "Wang PH",
+        "Wu HG",
+        "Ma MY",
+        "Hu XX",
+        "Nie TY",
+        "Li GQ",
+        "Li CR",
+        "Yang XY",
+        "You XF"
+      ],
+      "journal": "European journal of pharmacology",
+      "date": "2026-12-20",
+      "year": 2026,
+      "abstract": "LYSC98 is a novel synthetic derivative from chemical modification of vancomycin. In this study, the antibacterial efficacy of LYSC98 was systematically evaluated against multiple clinically significant pathogens using Minimal Inhibitory Concentration (MIC) determination and murine systemic and neutropenic thigh infection models. LYSC98 was active against Gram-positive strains, with MICs generally higher or comparable to vancomycin against vancomycin susceptible isolates; however, it demonstrated elevated activity against vancomycin-resistant Enterococci (VRE), with MICs more than 8 folds lower than vancomycin. In both animal models, LYSC98 was active against methicillin-resistant S. aureus (MRSA), vancomycin-intermediate S. aureus (VISA), penicillin-intermediate S. pneumoniae (PISP), penicillin-resistant S. pneumoniae (PRSP), and VRE. In the systemic infection model, the median effective doses (ED50s) of LYSC98 against MRSA, VISA, PISP, PRSP, and VRE strains were significantly lower than those of vancomycin, and either not significantly different from or significantly lower than those of teicoplanin. In the neutropenic thigh infection model, two intravenous administrations of LYSC98 at 2, 4, and 8 mg/kg achieved 2.30-4.93 log10 CFU/thigh reductions against MRSA strains relative to the 24 h infection control, significantly greater than vancomycin at the corresponding doses; relative to the bacterial burden at the start of therapy (2 h control), net killing was achieved at 4 and 8 mg/kg against both strains, whereas at 2 mg/kg the burden remained at or above baseline. These results indicate that, within the strains, doses and models tested, LYSC98 is active against the Gram-positive species examined and is more effective than vancomycin in selected infection models.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "infectious"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:42918382",
+      "pmid": "42918382",
+      "doi": "10.1016/j.ejphar.2026.179466",
+      "title": "Resolving the dual nature of NADPH oxidase 4 in cardiac fibrosis for selective therapeutic targeting: A narrative review.",
+      "authors": [
+        "Prajapati D",
+        "Das P"
+      ],
+      "journal": "European journal of pharmacology",
+      "date": "2026-12-20",
+      "year": 2026,
+      "abstract": "Cardiac fibrosis is a common route leading to heart failure and arrhythmia. However, there are no cardio-selective antifibrotic drugs currently approved. NADPH oxidase 4 (NOX4), which predominantly produces hydrogen peroxide and requires no cytosolic activator subunits, is regulated by expression, protein stability and post-translational modification. Its intracellular organelle localisation makes it a potential redox-medicine target. Setanaxib, the first dual NOX1/NOX4 inhibitor under clinical development, is not NOX4-selective and remains unapproved. This narrative review of MEDLINE literature presents genetic, mechanistic, pharmacological and clinical evidence of associations between NOX4 and cardiac fibrosis in cardiomyocytes, fibroblasts, endothelial and immune cells, including effects of cardiovascular drugs. NOX4 can have pro-fibrotic effects through TGF-β1/Smad activation, regulated cardiomyocyte death, inflammatory signals and atrial/ventricular ion-channel remodelling. Yet, genetic studies report divergent findings reflective of context-dependent influences. NOX4 in the endoplasmic reticulum and mitochondria-associated membranes may promote autophagy and survival, whereas persistent high NOX4-derived ROS in stressed myocardium results in mitochondrial injury and fibrosis. Endothelial NOX4 seems mainly protective. Dual NOX1/NOX4 inhibition and preferential NOX4-targeting have been shown to have antifibrotic effects in pre-clinical cardiac models, although there is no clinical evidence. Divergences may be explained on four axes: ROS level, subcellular compartment, cell type and disease-state. A reasonable approach to translating NOX4-targeted pharmacology into cardiac antifibrotic therapy would be to adopt strategies that are specific to compartment and cell type.",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "topics": [
+        "electrophysiology",
+        "heart-failure"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
       "id": "pmid:42906503",
       "pmid": "42906503",
       "doi": "10.1016/j.vaccine.2026.129268",
@@ -27432,6 +27990,50 @@
       "source": "PubMed"
     },
     {
+      "id": "pmid:42896129",
+      "pmid": "42896129",
+      "doi": "10.1200/JCO-25-02843",
+      "title": "Hypofractionated Versus Conventionally Fractionated Postmastectomy Radiotherapy With Internal Mammary Node Irradiation for High-Risk Breast Cancer (HypoMast-IMNI): A Randomized Phase III Trial.",
+      "authors": [
+        "Wang X",
+        "Zhang X",
+        "Chen X",
+        "Yang Z",
+        "Mei X",
+        "Zhang L",
+        "Meng J",
+        "Shi W",
+        "Luo J",
+        "Jin K",
+        "Gu Y",
+        "Mo M",
+        "Zhang Z",
+        "Yu K",
+        "Liu G",
+        "Wu J",
+        "Shao Z",
+        "Guo X",
+        "Yu X",
+        "Ma J"
+      ],
+      "journal": "Journal of clinical oncology : official journal of the American Society of Clinical Oncology",
+      "date": "2026-12-20",
+      "year": 2026,
+      "abstract": "PURPOSE: When coverage of internal mammary nodes (IMN) is required, the efficacy and safety of hypofractionated regimens within postmastectomy radiotherapy (PMRT) remain to be established. This study evaluated hypofractionated radiotherapy (HypoRT) in patients with high-risk, operable breast cancer undergoing PMRT with IMN irradiation (IMNI).\n\nMETHODS: In this phase III noninferiority trial, eligible patients with high-risk disease after mastectomy (including pT1-4N2-3, pT3-4N1, or pT1-2N1 disease with additional high-risk factors) were randomly assigned (1:1) to HypoRT (42.56 Gy in 16 fractions) or conventionally fractionated radiotherapy (ConvRT; 50 Gy in 25 fractions), both targeting the chest wall and regional lymph nodes, including the IMN. The primary end point was locoregional recurrence (LRR). Secondary end points were distant metastasis-free survival (DMFS), breast cancer recurrence-free survival (BCRFS), disease-free survival (DFS), overall survival (OS), and treatment-related toxicity. The trial is registered with ClinicalTrial.gov (identifier: NCT03856372).\n\nRESULTS: Between September 2018 and July 2022, 1,494 patients were randomly assigned. After a median follow-up of 58.1 months in the modified intention-to-treat population (n = 1,429), the 5-year cumulative incidence of LRR was 1.7% (95% CI, 0.9 to 2.9) with HypoRT and 2.2% (95% CI, 1.3 to 3.5) with ConvRT (hazard ratio, 0.69 [95% CI, 0.32 to 1.51]), meeting the noninferiority criterion (P = .017). No significant differences were observed in 5-year DMFS, BCRFS, DFS, or OS. Grade 3 acute skin toxicity was significantly lower with HypoRT (1.7% v 12.2%, P < .001). The incidence of grade ≥2 radiation pneumonitis and pulmonary fibrosis was low and comparable between arms, with no ischemic cardiac events recorded.\n\nCONCLUSION: For patients with high-risk, operable breast cancer requiring PMRT with IMNI, the 16-fraction HypoRT regimen is noninferior to ConvRT for locoregional control, offers a superior acute toxicity profile, and demonstrates excellent cardiopulmonary safety.",
+      "publication_types": [
+        "Journal Article",
+        "Clinical Trial, Phase III",
+        "Randomized Controlled Trial",
+        "Equivalence Trial"
+      ],
+      "topics": [
+        "clinical-trials"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
       "id": "pmid:42893625",
       "pmid": "42893625",
       "doi": "10.1016/j.vaccine.2026.129237",
@@ -27454,6 +28056,688 @@
       ],
       "topics": [
         "infectious"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:42892509",
+      "pmid": "42892509",
+      "doi": "10.1016/j.ejphar.2026.179422",
+      "title": "Amifostine attenuates pressure overload-induced cardiac hypertrophy and metabolic remodeling via the SIRT1/PPAR-α axis in rats.",
+      "authors": [
+        "Shahbazian M",
+        "Imani A",
+        "Faghihi M",
+        "Seyyedebrahimi SS",
+        "Rahimi M",
+        "Rakhshan K"
+      ],
+      "journal": "European journal of pharmacology",
+      "date": "2026-12-20",
+      "year": 2026,
+      "abstract": "Pathological cardiac hypertrophy induced by chronic pressure overload is accompanied by significant metabolic disturbances, including impaired myocardial lipid metabolism. This study ascertained whether the cytoprotective agent amifostine (WR-2721) exerts cardioprotective effects along pressure overload-induced remodeling and whether these effects are linked to modulation of the SIRT1/PPAR-α axis. Male Wistar rats (n = 24) were assigned to Sham, abdominal aortic constriction (AAC), and AAC + amifostine (200 mg/kg, i.p., weekly for 8 weeks) groups, with amifostine administered concurrently with hypertrophic stress. The cardiac structure and function were appraised using echocardiography and histological analyses, with the expression of SIRT1, PPAR-α, and key regulators of lipid metabolism examined by Western blotting. Amifostine treatment was associated with attenuation of pressure overload-induced cardiac hypertrophy, reflected by lower heart and lung weight ratios, preservation of functional indices, and diminished myocardial fibrosis. At the molecular level, amifostine administration was accompanied by relative normalization of SIRT1 and PPAR-α expression, elevated levels of fatty acid oxidation-related proteins, and suppression of lipogenic markers. These findings suggest that amifostine mitigates pressure overload-induced cardiac remodeling and is associated with improved myocardial metabolic homeostasis, accompanied by favorable changes in the expression of SIRT1, PPAR-α, and lipid metabolism-related proteins. While these observations support the potential involvement of the SIRT1/PPAR-α signaling pathway, further mechanistic studies are required to establish its causal role in mediating the cardioprotective effects of amifostine.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "imaging"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:42887811",
+      "pmid": "42887811",
+      "doi": "10.1016/j.ejphar.2026.179443",
+      "title": "Isorhapontigenin alleviates sepsis-induced acute lung injury by targeting the RAF1-ERK1/2-CXCL10 axis to inhibit CXCR3+ neutrophil recruitment.",
+      "authors": [
+        "Jiang AL",
+        "Sun C",
+        "Luo DR",
+        "Liang YY",
+        "Qin Z",
+        "Zhang WY",
+        "Jiang ZH",
+        "Wang MR",
+        "Luo HH",
+        "Zhu BW",
+        "Qu YB",
+        "Li L",
+        "Jiang Y"
+      ],
+      "journal": "European journal of pharmacology",
+      "date": "2026-12-20",
+      "year": 2026,
+      "abstract": "Sepsis is a life-threatening organ dysfunction syndrome resulting from a dysregulated host response to infection and is characterized by persistent hyperinflammation followed by immunosuppression. Isorhapontigenin (ISO), a natural stilbene derivative found in Chinese herbs and grapes, possesses potent antioxidant and anti-inflammatory properties; however, its potential therapeutic role in sepsis remains unclear. In this study, we investigated the protective effects of ISO against sepsis-induced multi-organ injury and the underlying molecular mechanisms. Using a murine model of sepsis, we observed that ISO administration considerably suppressed the expression of the pro-inflammatory cytokines interleukin (IL)-1β, IL-6, and tumor necrosis factor-α in the tissues. Furthermore, ISO treatment markedly improved survival rates and attenuated pathological damage in the liver and lung. Transcriptomic profiling revealed that ISO confers protection by modulating inflammatory cascades and inhibiting chemokine-mediated immune cell migration. Notably, C-X-C motif chemokine ligand 10 (CXCL10) was identified as a key hub gene. Mechanistically, ISO directly binds to RAF proto-oncogene serine/threonine-protein kinase (RAF1) and inhibits the RAF1-extracellular signal-regulated kinase 1/2 (ERK1/2) signaling pathway, thereby downregulating CXCL10 expression and preventing excessive infiltration of C-X-C motif chemokine receptor 3-positive (CXCR3+) neutrophils into pulmonary tissue. In conclusion, our findings demonstrate that ISO mitigates sepsis-induced lung injury via the RAF1/ERK1/2/CXCL10 axis, providing a potential mechanistic basis for further investigation of ISO as a therapeutic candidate for sepsis.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "critical-care",
+        "infectious"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:42879903",
+      "pmid": "42879903",
+      "doi": "10.1016/j.vaccine.2026.129242",
+      "title": "Protection of Omicron XBB.1.5 vaccine, previous infection, and their induced neutralizing antibodies against symptomatic SARS-CoV-2 infection during Omicron KP.3 wave.",
+      "authors": [
+        "Yamamoto S",
+        "Matsuda K",
+        "Maeda K",
+        "Mizoue T",
+        "Horii K",
+        "Oshiro Y",
+        "Inamura N",
+        "Nemoto T",
+        "Akahori Y",
+        "Takeuchi JS",
+        "Konishi M",
+        "Sugiura W",
+        "Ohmagari N"
+      ],
+      "journal": "Vaccine",
+      "date": "2026-12-20",
+      "year": 2026,
+      "abstract": "BACKGROUND: Data are limited on the protection of Omicron XBB.1.5 vaccine, previous infection, and their induced neutralizing antibodies against Omicron KP.3 infection.\n\nMETHODS: Among 1826 tertiary hospital staff in Tokyo who had received three or more doses of COVID-19 mRNA vaccines and provided blood samples in June 2024, we prospectively examined the associations of XBB.1.5 vaccination and previous infection (classified by the timing of the last infection as pre-Omicron XBB, Omicron XBB, or Omicron JN.1 waves) with the risk of symptomatic SARS-CoV-2 infection during the Omicron KP.3 wave (June to September 2024). In a nested case-control analysis, we compared pre-infection live-virus KP.3.3-neutralizing antibody titers between cases and 1: 1 propensity-score matched controls.\n\nRESULTS: XBB.1.5 vaccination was not associated with measurable protection against symptomatic infection (4%, 95% CI, -88 to 51). Previous infection conferred protection that increased with its recency: 26% (95% CI, -26 to 56) for pre-Omicron XBB, 44% (95% CI, 2 to 68) for Omicron XBB, and 89% (95% CI, 52 to 97) for Omicron JN.1 waves. Pre-infection KP.3.3-neutralizing titers tended to be lower in cases than in matched controls (GMT ratio 0.68, 95% CI, 0.35 to 1.33); KP.3.3-neutralizing activity was only modestly elevated by XBB.1.5 vaccination but markedly higher after recent JN.1 infection.\n\nCONCLUSIONS: During the Omicron KP.3 wave, when an updated vaccine was unavailable, XBB.1.5 vaccination administered approximately 7 months earlier conferred no measurable neutralizing activity or protection against symptomatic KP.3 infection. Previous SARS-CoV-2 infection, particularly recent JN.1-wave infection, affords substantial neutralizing titers and protection.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "infectious"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:42879901",
+      "pmid": "42879901",
+      "doi": "10.1016/j.vaccine.2026.129243",
+      "title": "Purpose in life and shingles vaccination and infection.",
+      "authors": [
+        "Sutin AR",
+        "Luchetti M",
+        "Mousa JJ",
+        "Stephan Y",
+        "Terracciano A"
+      ],
+      "journal": "Vaccine",
+      "date": "2026-12-20",
+      "year": 2026,
+      "abstract": "Purpose in life is a positive psychological resource associated with preventive behavior and better health outcomes in older adulthood. This study examines whether purpose is associated with likelihood of getting vaccinated against shingles and likelihood of having had shingles. Participants in the Health and Retirement Study (N = 14,066; Mage = 68.13, SD = 10.29) reported on their purpose in life. Vaccine uptake and having had shingles was aggregated across eight waves from 2008 to 2022. Every standard deviation of purpose was associated with a 16% higher likelihood of having received the shingles vaccine (OR = 1.16, 95% CI = 1.12-1.20). This association was independent of depressive symptoms and did not vary by sex, race, ethnicity, or education. The association was slightly stronger among relatively older adults, perhaps because the recommended age of vaccination changed during the study period. Purpose was unrelated to having had shingles. Leveraging purpose in life could be a promising target to increase uptake of the shingles vaccine.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "infectious"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:42874153",
+      "pmid": "42874153",
+      "doi": "10.1016/j.vaccine.2026.129259",
+      "title": "Intranasal immunization expressing S1 antigen can confer functionally sterile protection against an intranasal SARS-CoV-2 challenge in mice.",
+      "authors": [
+        "Ishii H",
+        "Miyauchi K",
+        "Harada S",
+        "Nakamura-Hoshi M",
+        "Seki S",
+        "Kaneda D",
+        "Okazaki M",
+        "Matano T"
+      ],
+      "journal": "Vaccine",
+      "date": "2026-12-20",
+      "year": 2026,
+      "abstract": "Currently approved COVID-19 vaccines have shown significant protective efficacy against disease onset and progression after SARS-CoV-2 infection. However, systemic immune responses induced by intramuscular vaccination have limited impact on protection of viral transmission. Intranasal vaccination is an important strategy for induction of mucosal immune responses for protection of viral transmission. Here, we investigated the potential of intranasal immunization expressing a SARS-CoV-2 spike (S) antigen to prevent SARS-CoV-2 infection in a mice model. Intranasal immunization with a Sendai virus vector expressing SARS-CoV-2 S1 domain fused with the trimerization domain of T4 fibritin induced neutralizing antibodies detected not only in plasma but also in bronchoalveolar lavage fluid (BALF) in BALB/c mice. After an intranasal challenge with a mouse-adapted SARS-CoV-2 strain QHmusX, all the unimmunized mice (n = 9) showed significant body weight loss and high viral load in BALF. In contrast, the intranasally-immunized mice (n = 8) had no detectable viral sgRNA nor infectious viruses in BALF except for one mouse with marginal level of sgRNA, showing no body weight loss. This study indicates that intranasal immunization expressing S1 antigen can confer functionally sterile protection against SARS-CoV-2 infection.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "infectious"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:42869875",
+      "pmid": "42869875",
+      "doi": "10.1016/j.vaccine.2026.129230",
+      "title": "Safety and immunogenicity of Thailand Government Pharmaceutical Organization (GPO) produced, COVID-19 vaccine, 10 μg HXP-GPOVac: A Phase III, double-blind, randomized trial in comparison with VAXZEVRIA.",
+      "authors": [
+        "Prasert K",
+        "Nakphook S",
+        "Kittiwatanachod J",
+        "Ditsungneon D",
+        "Sornwong K",
+        "Naosri S",
+        "Wirachwong P",
+        "Techatanawat I",
+        "Narakorn P",
+        "Surichan S",
+        "Flores J",
+        "Mercer LD",
+        "Polyak CS",
+        "Innis BL",
+        "Raghunandan R",
+        "Pittayawonganon C",
+        "Iamsirithaworn S",
+        "Sirilak S",
+        "Scott C",
+        "Montgomery MP",
+        "Davis WW",
+        "Praphasiri P"
+      ],
+      "journal": "Vaccine",
+      "date": "2026-12-20",
+      "year": 2026,
+      "abstract": "BACKGROUND: HXP-GPOVac is a Thailand-produced, egg-based, inactivated recombinant Newcastle disease virus (NDV)-chimera vaccine expressing a membrane-anchored, prefusion-stabilized SARS-CoV-2 spike (NDV-HXP-S), developed to expand vaccine access. This phase III trial evaluated the safety and immunogenicity of a single HXP-GPOVac dose in healthy or clinically stable Thai adults who had completed a two-dose primary series of an authorized COVID-19 vaccine.\n\nMETHODS: In this double-blind, randomized, active-controlled trial in Nakhon Phanom, Thailand, 4000 participants were randomized 3:1 to receive HXP-GPOVac or VAXZEVRIA (AstraZeneca, ChAdOx1 nCoV-19). Safety outcomes included incidence, severity, and vaccine-relatedness of adverse events (AEs). AE incidence was compared between vaccine groups using Chi-square or Fisher's exact test. Immunogenicity was assessed by pseudovirus neutralization assay for 50% neutralizing antibody titers (NT50) and ELISA for anti-Spike IgG. Non-inferiority was prespecified for NT50-based endpoints at day 14, defined by (i) a geometric mean concentration (GMC) ratio (HXP-GPOVac/VAXZEVRIA) with 95% CI lower bound >0.67 and (ii) a seroconversion rate (SCR) difference with 95% CI lower bound > -10%.\n\nRESULTS: Solicited AEs occurred in 43.7% of HXP-GPOVac recipients versus 53.5% of VAXZEVRIA recipients (p = 0.01). Most solicited AEs were mild. No vaccine-related serious AEs were reported. At day 14, the NT50 GMC ratio (HXP-GPOVac/VAXZEVRIA) was 0.83 (95% CI lower bound: 0.74), and the SCR difference was -2.35% (95% CI lower bound: -8.72%), both meeting non-inferiority criteria.\n\nCONCLUSION: HXP-GPOVac was well-tolerated and demonstrated non-inferior immunogenicity compared with VAXZEVRIA at 14 days after vaccination. These findings provide rationale for larger studies to assess HXP-GPOVac clinical efficacy.",
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Clinical Trial, Phase III",
+        "Comparative Study"
+      ],
+      "topics": [
+        "clinical-trials"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:42869874",
+      "pmid": "42869874",
+      "doi": "10.1016/j.vaccine.2026.129234",
+      "title": "Comparing two case definitions for including severe acute respiratory infection patients in influenza and COVID-19 vaccine effectiveness studies among older adults using the test-negative design: VEBIS hospital network, seven European countries, 2023/24.",
+      "authors": [
+        "Marques DFP",
+        "Howard J",
+        "Álvarez ML",
+        "Machado A",
+        "Duffy R",
+        "Túri G",
+        "Kuliese M",
+        "Popovici O",
+        "Petrović G",
+        "Lajot A",
+        "Dürrwald R",
+        "Cauchi JP",
+        "Trobajo-Sanmartín C",
+        "Husa P",
+        "Pozo F",
+        "Verdasca N",
+        "Wagner ER",
+        "Gómez V",
+        "Fitzgerald M",
+        "Oroszi B",
+        "Jančorienė L",
+        "Lazar M",
+        "Tabain I",
+        "Genderini FG",
+        "Hackmann C",
+        "Džiugytė A",
+        "Echeverria A",
+        "Součková L",
+        "Nicolay N",
+        "Bacci S",
+        "Nunes B",
+        "Rose AMC",
+        "VEBIS hospital network"
+      ],
+      "journal": "Vaccine",
+      "date": "2026-12-20",
+      "year": 2026,
+      "abstract": "INTRODUCTION: Two severe acute respiratory infection (SARI) case definitions (CDs) are often used in test-negative design (TND) hospital-based vaccine effectiveness (VE) studies. SARI-CD1 requires ≥1 symptom (cough, fever, shortness of breath, anosmia, ageusia, or dysgeusia); SARI-CD2 requires both fever and cough. Using VEBIS hospital network end-of-season 2023/24 data, we compared the effect of these CDs on influenza and COVID-19 VE estimates in Europe.\n\nMETHODS: Using the TND, we restricted analysis to seven countries recruiting patients using SARI-CD1; we created a subset of SARI patients also meeting SARI-CD2. Cases were RT-PCR-positive for influenza A(H1N1)pdm09, A(H3N2), or SARS-CoV-2; controls were influenza or SARS-CoV-2 RT-PCR-negative. We estimated VE among patients ≥65 years using logistic regression adjusted for country, onset date, age, sex, and chronic conditions. We estimated VE overall, by age group (65-79, ≥80 years) and time since vaccination (14-59, 60-119, ≥120 days). Absolute VE differences ≥10% were considered relevant.\n\nRESULTS: Patient characteristics and outcomes were similar across CDs. SARI-CD1 had slightly more vaccinated cases, with little difference in controls between the two CDs. For influenza, the absolute VE difference between SARI-CD1 and SARI-CD2 was 10% for influenza A(H1N1)pdm09 (34% vs 44%), 19% among those aged ≥80 years (21% vs 40%) and 18% at 60-119 days post-vaccination (4% vs 22%). For SARS-CoV-2, absolute VE differences were 11% overall (29% vs 40%), 11% among ≥80 years (33% vs 44%), and 12% at 60-119 days (34% vs 46%). All other absolute VE differences were < 10%.\n\nCONCLUSIONS: VE was similar for influenza A(H3N2), adults 65-79 years and 14-60 days post-vaccination. We observed signals of higher VE with SARI-CD2 for influenza A(H1N1)pdm09 and SARS-CoV-2, particularly among adults ≥80 years and ≥ 60 days post-vaccination, although 95% CIs overlapped. These signals suggest CDs may contribute to VE variability and VE studies should clearly indicate CDs used.",
+      "publication_types": [
+        "Journal Article",
+        "Comparative Study"
+      ],
+      "topics": [
+        "infectious"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:42863103",
+      "pmid": "42863103",
+      "doi": "10.1200/JCO-25-02326",
+      "title": "Development and Validation of a Blood Test Informed Risk Prediction Model for Lung Cancer-The Copenhagen Lung Cancer Risk Model (CPH-Lung).",
+      "authors": [
+        "Skov-Jeppesen SM",
+        "Kobylecki CJ",
+        "Egstrand S",
+        "Rasmussen TR",
+        "Jakobsen E",
+        "Hilberg O",
+        "Saghir Z",
+        "Kofoed KF",
+        "Bojesen SE"
+      ],
+      "journal": "Journal of clinical oncology : official journal of the American Society of Clinical Oncology",
+      "date": "2026-12-20",
+      "year": 2026,
+      "abstract": "PURPOSE: Lung cancer screening reduces lung cancer mortality, but identifying high-risk individuals remains difficult. We wanted to develop a blood test-based risk model (CPH-Lung) to improve risk stratification before image-based screening.\n\nMATERIALS AND METHODS: We included individuals from two prospective general population cohorts to model 6-year lung cancer risk; the Copenhagen General Population Study (CGPS) for training and the Copenhagen City Heart Study (CCHS) for validation. We analyzed clinical and biochemical variables from ever-smokers (689 cases and 1,924 controls) nested within CGPS to train a 6-year lung cancer risk model. CPH-Lung was validated in a cohort of ever-smokers age ≥50 years in the Copenhagen City Heart Study (CCHS, 3,195 individuals) and compared with the validated PLCOm2012 model.\n\nRESULTS: There were 689 and 68 events of 6-year lung cancer in the CGPS and the CCHS. In the CCHS validation study, the CPH-Lung versus the PLCOm2012 yielded AUCs of 0.783 (95% CI, 0.731 to 0.835) versus 0.720 (95% CI, 0.669 to 0.770) for detection of all 6-year lung cancers (P = .0059). The discrimination was similar in the CGPS. At specificity of 77.7% (as would have been achieved using currently applied screening criteria, eg, NELSON or NLST), sensitivities were 57.6% versus 39.2% in women (P < .0001) and 61.4% versus 54.7% in men (P = .004) for CPH-Lung versus PLCOm2012. The mean age at diagnosis was 68.2 years (standard deviation [SD], 7.50) in the 120 individuals with lung cancer predicted exclusively by CPH-Lung compared with 76.5 years (SD, 8.04) in the 37 individuals predicted exclusively by PLCOm2012 (P < .0001).\n\nCONCLUSION: After inclusion of blood test information, the CPH-Lung model was more sensitive in the Danish population than PLCOm2012 for prediction of 6-year lung cancer risk particularly among women and younger individuals.",
+      "publication_types": [
+        "Journal Article",
+        "Validation Study"
+      ],
+      "topics": [
+        "research-methods"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:42858679",
+      "pmid": "42858679",
+      "doi": "10.1016/j.vaccine.2026.129239",
+      "title": "Evaluation of the immunobiological properties of the attenuated strain CP-65 K for the development of a cowpox vaccine.",
+      "authors": [
+        "Muzarap D",
+        "Dzhaldybayeva A",
+        "Mambetaliyev M",
+        "Ostapchuk Y",
+        "Tuyskanova M",
+        "Tabys S",
+        "Sarsenkulova N",
+        "Valieva A",
+        "Kenzhebayeva M",
+        "Abdolla N",
+        "Kilibayev S",
+        "Azanbekova M",
+        "Aldayarov N",
+        "Myrzakhmetova B",
+        "Kutumbetov L",
+        "Rsaliev A",
+        "Abduraimov Y",
+        "Zhugunissov K"
+      ],
+      "journal": "Vaccine",
+      "date": "2026-12-20",
+      "year": 2026,
+      "abstract": "This study evaluated the suitability and immunobiological characteristics of the attenuated strain CP-65 K for the development of a cowpox vaccine. The attenuated strain CP-65 K was non-reactogenic in both laboratory and target animals and demonstrated higher immunogenicity than vaccinia virus (VACV) strains RIBSP-B and RIBSP-V, as well as the camelpox virus (CMLV) strain KM-40, supporting its potential as a live vaccine candidate. After 15 serial passages in lamb kidney cell culture, CP-65 K retained its infectious titer (6.50 ± 0.14 to 6.67 ± 0.08 log₁₀ TCID₅₀/mL) and induced specific antibodies in vaccinated rabbits by day 21 post-immunization, confirming phenotypic stability. Administration of vaccine doses ranging from 3162 to 316,200 TCID₅₀ to laboratory animals caused no clinically significant adverse effects or mortality. Subcutaneous immunization with 10,000 TCID₅₀ induced a strong humoral immune response, with neutralizing antibody titers ranging from 1:16 to 1:64 in the virus neutralization test (VNT) and enzyme-linked immunosorbent assay (ELISA) optical density values of 1.031-1.328. In vaccinated cattle, antigen-specific antibodies against cowpox virus (CPXV) were detected from day 14 after primary vaccination and increased following booster immunization. However, no statistically significant activation of T-cell responses, including changes in CD4+/CD8+ lymphocyte populations or expression of TNF-α, IFN-γ, and IL-4 after in vitro CPXV stimulation, was observed. Challenge infection with the epizootic strain Cowpox-CAM on day 30 post-vaccination did not induce clinical signs of cowpox in vaccinated animals, whereas control animals developed hyperthermia, characteristic skin lesions, local necrosis, and evidence of systemic infection. Histological analysis confirmed pronounced local dermal lesions in non-vaccinated cattle. Antigen-specific lymphocyte proliferation observed in vitro was not accompanied by statistically significant changes in proliferating CD4+ or CD8+ T-cell subsets, and the cellular origin of the proliferating population requires further phenotypic characterization.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "infectious"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:42854550",
+      "pmid": "42854550",
+      "doi": "10.1016/j.vaccine.2026.129231",
+      "title": "Influence of COVID-19 and COVID-19 rumours on trust and uptake of single-dose male HPV vaccination in the Add-Vacc cluster-randomised trial, northwest Tanzania.",
+      "authors": [
+        "Malibwa D",
+        "Lees S",
+        "Ewing V",
+        "Deogratias D",
+        "Hashim R",
+        "Mkungu G",
+        "Kapiga S",
+        "Hayes R",
+        "Baisley K",
+        "Changalucha J",
+        "Watson-Jones D",
+        "Kelly S"
+      ],
+      "journal": "Vaccine",
+      "date": "2026-12-20",
+      "year": 2026,
+      "abstract": "BACKGROUND: The COVID-19 pandemic impacted public health services and vaccination uptake globally. Trust in health services and vaccination programmes is critical for vaccine acceptance. Between 2020 and 2022, Tanzania shifted its acknowledgement of COVID-19 and its prevention strategies. National COVID-19 vaccination coverage reached 51% by April 2023. The Add-Vacc cluster-randomised trial (CRT) provided single-dose, human papillomavirus (HPV) vaccination to 14-18-year-old males in 2023-2024, the first time HPV vaccination was offered to young men in Tanzania. The Tanzania national vaccination programme promotes HPV vaccination for girls as the vaccine to prevent cervical cancer.\n\nOBJECTIVE: This qualitative study investigated the influence of vaccine and COVID-19 rumours on uptake of male HPV vaccination offered through the trial.\n\nMETHODS: Between May 2023 to May 2024, field teams collected rumours data using an electronic-rumours tracking tool, key informant interviews, in-depth interviews, focus group discussions and rapid ethnography with stakeholders including adolescents, parents, teachers, health workers and community leaders.\n\nRESULTS: Data from community members, including youth, indicated that changes in Tanzania's COVID-19 policies between 2020 and 2022 prompted mistrust and concerns about the trial vaccine. Documented concerns included questions regarding the motives of national leadership and vaccination programmes, rumours that the vaccine offered through the trial was a concealed COVID-19 vaccine or was for- depopulation or led to changes in fertility and/or male virility. Rapid assessment of trial-related rumours and responsive, ongoing community engagement activities to address rumours supported efforts to enhance vaccination uptake and acceptance.\n\nCONCLUSION: Shifting COVID-19 policies during the height of the SARS-CoV-2 pandemic subsequently influenced trust and HPV vaccine acceptance during the vaccination phase of the Add-Vacc CRT. Documenting and monitoring community concerns early in a project delivering a vaccine to a new population group can inform ongoing, dynamic community engagement aimed towards promoting dialogue and building trust across stakeholder groups and implementation teams.",
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "topics": [
+        "clinical-trials"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:42849224",
+      "pmid": "42849224",
+      "doi": "10.1016/j.vaccine.2026.129224",
+      "title": "Longitudinal SARS-CoV-2 mRNA vaccine immunogenicity in inflammatory bowel disease in relation to anti-TNF therapy and age: a prospective cohort study.",
+      "authors": [
+        "Mayr W",
+        "Knell AI",
+        "Boehm AK",
+        "Jäger M",
+        "Ennemoser L",
+        "Griesmacher A",
+        "Bellmann-Weiler R",
+        "Koch R",
+        "Tilg H",
+        "Posch W",
+        "Weiss G"
+      ],
+      "journal": "Vaccine",
+      "date": "2026-12-20",
+      "year": 2026,
+      "abstract": "BACKGROUND: Patients with inflammatory bowel disease (IBD) on immunomodulatory therapy may respond less well to vaccination. We followed humoral and cellular responses to SARS-CoV-2 vaccination over 12 months.\n\nMETHODS: In this single-centre, prospective cohort study, adults with IBD received mRNA vaccine under the Austrian national programme. Two doses were administered 28 days apart and a third dose 6-12 months after the first. S1-RBD IgG, live-virus 50% neutralisation titres (NT50) against wild-type, Delta, Omicron BA.1 and BA.2, and IFN-γ ELISpot responses were measured at baseline and after 3, 6 and 12 months. Associations with anti-TNF therapy and age were analysed with rank-based longitudinal models and with mixed-effects models adjusted for age and sex.\n\nRESULTS: All 53 twice-vaccinated, infection-naive patients seroconverted at 3 months. Geometric mean (GM) S1-RBD IgG peaked at 3 months (465.7 BAU/ml) and fell by 6 months (124.8 BAU/ml). At 3 months, GM NT50 values were lower against BA.1 (9.0) than against wild-type (24.2) or Delta (26.9), and 13 patients (24.5%) never reached a wild-type NT50 of 1:16. Anti-TNF therapy (32/53, 60.4%) was significantly associated with faster waning. At 6 months, adjusted geometric mean ratio versus other therapy was 0.31 (95% CI 0.20-0.49) for S1-RBD IgG and 0.22 (0.12-0.41) for wild-type NT50. Each additional year of age was associated with 2.4% lower wild-type NT50 (0.976 per year, 95% CI 0.962-0.990). In 33 thrice-vaccinated patients, intercurrent infection (15/33) raised S1-RBD IgG 4.6-fold more than the third dose alone, without a measurable gain in neutralisation. In the adjusted model, IFN-γ ELISpot responses did not differ between treatment groups.\n\nDISCUSSION: Anti-TNF therapy and higher age within a relatively young cohort were associated with lower and shorter-lived humoral responses, while cellular responses appeared comparatively preserved. These exploratory associations need confirmation in larger cohorts with clinical endpoints.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "infectious"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:42789828",
+      "pmid": "42789828",
+      "doi": "10.1200/JCO-26-00401",
+      "title": "Daratumumab Plus Bortezomib, Lenalidomide, and Dexamethasone in Newly Diagnosed Multiple Myeloma: Transplant-Ineligible Subgroup Analysis of CEPHEUS.",
+      "authors": [
+        "Usmani SZ",
+        "Facon T",
+        "Hungria V",
+        "Bahlis NJ",
+        "Venner CP",
+        "Braunstein M",
+        "Pour L",
+        "Marti JM",
+        "Basu S",
+        "Cohen YC",
+        "Matsumoto M",
+        "Suzuki K",
+        "Hulin C",
+        "Grosicki S",
+        "Legiec W",
+        "Beksac M",
+        "Maiolino A",
+        "Takamatsu H",
+        "Perrot A",
+        "Turgut M",
+        "Liu W",
+        "Wang J",
+        "Krevvata M",
+        "Stanziola J",
+        "Loi M",
+        "Van Brummelen EMJ",
+        "Lopez-Masi L",
+        "Rowe M",
+        "Carson RL",
+        "Zweegman S"
+      ],
+      "journal": "Journal of clinical oncology : official journal of the American Society of Clinical Oncology",
+      "date": "2026-12-20",
+      "year": 2026,
+      "abstract": "The phase III CEPHEUS trial (ClinicalTrials.gov identifier: NCT03652064) of patients with transplant-ineligible (TIE) or transplant-deferred newly diagnosed multiple myeloma (NDMM; N = 395) demonstrated improved overall minimal residual disease (MRD) negativity rates among patients achieving ≥complete response and progression-free survival (PFS) with daratumumab plus bortezomib, lenalidomide, and dexamethasone (DVRd) versus VRd. We present efficacy and safety outcomes in the CEPHEUS TIE subgroup (N = 289; DVRd, n = 144; VRd, n = 145). Patients were either age 18-70 years with ≥1 comorbidity likely to negatively affect tolerability of high-dose chemotherapy with autologous stem cell transplantation or age ≥70 years. At a median follow-up of 58.7 months, the MRD negativity rate (10-5) was 60.4% (DVRd) versus 39.3% (VRd; P = .0004). Rates of sustained MRD negativity (10-5) for ≥12 months (47.2% v 28.3%; P = .0010) and ≥24 months (40.3% v 22.8%; P = .0015) were significantly higher with DVRd. Risk of disease progression or death was 49% lower for DVRd versus VRd (hazard ratio [HR], 0.51 [95% CI, 0.35 to 0.74]; P = .0003). Although immature, overall survival favored DVRd (HR, 0.66 [95% CI, 0.42 to 1.03]). Adverse events were consistent with known safety profiles. This analysis demonstrates that the deep responses achieved with DVRd translate into improved PFS in patients with TIE NDMM, reinforcing DVRd as a standard of care.",
+      "publication_types": [
+        "Journal Article",
+        "Clinical Trial, Phase III",
+        "Randomized Controlled Trial",
+        "Multicenter Study"
+      ],
+      "topics": [
+        "clinical-trials"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:42749007",
+      "pmid": "42749007",
+      "doi": "10.1016/j.ejphar.2026.179343",
+      "title": "Farnesol mitigates post-infarction ventricular remodeling via pharmacological modulation of the SPHK2/S1P/SMAD3 axis.",
+      "authors": [
+        "Su C",
+        "Chen H",
+        "Yan Y",
+        "Li B",
+        "Chen Q",
+        "Chen Z",
+        "Luo Y"
+      ],
+      "journal": "European journal of pharmacology",
+      "date": "2026-12-20",
+      "year": 2026,
+      "abstract": "Pathological ventricular remodeling following myocardial infarction (MI) is driven by dysregulated pro-fibrotic signaling and metabolic maladaptation. This study aimed to investigate whether farnesol, an endogenous mevalonate pathway intermediate with cardioprotective properties, mitigates post-MI fibrotic remodeling by pharmacologically modulating sphingolipid metabolism. MI was induced in C57BL/6 mice via permanent coronary artery ligation, followed by daily intragastric administration of farnesol (2 mg/kg) for 14 days. Cardiac structural and functional indices, alongside inflammatory and fibrotic cascades, were evaluated. The underlying molecular mechanisms were elucidated using transcriptomic and untargeted metabolomic profiling. In vivo target validation was achieved through pharmacological blockade of sphingosine kinase 2 (SPHK2) using opaganib. Farnesol treatment significantly preserved left ventricular systolic function and attenuated interstitial fibrosis. At the cellular level, farnesol facilitated inflammatory resolution by reducing acute neutrophil infiltration and promoting reparative M2 macrophage polarization, while restraining aberrant myofibroblast activation. Multi-omics integration revealed that farnesol modulated sphingolipid metabolism by selectively upregulating SPHK2 and increasing sphingosine-1-phosphate (S1P) synthesis. Activation of the SPHK2/S1P axis subsequently attenuated pro-fibrotic signaling via transforming growth factor-beta (TGF-β)/SMAD3. Crucially, targeted in vivo inhibition of SPHK2 with opaganib substantially reversed farnesol-induced suppression of SMAD3 and its downstream cardioprotective effects. These findings suggest that farnesol confers cardioprotection against post-MI remodeling, an effect closely associated with the pharmacological upregulation of the SPHK2/S1P axis and the subsequent attenuation of TGF-β/SMAD3-mediated fibrogenesis. Together, these findings highlight crosstalk between the mevalonate and sphingolipid pathways, supporting modulation of SPHK2 as a potential therapeutic strategy for the clinical management of post-MI heart failure.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "heart-failure"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:41421831",
+      "pmid": "41421831",
+      "doi": "10.1016/S0140-6736(25)02381-5",
+      "title": "Oral small-molecule GLP-1 receptor agonist for type 2 diabetes and obesity.",
+      "authors": [
+        "Chow EW",
+        "Chow E"
+      ],
+      "journal": "Lancet (London, England)",
+      "date": "2026-12-20",
+      "year": 2026,
+      "abstract": "",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "endocrine"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:41275879",
+      "pmid": "41275879",
+      "doi": "10.1016/S0140-6736(25)01685-X",
+      "title": "Preoperative mFOLFIRINOX versus PAXG for stage I-III resectable and borderline resectable pancreatic ductal adenocarcinoma (PACT-21 CASSANDRA): results of the first randomisation analysis of a randomised, open-label, 2 × 2 factorial phase 3 trial.",
+      "authors": [
+        "Reni M",
+        "Macchini M",
+        "Orsi G",
+        "Procaccio L",
+        "Malleo G",
+        "Carconi C",
+        "Rapposelli IG",
+        "Bencardino K",
+        "Scartozzi M",
+        "Balzano G",
+        "Tamburrino D",
+        "Merelli B",
+        "Sperti E",
+        "Belfiori G",
+        "Liscia N",
+        "Bozzarelli S",
+        "Di Marco M",
+        "Tamburini E",
+        "Milella M",
+        "Lonardi S",
+        "Ercolani G",
+        "Mazzola M",
+        "Palumbo D",
+        "Torri V",
+        "Falconi M"
+      ],
+      "journal": "Lancet (London, England)",
+      "date": "2026-12-20",
+      "year": 2026,
+      "abstract": "BACKGROUND: Perioperative chemotherapy is a standard option for treatment of patients with resectable and borderline resectable pancreatic ductal adenocarcinoma (PDAC). This study aimed to assess the superiority of PAXG (cisplatin, nab-paclitaxel, capecitabine, and gemcitabine) over mFOLFIRINOX (modified fluorouracil, leucovorin, irinotecan, and oxaliplatin) in this population.\n\nMETHODS: CASSANDRA is a randomised, open-label, 2 × 2 factorial phase 3 trial, involving 17 Italian academic hospitals. Eligible patients were aged 18-75 years with pathologically confirmed resectable or borderline resectable PDAC. Randomisation was performed by a central web-based system using R-code lists with a computerised algorithm. The design adopted a 1:1 randomisation, with a block stratification by centre and carbohydrate antigen 19-9. Participants were first randomly assigned PAXG (total daily capecitabine dose of 1250 mg/m2 in a 625 mg/m2 twice a day dosage and intravenous cisplatin 30 mg/m2, nab-paclitaxel 150 mg/m2, and gemcitabine 800 mg/m2 every 14 days) or mFOLFIRINOX (intravenous fluorouracil 2400 mg/m2, leucovorin 400 mg/m2, irinotecan 150 mg/m2, and oxaliplatin 85 mg/m2 every 14 days) for 4 months, followed by a second randomisation to 2 months of additional chemotherapy either before or after surgery. The primary endpoint was event-free survival (EFS) in the intention-to-treat population and the safety population included all patients who received at least one cycle of the assigned therapy. The results of the first randomisation are reported here. The trial, registered on ClinicalTrials.gov (NCT04793932) and EudraCT (2020-003080-26 and 2024-519031-42-00), completed accrual and reached the necessary events for first randomisation primary analysis but follow-up of overall survival is ongoing.\n\nFINDINGS: Between Nov 3, 2020, and April 24, 2024, 132 eligible patients were assigned to PAXG and 128 to mFOLFIRINOX. In the PAXG group, the median age was 65 years (IQR 60-70), 68 (52%) of 132 patients were female, and 64 (48%) were male. In the mFOLFIRNOX group, the median age was 63 years (IQR 57-69), 62 (48%) of 128 patients were female, and 66 (52%) were male. All 260 patients received at least one assigned chemotherapy administration. PAXG prolonged the median EFS compared with mFOLFIRINOX (16·0 months [95% CI 12·4-19·8] vs 10·2 months [8·6-13·5]; hazard ratio 0·63 [0·47-0·84]; p=0·0018). At least one grade 3 or worse adverse event was observed in 87 (66%) of 132 patients in the PAXG group and in 78 (61%) of 128 patients in the mFOLFIRINOX group, including one fatal event.\n\nINTERPRETATION: PAXG significantly improved EFS compared with mFOLFIRINOX in resectable or borderline resectable PDAC. Preopertive PAXG could be considered a standard option for resectable or borderline resectable PDAC. Accordingly, preoperative PAXG should be considered as the standard comparator group for future trials in this setting.\n\nFUNDING: MyEverest and Codice Viola.",
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Clinical Trial, Phase III",
+        "Multicenter Study",
+        "Comparative Study",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "topics": [
+        "clinical-trials"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:41275876",
+      "pmid": "41275876",
+      "doi": "10.1016/S0140-6736(25)01575-2",
+      "title": "Comparison of inhalational methoxyflurane, intranasal fentanyl, and intravenous morphine for treatment of prehospital acute pain in Norway (PreMeFen): a randomised, non-inferiority, three-arm, phase 3 trial.",
+      "authors": [
+        "Simensen R",
+        "Fjose LO",
+        "Thorsen K",
+        "Olsen IC",
+        "Rehn M",
+        "Hagemo J",
+        "Smalberget L",
+        "Heyerdahl F"
+      ],
+      "journal": "Lancet (London, England)",
+      "date": "2026-12-20",
+      "year": 2026,
+      "abstract": "BACKGROUND: Adequate pain control is essential; however, acute pain is often undertreated in prehospital care. This study aimed to evaluate three analgesic regimens for treating acute pain in an ambulance setting.\n\nMETHODS: PreMeFen is a randomised, open-label, non-inferiority, three-arm, phase 3 trial conducted in the working areas of the ground ambulance service of the Innlandet Hospital Trust, Norway. Patients aged 18-69 years and 70 years and older with traumatic or medical acute pain scoring 4 or higher on the Numeric Rating Scale (NRS) were randomly assigned (1:1:1) to receive in titration doses 3 mL inhalational methoxyflurane, 50 μg or 100 μg intranasal fentanyl, or 0·05 mg/kg or 0·1 mg/kg intravenous morphine, respectively, depending on the age group. The primary endpoint was change in pain NRS score from baseline to 10 min after treatment start and was analysed per protocol. The non-inferiority margin was 1·3. This trial is registered with ClinicalTrials.gov (NCT05137184) and is completed.\n\nFINDINGS: Between Nov 12, 2021, and April 22, 2023, 632 patients were assessed for eligibility, and 338 were randomly assigned to methoxyflurane (n=112), fentanyl (n=115), or morphine (n=111). 281 patients were included in the per-protocol population. 145 (52%) of 281 patients were female and 136 (48%) were male. Median age was 61 years (IQR 47-75). The baseline NRS score was 7·6 (SD 1·8). Mean NRS score changes after 10 min were -3·31 (SD 2·67) for methoxyflurane, -1·98 (2·28) for fentanyl, and -2·74 (2·12) for morphine. Comparing changes in mean NRS score while adjusting for baseline showed that methoxyflurane was non-inferior to fentanyl (-1·33 [95% CI -2·01 to -0·64]) and morphine (-0·36 [-1·03 to 0·31]). Intranasal fentanyl was not non-inferior to morphine at 10 min (0·91 [0·27 to 1·55]). Adverse events occurred in 26 (24%) of 109 patients in the morphine group, 27 (24%) of 112 in the fentanyl group, and 24 (22%) of 111 in the methoxyflurane group. Two serious adverse events, respiratory depression (grade 2) and loss of consciousness (grade 3), occurred in the same patient in the methoxyflurane group. There were no treatment-related deaths.\n\nINTERPRETATION: Inhalational methoxyflurane is non-inferior to intranasal fentanyl and intravenous morphine for acute pain management in the prehospital environment, assessed 10 min after administration. Inhalational methoxyflurane serves as a valuable non-intravenous alternative in the early phase of treatment and might bridge the gap to longer-acting analgesics.\n\nFUNDING: Norwegian Air Ambulance Foundation and Innlandet Hospital Trust.",
+      "publication_types": [
+        "Journal Article",
+        "Clinical Trial, Phase III",
+        "Randomized Controlled Trial",
+        "Comparative Study",
+        "Equivalence Trial",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "topics": [
+        "clinical-trials"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:41275875",
+      "pmid": "41275875",
+      "doi": "10.1016/S0140-6736(25)02165-8",
+      "title": "Orforglipron, an oral small-molecule GLP-1 receptor agonist, for the treatment of obesity in people with type 2 diabetes (ATTAIN-2): a phase 3, double-blind, randomised, multicentre, placebo-controlled trial.",
+      "authors": [
+        "Horn DB",
+        "Ryan DH",
+        "Kis SG",
+        "Alves B",
+        "Mu Y",
+        "Kim SG",
+        "Aberle J",
+        "Bain SC",
+        "Allen S",
+        "Sarker E",
+        "Wu Q",
+        "Stefanski A",
+        "Jouravskaya I",
+        "ATTAIN-2 Trial Investigators"
+      ],
+      "journal": "Lancet (London, England)",
+      "date": "2026-12-20",
+      "year": 2026,
+      "abstract": "BACKGROUND: Obesity is a chronic disease that significantly contributes to type 2 diabetes and its complications. We aimed to evaluate orforglipron, an oral small-molecule (non-peptide) GLP-1 receptor agonist, for obesity treatment in adults with type 2 diabetes.\n\nMETHODS: This 72-week, phase 3, double-blind, placebo-controlled trial was conducted across 136 sites in ten countries. Participants with a BMI of 27 kg/m2 or higher and glycated haemoglobin (HbA1c) of 7-10% (53-86 mmol/mol) were randomly assigned (1:1:1:2) to once-daily orforglipron 6 mg, 12 mg, 36 mg, or placebo. The primary endpoint was the mean percent change in bodyweight from baseline to week 72. The treatment regimen estimand (using data from all randomly assigned participants, regardless of intercurrent events) was the primary estimand, with the efficacy estimand considered supportive. Safety was assessed in all patients who received at least one dose of study drug. This trial was registered at ClinicalTrials.gov (NCT05872620) and is completed.\n\nFINDINGS: From June 5, 2023, to Feb 15, 2024, 2859 participants were screened, and 1613 (757 [46·9%] female) were randomly assigned, following a dose-escalation phase, to receive orforglipron 6 mg (n=329), 12 mg (n=332), 36 mg (n=322), or placebo (n=630), as an adjunct to lifestyle modification; 1444 (89·5%) completed the study. Baseline bodyweight was 101·4 kg (SD 22·5), BMI 35·6 kg/m2 (SD 6·6), and HbA1c 8·05% (SD 0·75; 64·4 mmol/mol [SD 8·2]). For the treatment regimen estimand, the mean percent change in bodyweight from baseline to week 72 was -5·1% (95% CI -6·0 to -4·2) with 6 mg (estimated treatment difference [ETD] -2·7 [95% CI -3·7 to -1·6]; p<0·0001), -7·0% (-7·8 to -6·2) with 12 mg (ETD -4·5 [-5·5 to -3·6]; p<0·0001), and -9·6% (-10·5 to -8·7) with 36 mg orforglipron (ETD -7·1 [-8·2 to -6·1]; p<0·0001), versus -2·5% (-3·0 to -1·9) with placebo (all p<0·0001 compared with placebo). All prespecified weight and cardiometabolic measures including HbA1c statistically significantly improved with orforglipron. Treatment discontinuations due to adverse events (mainly gastrointestinal-related) were higher for orforglipron (6·1-9·9%) versus placebo (4·1%). The most common adverse events with orforglipron were mild-to-moderate gastrointestinal events, predominantly occurring during dose escalation. Ten deaths were reported during the study: six with orforglipron and four with placebo. Investigators deemed all deaths unrelated to the study treatment, except for one case in the placebo group and one case in the 12 mg orforglipron group. For the case in the orforglipron group, no treatment-related association was reported.\n\nINTERPRETATION: In adults with obesity or overweight and type 2 diabetes, statistically superior reduction in bodyweight compared with placebo was demonstrated by once-daily orforglipron as an adjunct to lifestyle modification, with a safety profile similar to other GLP-1 receptor agonists.\n\nFUNDING: Eli Lilly and Company.",
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Multicenter Study",
+        "Clinical Trial, Phase III",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "topics": [
+        "clinical-trials",
+        "endocrine"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:41240964",
+      "pmid": "41240964",
+      "doi": "10.1016/S0140-6736(25)01671-X",
+      "title": "Efficacy and safety of allogeneic CD19 CAR NK-cell therapy in systemic lupus erythematosus: a case series in China.",
+      "authors": [
+        "Gao J",
+        "Li M",
+        "Sun M",
+        "Yu Y",
+        "Kong R",
+        "Xu X",
+        "Liu S",
+        "Chen Q",
+        "Li X",
+        "Wu Y",
+        "Xu E",
+        "Yang J",
+        "Zhao D"
+      ],
+      "journal": "Lancet (London, England)",
+      "date": "2026-12-20",
+      "year": 2026,
+      "abstract": "BACKGROUND: Lately, autologous CD19-targeting chimeric antigen receptor (CAR) T cells have shown excellent efficacy in treatment of autoimmune diseases, but with great safety concerns, such as infections. In this study, we aimed to evaluate the safety, tolerability, and efficacy of allogeneic CD19 CAR natural killer (NK)-cell therapy in patients with relapsed or refractory systemic lupus erythematosus (SLE).\n\nMETHODS: In this open-label, single-arm, prospective, first-in-human case series, we evaluated allogeneic CD19 CAR NK-cell therapy in adult patients (aged 18-65 years) with relapsed or refractory SLE at one site in China. Patients who had received at least two previous standard systemic therapies and continued to exhibit moderate-to-severe disease activity were eligible for inclusion. This study consisted of schedule escalation and dose escalation, with schedule escalation from 7 days and dose escalation commencing at 0·75 × 109 CAR NK cells on day 0. All patients received a lymphodepleting conditioning regimen with fludarabine (25 mg/m2 per day) and cyclophosphamide (300 mg/m2 per day) administered daily from days -5 to -3, followed by three CAR NK-cell infusions within a single treatment cycle at identical dose levels and inter-infusion intervals. Dose-limiting adverse events were monitored in patients for 28 days. The primary endpoints of this study were safety and tolerability, including the incidence of dose-limiting toxicities and adverse events according to National Cancer Institute Common Terminology Criteria for Adverse Events version 5.0. This study was registered with ClinicalTrials.gov (NCT06010472) and follow-up is ongoing.\n\nFINDINGS: 18 patients with relapsed or refractory SLE with moderate-to-severe disease activity were enrolled between Aug 21, 2023, and June 16, 2024. Of the 18 patients, 17 (94%) were female; the median age was 37·5 years (IQR 32·0-39·8), and the median disease duration was 10·5 years (IQR 4·5-14·8). Patients had received at least two standard systemic therapies, including biological agents (belimumab and telitacicept) in 14 (78%) of 18 patients, and plasmapheresis in one patient. Cytokine release syndrome was reported in one (6%) of 18 patients (grade 1). Neurotoxicity and other CAR NK-cell therapy-related severe adverse events were not observed, and there were no dose-limiting toxicities. Of the nine patients with more than 12 months' follow-up, six (67%) attained DORIS remission and lupus low disease activity state.\n\nINTERPRETATION: This study suggests that allogeneic CAR NK-cell therapy is a potent option for treatment of autoimmune diseases and indicates that such a therapy might address limitations of current autologous CAR T-cell therapy, including manufacturing scale and time, access, safety, and cost.\n\nFUNDING: Shanghai Municipal Health Commission, Changhai Hospital Affiliated to Naval Medical University, and National Natural Science Foundation of China.\n\nTRANSLATION: For the Chinese translation of the abstract see Supplementary Materials section.",
+      "publication_types": [
+        "Clinical Trial, Phase I",
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "topics": [
+        "clinical-trials"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:41207308",
+      "pmid": "41207308",
+      "doi": "10.1016/S0140-6736(25)01776-3",
+      "title": "Amylin and the renin-angiotensin system: risk or opportunity in amylin-based therapy?",
+      "authors": [
+        "Muskiet MHA",
+        "Nardone M",
+        "Rensen PCN",
+        "Cherney DZI",
+        "Cooper ME"
+      ],
+      "journal": "Lancet (London, England)",
+      "date": "2026-12-20",
+      "year": 2026,
+      "abstract": "We hypothesise that amylin receptor agonists (eg, pramlintide) and dual amylin and calcitonin-receptor agonists (eg, cagrilintide), which are emerging treatments for obesity and type 2 diabetes, can activate the renin-angiotensin system (RAS) and potentially undermine the cardiorenal benefits of these therapies. Paradoxically, new-generation amylin-based therapies, such as CagriSema, showed substantial blood pressure reductions in phase 3 trials. Beyond amylin's weight loss-mediated effects, we hypothesise that concurrent use of RAS inhibitors (angiotensin-converting enzyme [ACE] inhibitors or angiotensin-receptor blockers) redirects amylin-induced RAS activation towards the protective alternative RAS pathway, which is characterised by vasodilatory, anti-inflammatory, and antiproliferative effects via Mas receptors, potentially explaining part of their therapeutic benefit and cardioprotective and renoprotective potential. To test this, we propose: (1) preclinical studies investigating amylin-RAS interactions with or without RAS blockade; (2) post-hoc analyses of phase 2/3 trials stratified by RAS inhibitor use; (3) biomarker studies monitoring renin, aldosterone, angiotensin-(1-7), and ACE2; and (4) mechanistic human studies prospectively assessing cardiovascular-kidney metabolic effects by RAS inhibitor status. These suggestions aim to determine whether RAS inhibition enhances the overall efficacy of amylin-based therapies, and whether RAS blockers should be strongly recommended in patients receiving them.",
+      "publication_types": [
+        "Journal Article",
+        "Review",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "topics": [
+        "endocrine"
       ],
       "has_full_text": false,
       "full_text_url": null,
@@ -357333,1072 +358617,6 @@
       ],
       "has_full_text": true,
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13720998/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42965030",
-      "pmid": "42965030",
-      "doi": "10.1016/j.ijcrp.2026.200719",
-      "title": "Real-world comparative effectiveness and safety of direct oral anticoagulants versus warfarin in patients with atrial fibrillation.",
-      "authors": [
-        "Suwatcharangkoon S",
-        "Rattanasiri S",
-        "Unwanatham N",
-        "Numthavaj P",
-        "Limpijankit T",
-        "McKay GJ",
-        "Attia J",
-        "Thakkinstian A"
-      ],
-      "journal": "International journal of cardiology. Cardiovascular risk and prevention",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "BACKGROUND AND PURPOSE: Long-term oral anticoagulants (OACs), either vitamin K antagonists or direct oral anticoagulants (DOACs), are essential for stroke prevention in atrial fibrillation (AF). However, comparative real-world evidence among DOACs in upper-middle-income settings remains inconsistent. This study compared the effectiveness and safety of DOACs with warfarin in reducing stroke or systemic embolism (SSE), major bleeding, and all-cause mortality in patients with AF.\n\nMETHODS: We conducted a retrospective cohort study of patients with non-valvular AF newly prescribed OACs between 2010 and 2021 using the Ramathibodi Hospital database. Inverse probability weighting (IPW) was applied to balance baseline covariates and emulate a RCT. Hazard ratios (HRs) and 95% confidence intervals (CIs) were estimated using IPW-adjusted Cox proportional hazards models.\n\nRESULTS: Among 5580 patients, 4237 received warfarin, 414 dabigatran, 428 rivaroxaban, 413 apixaban, and 88 edoxaban. Compared with warfarin, apixaban (HR 0.35; 95% CI 0.18, 0.67) was associated with significantly lower risks of SSE. Dabigatran (HR 0.43; 95% CI 0.23, 0.81) and rivaroxaban (HR 0.47; 95% CI 0.25, 0.90) significantly reduced the major bleeding risk. No DOAC was associated with reduced all-cause mortality. Sensitivity analyses confirmed the robustness of the findings.\n\nCONCLUSION: Apixaban showed the most favorable profile with significant reductions in SSE and trend toward lower major bleeding compared with warfarin, supporting its preferential use for stroke prevention in this setting.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "electrophysiology"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13720996/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42965029",
-      "pmid": "42965029",
-      "doi": "10.1016/j.ccrj.2026.100228",
-      "title": "Components of institution-free days as a composite outcome after critical illness: A retrospective cohort study.",
-      "authors": [
-        "Marella P",
-        "Alizadehsani R",
-        "Laupland KB",
-        "Keogh S",
-        "Edwards F",
-        "White K",
-        "Denny K",
-        "Whebell S",
-        "Blank S",
-        "Kumar A",
-        "Luke S",
-        "Attokaran A",
-        "Tabah A",
-        "Lavana J",
-        "Ramanan M",
-        "Queensland Critical Care Research Network (QCCRN)"
-      ],
-      "journal": "Critical care and resuscitation : journal of the Australasian Academy of Critical Care Medicine",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "OBJECTIVE: To describe the components of institution-free days (IFD) after intensive care unit (ICU) admission and assess the distribution of IFD at 365 d across various admission categories.\n\nDESIGN: Multicentre, retrospective cohort study.\n\nSETTING: Adult patients (aged ≥18 y) admitted to 12 ICUs in Queensland from 2017 to 2020.\n\nMAIN OUTCOME MEASURES: IFD is the primary composite outcome defined as the number of days alive and free of healthcare institution exposure. IFD is calculated by subtracting total number of days with healthcare institution exposure from 365. Distribution of IFD and its components were evaluated across four prespecified subgroups-diagnostic category, comorbidity groups, age quartiles, and remoteness of area of residence.\n\nRESULTS: 44 541 ICU admissions were analysed, of which 19 706 (44.2%), 17 488 (39.2%), and 7347 (16.5%) were medical, elective, and nonelective surgical admissions, respectively. The median IFD was higher for elective surgical patients as compared to nonelective surgical and medical admissions (348 d [interquartile range (IQR): 330-355] vs. 330 [IQR: 267-349] d vs. 325 [IQR: 185-349]). Hospital readmission days were the major contributor to IFD, with 60.4% of all survivors experiencing at least one hospital readmission day within 365 d. The mean hospital readmission days were highest for nonelective surgical admissions as compared to elective and medical admissions (18.5 [standard deviation (SD):18.4] vs. 13.9 [SD: 15.9] vs. 16.1 [SD: 19.2] days).\n\nCONCLUSION: Hospital readmission days were the predominant contributor to institution-days and principal driver of lower IFD for ICU survivors. Medical ICU admissions had the least IFD, followed by nonelective surgical and elective surgical patients.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "critical-care"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13721007/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42965011",
-      "pmid": "42965011",
-      "doi": "10.1016/j.radcr.2026.09.071",
-      "title": "Post-ischemic enteritis mimicking Crohn's disease with complex entero-enteric fistulization.",
-      "authors": [
-        "Salahshour F",
-        "Yaghoubi S",
-        "Khajavirad N",
-        "Ghasemloee A"
-      ],
-      "journal": "Radiology case reports",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "Mesenteric venous thrombosis is an uncommon yet potentially life-threatening cause of mesenteric ischemia with an insidious clinical course. Delayed diagnosis of venous ischemia may lead to late complications such as bowel strictures, perforation, and fistulization. These sequelae can closely mimic Crohn's disease, posing significant diagnostic and therapeutic challenges. We report the case of a 33-year-old postpartum woman who presented with acute abdominal pain and was diagnosed with subacute thrombosis of the superior mesenteric vein and portal vein confluence on contrast-enhanced CT. Initial imaging demonstrated jejunal wall thickening without signs of transmural necrosis, and the patient was managed conservatively with anticoagulation. Despite treatment, she later developed recurrent abdominal pain, bowel obstruction, perforation, and complex small bowel fistulization. Serial imaging findings were initially interpreted as fibrostenotic Crohn's disease. Endoscopic evaluation and bowel biopsies were unremarkable. Ongoing recurrent obstruction ultimately necessitated limited small bowel resection, and histopathologic findings confirmed ischemic injury, characterized by ulceration, vascular congestion, granulation tissue, and full-thickness hyalinization and necrosis. The patient unfortunately died from postoperative complications seven months after the initial presentation. This case highlights chronic ischemic enteritis as an important masquerader of Crohn's disease, particularly in patients with a history of mesenteric venous thrombosis. Complex fistulization and fibrostenotic changes are not pathognomonic for inflammatory bowel disease and may represent late sequelae of missed or patchy bowel ischemia. Careful assessment of mesenteric vasculature and collateral formation on imaging is crucial to avoid misdiagnosis, inappropriate immunosuppressive therapy, and delayed definitive management.",
-      "publication_types": [
-        "Case Reports",
-        "Journal Article"
-      ],
-      "topics": [
-        "hematology"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13721017/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42965008",
-      "pmid": "42965008",
-      "doi": "10.1016/j.ahjo.2026.100989",
-      "title": "NOTIFY-DISCUSS: Patient and clinician perspectives on opportunistic screening for coronary artery calcification using artificial intelligence.",
-      "authors": [
-        "Keamy-Minor E",
-        "Dudum R",
-        "Bragdon CL",
-        "Ngo S",
-        "Xu S",
-        "Asch SM",
-        "Maron DJ",
-        "Brown-Johnson C",
-        "Sandhu AT",
-        "Rodriguez F"
-      ],
-      "journal": "American heart journal plus : cardiology research and practice",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "BACKGROUND: NOTIFY-1 was a quality improvement study that utilized a validated deep learning algorithm to perform opportunistic coronary artery calcification (CAC) screening on previously acquired non-gated chest CT scans, significantly increasing statin prescribing and coronary artery disease testing. NOTIFY-DISCUSS explored patient and clinician perceptions of this real-world clinical application of an artificial intelligence (AI) tool.\n\nMETHODS: Semi-structured interviews and focus groups were conducted with n = 20 NOTIFY-1 participants (n = 11 patients, n = 9 clinicians). All patients had received their incidental CAC results prior to interviews. Topics included attitudes toward AI use in medicine, experiences with this AI-assisted tool, preferences for communicating incidental findings, and perceived barriers to guideline-directed statin prescribing. Transcripts were coded by a qualitative researcher in NVivo and reviewed by a qualitative expert; analysis of transcripts utilized thematic analysis and consensus approaches.\n\nRESULTS: Most participants appreciated the notification tool for providing compelling personalized data to support shared decision-making and behavior change around statin initiation. Participants also noted its potential to improve identification of incidental findings and improve health equity. However, several themes indicated concerns: consent to the use of AI tools; data rights, usage, and security; the time-burden of discussing and contextualizing incidental CAC findings; potential for unintended harm; and need for timely notifications.\n\nCONCLUSIONS: NOTIFY-DISCUSS offered a unique opportunity to assess perceptions of an implemented AI-driven opportunistic cardiovascular screening tool. Concerns around consent, security, burden and unintended harms will be essential to address when designing and deploying future AI tools, and patient perspectives should be included in ongoing monitoring efforts.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "coronary"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13720997/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42964838",
-      "pmid": "42964838",
-      "doi": "10.1016/j.onehlt.2026.101633",
-      "title": "Environmental contamination and molecular epidemiology of Giardia duodenalis around Korean cattle farms: Implications for One Health surveillance.",
-      "authors": [
-        "Lee H",
-        "Jo M",
-        "Kim H",
-        "Nazim K",
-        "Lee SH",
-        "Seo MG",
-        "Rhee MH",
-        "Kwak D"
-      ],
-      "journal": "One health (Amsterdam, Netherlands)",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "Giardia duodenalis is an important enteric protozoan parasite transmitted via the fecal-oral route through the ingestion of environmentally resistant cysts, with contaminated soil and water serving as potential sources of infection. Although its molecular epidemiology has been extensively investigated in livestock, data on environmental contamination surrounding cattle farms remain limited in Korea. This study evaluated the occurrence and molecular characteristics of G. duodenalis in soil and water collected from cattle farm environments. Between July 2023 and June 2024, 364 environmental samples (185 soil and 179 water samples) were collected from beef and dairy cattle farms across three regions. Samples were screened for G. duodenalis by PCR targeting the small-subunit ribosomal RNA (SSU rRNA) gene. PCR-positive samples were subjected to sequencing and phylogenetic analysis, with additional PCR assays targeting the bg, gdh, and tpi genes performed for assemblage identification. G. duodenalis was detected in 2 of 364 samples (0.5%), comprising one soil sample and one water sample collected near beef cattle farms. Both positive samples were obtained in autumn and yielded identical SSU rRNA sequences that clustered phylogenetically with assemblage E; however, amplification of the bg, gdh, and tpi loci was unsuccessful. These findings provide the first molecular evidence of G. duodenalis DNA in environmental matrices surrounding Korean cattle farms. The detection of G. duodenalis DNA in soil and water provides preliminary evidence of environmental contamination. However, these findings do not establish cyst viability, infectivity, or zoonotic transmission, highlighting the need for further investigations within a One Health framework. This study provides baseline data for integrated One Health surveillance and underscores the importance of systematic environmental monitoring for elucidating transmission pathways, evaluating potential public health significance, and informing evidence-based biosecurity measures.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "infectious"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13722083/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42964831",
-      "pmid": "42964831",
-      "doi": "10.1002/jha2.70314",
-      "title": "An In Vitro Study Simulating Prophylactic Anticoagulation in Haemophilia A and B.",
-      "authors": [
-        "Riva N",
-        "Vella K",
-        "Hickey K",
-        "Debattista N",
-        "Grima C",
-        "Borg-Aquilina D",
-        "Camilleri L",
-        "Guo JJ",
-        "Gatt A"
-      ],
-      "journal": "EJHaem",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "INTRODUCTION: Patients with haemophilia A (HA) and haemophilia B (HB) are at increased bleeding risk. A recent guidance document suggests considering pharmacological thromboprophylaxis on a case-by-case basis in these patients undergoing surgery at high-risk of venous thromboembolism. This study aimed to assess the effect of prophylactic doses of three anticoagulants (enoxaparin, rivaroxaban and unfractionated heparin [UFH]) on in vitro models of HA and HB.\n\nMETHODS: FVIII- and FIX-deficient plasma were spiked with FVIII and FIX concentrates to mimic severe, moderate and mild HA (FVIII concentrations < 1%, 1.2% and 17.0%, respectively) and HB (FIX concentrations < 1%, 3.9% and 22.9%, respectively). Each pool was spiked with enoxaparin (concentration range 0.3-0.4 IU/mL), rivaroxaban (50-100 ng/mL) and UFH (0.2-0.3 IU/mL). The following assays were performed: prothrombin time (PT), activated partial thromboplastin time (APTT) and thrombin generation (using the semi-automated fluorogenic calibrated automated thrombin generation assay [CAT]).\n\nRESULTS: The PT was not significantly affected by the anticoagulants. A significant prolongation of the APTT was observed; UFH showed the greatest increase, followed by rivaroxaban and enoxaparin. All anticoagulants impacted on the CAT curves. UFH showed the greatest reduction of the endogenous thrombin potential; rivaroxaban showed the greatest increase of lag time and time to peak. Peak thrombin and velocity index were similarly reduced by rivaroxaban and UFH, whereas enoxaparin was associated with smaller changes in all parameters.\n\nCONCLUSION: A significant effect of three prophylactic anticoagulants was observed in factor-deficient plasmas. This study provides further insight into this topic and supports the concept of an individualised approach to haemophilia patients. Trial Registration: The authors have confirmed clinical trial registration is not needed for this submission.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "hematology"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13720666/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42964818",
-      "pmid": "42964818",
-      "doi": "10.1016/j.ssmph.2026.101986",
-      "title": "Benefit take-up in the last year of life: a population-based study using linked data for England and Wales.",
-      "authors": [
-        "Davies JM",
-        "Fairs A",
-        "Ayoubkhani D",
-        "Stone J",
-        "Marshall S",
-        "Diggle M",
-        "Bradshaw A",
-        "French M",
-        "Hussain J",
-        "Fimister G",
-        "Harding R",
-        "Sleeman KE",
-        "Nafiliyan V"
-      ],
-      "journal": "SSM - population health",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "CONTEXT: In the UK, and in other countries, people living with a terminal illness are eligible for financial support to help with the costs of serious illness and to support their dignity and independence. This study investigates the take-up of benefits in the last year of life and identifies sociodemographic, clinical, and geographical factors associated with underclaiming.\n\nMETHODS: Retrospective cohort study using linked mortality, Census and benefits data for all people who died aged 16+ from chronic illnesses in England and Wales between 1 May 2018 and 30 April 2021. Outcome was receipt of non-means tested disability benefits in the last 12 months of life. We describe geographical variation in take up, and association with sociodemographic, clinical and geographical exposures using Poisson models.\n\nFINDINGS: Our population included 1,049,493 people who died from an expected, non-sudden, cause with an overall take-up rate of 65.9%. After adjusting for sociodemographic factors, variation in take-up by cause of death was wide: liver disease 44% (95% CI 43-45%), heart failure 52% (51-52%), cancer 62% (61-62%), dementia 75% (74-75%), and neurodegenerative diseases 90% (88-91%). Across Local Authorities, the age-and-sex-standardised take-up varied from 53% to 78%; rates were generally higher in more deprived areas, but not uniformly.\n\nCONCLUSIONS: In England and Wales, 1 in 3 people who die from expected causes (120,000 each year) do not receive the benefits for which they are eligible. Our analysis uses novel data linkages and highlights clinical and sociodemographic groups and geographical areas that could be targeted with proactive take-up initiatives.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "gastro-hepatology"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13722064/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42964750",
-      "pmid": "42964750",
-      "doi": "10.1016/j.ahjo.2026.100980",
-      "title": "Comment on \"Chronic kidney disease is associated with worse survival after revascularization in subjects with genetically diagnosed familial hypercholesterolemia and significant coronary artery disease\".",
-      "authors": [
-        "Archana",
-        "Kuppusamy B",
-        "Madhumita P",
-        "Prasanna Kumar E"
-      ],
-      "journal": "American heart journal plus : cardiology research and practice",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "",
-      "publication_types": [
-        "Letter"
-      ],
-      "topics": [
-        "coronary"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13721941/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42964744",
-      "pmid": "42964744",
-      "doi": "10.1016/j.ijcha.2026.102032",
-      "title": "Reduced bi-atrial reservoir strain in patients with cardiac amyloidosis: a cardiac magnetic resonance feature-tracking study.",
-      "authors": [
-        "Kato R",
-        "Iwakawa H",
-        "Yoshida H",
-        "Sasaki Y",
-        "Miura C",
-        "Suzuki N",
-        "Kaimori R",
-        "Watanabe H"
-      ],
-      "journal": "International journal of cardiology. Heart & vasculature",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "BACKGROUND: Although heart strain analysis is useful for diagnosing cardiac amyloidosis (CA), it remains unclear which chamber best distinguishes CA from hypertrophic cardiomyopathy (HCM). This study analyzed strain in all four cardiac chambers in patients with CA and HCM using cardiac magnetic resonance (CMR) feature-tracking.\n\nMETHODS: We enrolled 30 patients with left ventricular hypertrophy (15 with CA and 15 with HCM) and 17 healthy volunteers as a reference. Participants underwent 1.5-Tesla CMR to assess volume, function, and strain parameters in both ventricles and atria. The primary analysis comprised four comparisons between CA and HCM, one representative parameter per chamber (bi-ventricular longitudinal strain and bi-atrial reservoir strain), with Bonferroni correction (P < 0.0125). Additionally, exploratory analyses of the other parameters were conducted comparing patients with CA to HCM.\n\nRESULTS: Left atrial (LA) and right atrial (RA) reservoir strain were lower in CA than in HCM (LA: 7.1 ± 4.1% vs. 10.3 ± 3.9%, P = 0.035; RA: 10.8 ± 6.9% vs. 22.1 ± 12.9%, P = 0.005), whereas ventricular longitudinal strain did not differ. After Bonferroni correction, only RA reservoir strain remained significant. In an exploratory receiver operating characteristic analysis, the areas under the curve for LA and RA reservoir strain were 0.73 and 0.78, respectively, and did not differ significantly.\n\nCONCLUSION: Bi-atrial reservoir strain was lower in CA than in HCM, and the difference in RA reservoir strain remained significant after accounting for multiplicity. Atrial reservoir strain may provide adjunctive, contrast-free functional information to help differentiate CA from HCM.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "heart-failure",
-        "imaging"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13721862/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42964642",
-      "pmid": "42964642",
-      "doi": "10.1016/j.radcr.2026.09.076",
-      "title": "False patency, true occlusion: perfusion imaging and dual stent-retriever thrombectomy for a calcified carotid terminus embolus.",
-      "authors": [
-        "Huang M",
-        "Gan S",
-        "Miao J",
-        "Zhu R",
-        "Chen J",
-        "Chen W"
-      ],
-      "journal": "Radiology case reports",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "Calcified cerebral emboli are an uncommon cause of acute ischemic stroke and may produce a false-patency sign on computed tomography angiography because their high attenuation can mimic intravascular contrast material. We report the case of a 77-year-old woman who presented with a wake-up stroke approximately 14 hours after she was last known well, with right hemiplegia and global aphasia. Noncontrast computed tomography showed a markedly hyperattenuating intraluminal focus at the left carotid terminus and proximal M1 segment, suggesting a calcified cerebral embolus. Computed tomography angiography appeared to show severe stenosis with residual luminal patency, whereas computed tomography perfusion demonstrated extensive hypoperfusion involving the left middle cerebral artery and bilateral anterior cerebral artery territories. Because the severe neurologic deficit and perfusion abnormality were discordant with the apparent patency on computed tomography angiography, cerebral angiography was performed. Digital subtraction angiography demonstrated complete occlusion of the left M1 origin and near-complete occlusion of the left A1 segment; the right A1 segment was congenitally hypoplastic. A rigid calcified embolus spanning the carotid-terminus bifurcation was retrieved using a balloon guide catheter-assisted dual-stent technique under proximal flow arrest, achieving complete reperfusion in a single pass. Histopathologic examination confirmed calcified embolic material. This case highlights the value of multimodal imaging and confirmatory angiography when clinical and imaging findings are discordant. In this patient, balloon guide catheter-assisted dual-stent retrieval was a tailored and feasible strategy; however, a single case cannot establish its superiority over other thrombectomy approaches.",
-      "publication_types": [
-        "Case Reports",
-        "Journal Article"
-      ],
-      "topics": [
-        "neurology"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13721010/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42964568",
-      "pmid": "42964568",
-      "doi": "10.1016/j.bbih.2026.101393",
-      "title": "Receptor-binding autoantibodies are not associated with post-COVID fatigue.",
-      "authors": [
-        "Achleitner M",
-        "Dänhardt J",
-        "Kardashi R",
-        "Toepfner N",
-        "de With K",
-        "Li Z",
-        "Jarzebska N",
-        "Rodionov RN",
-        "Bornstein SR",
-        "Steenblock C"
-      ],
-      "journal": "Brain, behavior, & immunity - health",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "Persistent fatigue is a common symptom following SARS-CoV-2 infection, but its underlying mechanisms remain incompletely understood. Autoantibodies targeting G-protein coupled receptors and other neurotransmitter-related receptors have been proposed as potential biomarkers or mediators of post-COVID symptoms. However, their association with post-COVID fatigue remains unclear. Therefore, in the current study, we investigated receptor-binding autoantibodies against 13 neurotransmitter-related receptors in 206 participants with prior infection with SARS-CoV-2. Three groups of patients were enrolled: controls with no persistent fatigue, patients experiencing new-onset post-infection fatigue, and a group of patients who already suffered from fatigue before their infection with SARS-CoV-2. Fatigue was assessed using a standardized self-reported fatigue questionnaire. We found no significant differences in the concentrations of the measured receptor-binding autoantibodies between participants with new-onset fatigue, pre-existing fatigue, and controls without persistent fatigue. In multivariable analyses, none of the individual antibody concentrations was significantly associated with new-onset fatigue after adjustment for age, sex, and time since infection and correction for multiple testing. Individual antibody concentrations were also not associated with fatigue severity. The proportion of participants exceeding manufacturer-defined reference values did not differ significantly between the study groups. Similarly, cumulative antibody positivity was not associated with fatigue severity. In conclusion, in this cohort of SARS-CoV-2-infected participants, we found no evidence that concentrations of the measured receptor-binding autoantibodies are associated with post-COVID fatigue or fatigue severity. These findings do not support the use of these antibodies as stand-alone biomarkers of post-COVID fatigue. Because all participants had previously experienced SARS-CoV-2 infection, the study cannot determine whether infection itself alters antibody concentrations. Furthermore, the binding assays do not establish whether the detected antibodies have functional receptor activity. These findings underscore the urgent need for longitudinal studies with comprehensive clinical phenotyping and functional antibody assays are needed to further investigate the potential role of receptor-binding autoantibodies in post-COVID symptoms.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "infectious"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13720826/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42964545",
-      "pmid": "42964545",
-      "doi": "10.1007/s40200-026-02121-0",
-      "title": "Cardiometabolic risk factors and Mediterranean diet adherence in patients with premature atherosclerotic cardiovascular disease in Iran.",
-      "authors": [
-        "Taghavi A",
-        "Shahrestanaki E",
-        "Dehghannayeri A",
-        "Sadeghi T",
-        "Mahdavi-Gorabi A",
-        "Qorbani M"
-      ],
-      "journal": "Journal of diabetes and metabolic disorders",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "BACKGROUND: Premature atherosclerotic cardiovascular disease (ASCVD) is associated with a substantial burden of modifiable cardiovascular risk factors, but the dietary and cardiometabolic characteristics of affected patients remain insufficiently characterized. This study aimed to assess Mediterranean diet adherence, its associated factors, and the sex-specific distribution of cardiometabolic risk factors among patients with premature ASCVD in Iran.\n\nMETHODS: In this cross-sectional study, 425 adults with premature ASCVD were recruited from a tertiary cardiovascular referral center in Alborz Province, Iran, using consecutive sampling on two scheduled data-collection days per week. Sociodemographic, lifestyle, anthropometric, and biochemical data were collected using standardized protocols. Mediterranean diet adherence was assessed using a culturally adapted 13-item Mediterranean Diet Adherence Screener (MEDAS). Principal component analysis was used to derive dietary adherence patterns from the MEDAS components, and the standardized score of the first principal component was dichotomized at its sample median (0.33) into lower- and higher-adherence groups. Cardiometabolic risk factors were defined according to established clinical criteria, with treated hypertension, diabetes, and dyslipidemia also identified based on relevant medication use. Sex-specific comparisons and multivariable logistic regression were performed. A sensitivity analysis compared participants with extremely premature ASCVD (< 40 years) with those with premature ASCVD (≥ 40 years).\n\nRESULTS: Among the 425 participants, 70.1% were male and the mean age was 50.23 ± 6.54 years. The prevalence of excess weight was 81.6%, while the prevalence of metabolic syndrome ranged from 66.4% to 82.8% across the five diagnostic criteria examined. Women had higher prevalences of low HDL-C and elevated LDL-C and were more likely to meet several definitions of metabolic syndrome, whereas men had substantially higher rates of active smoking, cumulative tobacco exposure, and substance use. When participants were categorized according to Mediterranean diet adherence, higher adherence was more common among women, while most sociodemographic, lifestyle, anthropometric, biochemical, and cardiometabolic characteristics were similar between adherence groups. In the adjusted analysis, male sex was associated with lower odds of higher Mediterranean diet adherence (OR = 0.57, 95% CI: 0.33-0.99, P = 0.050), whereas age, BMI, socioeconomic status, tobacco exposure, and physical activity were not significantly associated with adherence. In the sensitivity analysis, participants with extremely premature ASCVD (< 40 years) had lower prevalences of elevated triglycerides, low HDL-C, elevated blood pressure, and metabolic syndrome than those with standard premature ASCVD.\n\nCONCLUSIONS: Patients with premature ASCVD in this Iranian hospital-based population showed a substantial and heterogeneous burden of cardiometabolic and behavioral risk factors, with distinct patterns between men and women. Mediterranean diet adherence differed primarily according to sex and showed limited associations with other measured sociodemographic, lifestyle, and cardiometabolic characteristics. Extremely premature ASCVD was characterized by a different distribution of conventional cardiometabolic risk factors in the sensitivity analysis, although this finding requires confirmation given the small subgroup size. These findings support comprehensive and individualized secondary-prevention strategies that address dietary behavior alongside smoking, adiposity, metabolic abnormalities, and other modifiable cardiovascular risk factors.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "endocrine",
-        "prevention"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13719946/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42964540",
-      "pmid": "42964540",
-      "doi": "10.1016/j.ijcchd.2026.100712",
-      "title": "Impact of nocturnal oxygen saturation on sleep quality and exercise performance in adult Fontan patients.",
-      "authors": [
-        "Schön P",
-        "Boyle KGPJM",
-        "Beltrami FG",
-        "Greutmann M",
-        "Spengler CM"
-      ],
-      "journal": "International journal of cardiology. Congenital heart disease",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "INTRODUCTION: A decreased peripheral oxygen saturation (SpO2) is common in Fontan patients. We aimed to determine whether these patients experience greater nocturnal desaturation (ΔSpO2,noct), and to which extent this may impact sleep quality and exercise performance, compared to healthy controls.\n\nMETHODS: 16 adult Fontan patients and 16 healthy, individually matched controls completed questionnaires on quality of life, sleep quality, and daytime sleepiness, performed measurements of lung function and diffusion capacity (DLCO), and cycled in a cardiopulmonary exercise test to volitional exhaustion. Sleep quality was assessed with a wrist-worn actigraph and nocturnal SpO2 was measured with a pulse oximeter during six nights.\n\nRESULTS: Fontan patients experienced greater ΔSpO2,noct (-3.4 ± 0.8%-points, n = 14) compared to their controls (-2.5 ± 0.6%-points, n = 14, p = 0.001). In patients, ΔSpO2,noct correlated with baseline SpO2, DLCO, and exercise performance. Fontan patients had a longer sleep onset latency (22.8 ± 9.6 vs. 10.8 ± 6.0 min, p < 0.001) and lower self-perceived physical functioning (91 ± 7 vs. 100 ± 0 points, p < 0.001), but similar subjective sleep quality (4.2 ± 1.5 vs. 3.4 ± 1.4 points, p = 0.121) and daytime sleepiness (6.1 ± 4.3 vs. 6.3 ± 2.8 points, p = 0.884) compared to controls. In patients, daytime sleepiness correlated with the total number of desaturation events (r = 0.74, p = 0.003).\n\nCONCLUSION: Indices of nocturnal SpO2 were related to daytime sleepiness and reduced exercise performance, and may therefore be a contributing factor to exercise limitation in adult Fontan patients. Enhancing nocturnal SpO2 may thus be a promising target to improve daytime sleepiness and exercise performance in adult Fontan patients.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "congenital"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13720813/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42964437",
-      "pmid": "42964437",
-      "doi": "10.14740/cr2322",
-      "title": "Warfarin After Seven Decades: Persistent Value and the Contemporary Role of Vitamin K Antagonism.",
-      "authors": [
-        "Leite WF",
-        "Ribeiro WN",
-        "Povoa RMDS",
-        "de Almeida DR",
-        "Hemerly DFA",
-        "Luna Filho B",
-        "Moises VA",
-        "Ramires JAF"
-      ],
-      "journal": "Cardiology research",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "Warfarin is one of the most enduring drugs in cardiovascular medicine. Although direct oral anticoagulants (DOACs) have transformed anticoagulation, especially in atrial fibrillation (AF) eligible for DOAC therapy, their success cannot be extrapolated to every thrombotic substrate. This review examines the contemporary boundaries of warfarin and vitamin K antagonist (VKA) therapy. Mechanical heart valves remain the clearest setting in which lifelong international normalized ratio (INR)-guided VKA therapy is required; randomized attempts to substitute dabigatran or apixaban have failed. In rheumatic heart disease-associated AF, INVICTUS favored VKA therapy over rivaroxaban, supporting the VKA class rather than warfarin specifically. High-risk thrombotic antiphospholipid syndrome, particularly triple-positive disease, is another VKA-preferred setting. Left ventricular thrombus (LVT) occupies an evolving position in which warfarin remains established, while randomized evidence supports rivaroxaban as a potential alternative in selected acute post-myocardial infarction LVT. Pregnancy with mechanical valves requires dynamic maternal-fetal risk balancing, whereas advanced chronic kidney disease and dialysis represent areas of uncertainty rather than intrinsic indications for warfarin. The global relevance of warfarin also depends on total anticoagulation burden, including INR monitoring, travel, treatment continuity, quality of anticoagulation, and reversal capacity. The persistence of VKA efficacy in selected highly thrombogenic environments raises a biologically plausible hypothesis that broader suppression of vitamin K-dependent factors may matter, but this mechanism is not established by clinical trials. Contemporary anticoagulation should therefore be substrate-centered: VKA therapy remains necessary in some conditions, preferred in others, increasingly replaceable in several, and uncertain in a few.",
-      "publication_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "topics": [
-        "electrophysiology",
-        "hematology",
-        "nephrology"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13719647/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42964427",
-      "pmid": "42964427",
-      "doi": "10.14740/cr2276",
-      "title": "Virtual Assessment of Coronary Microcirculation Before and After Rotational Atherectomy.",
-      "authors": [
-        "Kone G",
-        "Baala B",
-        "Canville A",
-        "Godin M",
-        "Landolff Q"
-      ],
-      "journal": "Cardiology research",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "BACKGROUND: Calcified coronary lesions remain a major challenge during percutaneous coronary intervention (PCI). Rotational atherectomy (RA) (Boston Scientific) is a well-established tool used to modify calcified plaques and facilitate stent delivery. Despite its mechanical benefits, RA may adversely affect coronary microcirculation through distal plaque debris embolization. Angiography-derived microvascular resistance (AMR) (Pulse Medical) is a wire-free index correlated with invasive indices such as the index of microcirculatory resistance (IMR), which allows assessment of microcirculatory resistance directly from angiographic images, without a pressure wire or adenosine. The objective of this study is to evaluate changes in AMR before and after RA and to identify clinical, angiographic, and procedural predictors of postprocedural coronary microvascular dysfunction (CMD).\n\nMETHODS: We performed a retrospective single-center observational study including all patients who underwent RA between January 2023 and December 2024 at Clinique Saint-Hilaire in Rouen, France. AMR was measured before and after RA using the AngioPlus software (Pulse Medical). CMD was defined as postprocedural AMR > 250 mm Hg·s/m.\n\nRESULTS: Of 49 RA procedures, 40 patients were included. AMR increased in all cases but CMD occurred in 42.5% of patients (n=17). Diabetes mellitus and reduced left ventricular ejection fraction (LVEF) were significantly more prevalent in the CMD group. Long coronary artery lesions (> 20 mm), larger plaque burden, and prolonged burr run time were associated with higher AMR values. Mean AMR rose from 176 to 315 mm Hg·s/m in the CMD group, versus 177 to 201 mm Hg·s/m in the non-CMD group.\n\nCONCLUSIONS: Performing RA affects the coronary microcirculation, especially in cases of diabetes mellitus and reduced LVEF.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "coronary",
-        "endocrine"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13719646/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42964425",
-      "pmid": "42964425",
-      "doi": "10.14740/cr2283",
-      "title": "Clinically Actionable Prevention and Management of Major Complications During Durable Left Ventricular Assist Device Support: A Contemporary Narrative Review.",
-      "authors": [
-        "Sheng WY",
-        "Tang TS",
-        "Wu YS",
-        "Asif H",
-        "Zakaria S",
-        "Zhang DF"
-      ],
-      "journal": "Cardiology research",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "Durable left ventricular assist devices (LVADs) have become an established therapy for selected patients with advanced heart failure as bridge-to-transplant or destination therapy. Despite major progress in continuous-flow pump design and perioperative care, long-term benefit remains constrained by a recurrent burden of right heart failure, aortic regurgitation, pump thrombosis, stroke, bleeding, infection, and end-organ dysfunction. Because these events often arise from the interaction of altered hemodynamics, hemocompatibility-related injury, chronic antithrombotic exposure, and the practical complexity of longitudinal device care, a complication-centered management framework is clinically useful. This contemporary narrative review focuses on actionable prevention, surveillance, and treatment strategies for the major complications encountered during durable LVAD support. Rather than providing a broad device-oriented overview, we emphasize clinically relevant decision points across the perioperative and long-term course, including right ventricular protection, antithrombotic balance, structured monitoring for aortic regurgitation and hemolysis, prevention of driveline infection, and multidisciplinary outpatient follow-up. By organizing current evidence around practical management pathways, this review aims to support earlier recognition of adverse events and more durable long-term support.",
-      "publication_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "topics": [
-        "heart-failure",
-        "hematology",
-        "infectious",
-        "neurology"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13719642/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42964423",
-      "pmid": "42964423",
-      "doi": "10.14740/cr2320",
-      "title": "Coffee and the Risk of Atrial Fibrillation.",
-      "authors": [
-        "Rezkalla SH",
-        "Kloner RA"
-      ],
-      "journal": "Cardiology research",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "Most hospitals and cardiac rehabilitation facilities provide decaffeinated coffee to cardiac patients in place of regular coffee. Recent studies, however, suggest that coffee drinking may decrease the risk of developing cardiovascular diseases. Review of controlled studies shows that drinking regular coffee in moderation is safe. It may even lead to a decrease in atrial arrhythmias such as atrial fibrillation, and it is safe in patients with ventricular arrhythmias. This is particularly true in patients who drink coffee regularly and in moderation. Energy drinks, however, that contain large doses of caffeine may indeed be harmful and should be avoided. The policies of serving only decaffeinated coffee in hospitals and rehabilitation facilities should be revisited.",
-      "publication_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "topics": [
-        "electrophysiology"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13719655/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42964417",
-      "pmid": "42964417",
-      "doi": "10.14740/cr2325",
-      "title": "Personalized Prevention of Cardiovascular Diseases Through Measurement of Plaque Burden in the Carotid Artery.",
-      "authors": [
-        "Adams A",
-        "Romanens M"
-      ],
-      "journal": "Cardiology research",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "BACKGROUND: This study provides an overview of the results of carotid screening for the prevention of cardiovascular disease.\n\nMETHODS: Between 2009 and 2026, 11,540 individuals, 45% of whom were women, aged 20-65 years without clinical signs of cardiovascular disease, underwent carotid ultrasound examinations. Over 8,800 follow-up examinations were also performed. The total plaque area (TPA) and maximum plaque thickness were measured.\n\nRESULTS: TPA was presented as percentile curves according to age and sex. In a second cohort, age-related TPA thresholds for coronary stenosis ≥ 50% were determined. Advanced atherosclerosis (type III/IVb) is associated with a high risk of cardiovascular disease. Early treatment with statins improves the prognosis of these patients. The individual course of the disease with rapid progression of plaque burden could not be predicted based on classic risk factors. Of 75 patients with advanced atherosclerosis who suffered a myocardial infarction or ischemic stroke, 35% had a low PROCAM risk (< 10%) and only 27% had a high PROCAM risk. Mortality (from any cause) was significantly lower in men treated with statins.\n\nCONCLUSIONS: Measuring plaque burden in the carotid artery allows for a good estimation of an individual's risk of a cardiovascular event. In this non-randomized observational study, statin treatment significantly improved the prognosis in subjects with advanced carotid artery atherosclerosis (type III-IVb findings on ultrasound).",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "neurology"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13719636/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42964411",
-      "pmid": "42964411",
-      "doi": "10.14740/cr2286",
-      "title": "Prognostic Value of Serum Albumin in Elderly Cardiovascular Disease Management.",
-      "authors": [
-        "Liu YY",
-        "Zheng HQ",
-        "Guan FL",
-        "Han SS",
-        "Huang SW",
-        "Ye FH",
-        "Jiang WB"
-      ],
-      "journal": "Cardiology research",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "Cardiovascular disease (CVD) is the leading cause of morbidity and mortality worldwide and represents a major contributor to disability and poor health among elderly individuals, particularly those aged ≥ 65 years. Age-related physiological changes, endothelial dysfunction, inflammation, and oxidative stress play critical roles in the development and progression of CVD. Identifying reliable prognostic biomarkers is therefore essential to improve risk stratification and clinical management in this vulnerable population. Serum albumin (SA), the most abundant plasma protein, has emerged as a potential prognostic marker in elderly patients with CVD. Accumulating evidence from observational studies indicates that hypoalbuminemia is associated with increased all-cause mortality across a wide spectrum of CVDs, including coronary artery disease, heart failure, hypertension, atrial fibrillation, stroke, peripheral artery disease, and in patients undergoing various cardiovascular interventions. Importantly, low SA levels have been shown to remain an independent prognostic marker of adverse outcomes in observational studies after adjustment for confounding factors, such as malnutrition, inflammation, and comorbid conditions, although these associations may partly reflect underlying disease burden and other clinical factors. Proposed mechanisms linking hypoalbuminemia to poor outcomes include impaired antioxidant capacity, increased inflammation, endothelial dysfunction, and altered fluid balance. This review also highlights substantial heterogeneity in SA threshold values reported across studies, which may limit its standardized application in clinical practice. Although albumin supplementation has been suggested as a potential therapeutic strategy, current evidence regarding its clinical benefit remains inconclusive. SA may provide additional prognostic information in elderly patients with CVD and may support improved risk stratification across diverse clinical settings. At present, management strategies should prioritize identifying and addressing the underlying causes of hypoalbuminemia rather than routine albumin supplementation. Further well-designed studies are needed to establish standardized SA cut-off values and to clarify its role in guiding clinical decision-making in elderly cardiovascular populations.",
-      "publication_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "topics": [
-        "coronary",
-        "electrophysiology",
-        "heart-failure",
-        "neurology",
-        "prevention"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13719653/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42964409",
-      "pmid": "42964409",
-      "doi": "10.14740/cr2287",
-      "title": "Digoxin Revisited: An Updated Review in the Light of Recent Trials.",
-      "authors": [
-        "Saad M",
-        "Abdullah M",
-        "Yelamarthy A",
-        "John K",
-        "Mallick AH",
-        "Khan B",
-        "Tahir H",
-        "Krishnamani R"
-      ],
-      "journal": "Cardiology research",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "Isolated from Digitalis species following William Withering's 1785 work on foxglove, digoxin inhibits myocardial Na+/K+-ATPase, raising intracellular calcium and vagal tone to produce inotropic, rate-controlling, and neurohormonal-deactivating effects. The foundational DIG trial (1997) showed no mortality benefit but reduced heart failure hospitalizations, prompting a progressive guideline downgrade. Three decades later, DIGIT-HF (2025, digitoxin) and DECISION (2026, low dose digoxin) retested cardiac glycosides atop modern four pillar guideline-directed medical therapy (GDMT). DIGIT-HF significantly reduced the composite of death or worsening heart failure (hazard ratio (HR), 0.82), while DECISION showed a numerical but nonsignificant benefit. A pooled meta-analysis of DIG, DIGIT-HF, and DECISION (9,013 patients) confirmed a consistent 15% reduction in worsening heart failure events across three decades of changing background therapy, without a significant mortality effect. The Dig-RHD trial addressed an unstudied population: symptomatic rheumatic heart disease (RHD), a chronic valvular heart disease that results from permanent damage to cardiac valves due to group A streptococcal infection. RHD affects roughly 40 million people and causes approximately 300,000 deaths annually, disproportionately in low- and middle-income countries. In 1,769 patients randomized across 12 Indian centers, digoxin significantly reduced the composite of death or new-onset/worsening heart failure (31.4% vs. 35.5%; HR, 0.82; 95% confidence interval (CI), 0.70 to 0.97; P = 0.02), with greater benefit in atrial fibrillation, women, and patients with low body mass index (BMI), and a number needed to treat of approximately 14 over 2 years. Digoxin is not a mortality-reducing drug, but pooled contemporary evidence establishes it as a reproducible, low-cost tool for reducing heart failure events, now supported for the first time by high-quality randomized data in RHD, a population with substantial global burden and no prior evidence-based medical therapy. These findings warrant reconsideration of digoxin's guideline status and development of RHD-specific recommendations.",
-      "publication_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "topics": [
-        "electrophysiology",
-        "heart-failure",
-        "infectious",
-        "valvular"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13719635/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42964401",
-      "pmid": "42964401",
-      "doi": "10.14740/cr2308",
-      "title": "Left Ventricular Myocardial Deformation Abnormalities in Ankylosing Spondylitis (Radiographic Axial Spondyloarthritis): Association With Disease Severity Assessed by Two-Dimensional Speckle-Tracking Echocardiography.",
-      "authors": [
-        "Saad Reihan M",
-        "Mohyeldin MMM",
-        "Al-Habbaa A",
-        "Bashandy MS",
-        "Thalib HI",
-        "Ezz IF",
-        "Al-Adl Ali Ali M",
-        "Bayoumy AN",
-        "Ali MA"
-      ],
-      "journal": "Cardiology research",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "BACKGROUND: Ankylosing spondylitis (AS), also termed radiographic axial spondyloarthritis (r-axSpA) under current Assessment of SpondyloArthritis international Society (ASAS) nomenclature, is a chronic inflammatory disorder associated with an increased risk of cardiovascular involvement, including subclinical myocardial dysfunction. Conventional echocardiography often fails to detect early myocardial abnormalities despite preserved left ventricular systolic function. Two-dimensional speckle-tracking echocardiography (2D-STE) enables sensitive assessment of myocardial deformation through global longitudinal strain (GLS), facilitating the early detection of subclinical cardiac involvement. This study aimed to evaluate left ventricular myocardial deformation in patients with AS using 2D-STE and investigate its relationship with disease severity and duration.\n\nMETHODS: This cross-sectional observational study included 35 patients with AS diagnosed according to the Modified New York criteria. All participants underwent comprehensive clinical evaluation, laboratory investigations, conventional transthoracic echocardiography, and 2D-STE. Disease activity was assessed using the Bath Ankylosing Spondylitis Disease Activity Index (BASDAI) and Ankylosing Spondylitis Disease Activity Score (ASDAS). Radiographic disease severity was determined using the modified New York sacroiliitis grading system. Correlations between myocardial deformation parameters, radiographic severity, and disease duration were analyzed using Pearson's correlation coefficient.\n\nRESULTS: The study population had a mean age of 33.9 ± 7.3 years, and 68.6% were male. Conventional echocardiography demonstrated preserved left ventricular systolic function, with a mean left ventricular ejection fraction of 65.6±5.0%. The mean GLS was -17.92±4.80%. Radiographic sacroiliitis grade demonstrated a significant positive correlation with global longitudinal strain (r = 0.345, P = 0.046), apical two-chamber longitudinal strain (r = 0.455, P = 0.008), and apical four-chamber longitudinal strain (r = 0.392, P = 0.022), whereas no significant association was observed with apical three-chamber strain, aortic root diameter, or valvular abnormalities. Disease duration showed a moderate negative correlation with GLS (r = -0.544, P = 0.001), indicating greater impairment of myocardial deformation in patients with longer-standing disease.\n\nCONCLUSIONS: Patients with AS demonstrated evidence of subclinical left ventricular myocardial dysfunction despite preserved conventional systolic function. Greater radiographic disease severity and longer disease duration were significantly associated with impaired myocardial deformation assessed by speckle-tracking echocardiography. These findings support the potential role of GLS as a sensitive imaging biomarker for the early detection of cardiac involvement in AS and highlight the importance of cardiovascular surveillance in patients with advanced or longstanding disease.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "imaging"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13719652/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42964239",
-      "pmid": "42964239",
-      "doi": "10.14740/cr2291",
-      "title": "Outcomes After Transcatheter Aortic Valve Implantation Using the Self-Expanding Allegra Valve in Daily Practice.",
-      "authors": [
-        "Zemaite J",
-        "Erler S",
-        "Schafer U",
-        "Vormfelde S",
-        "Remppis BA",
-        "Bohmann K",
-        "Januszewski BM",
-        "Burgdorf C"
-      ],
-      "journal": "Cardiology research",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "BACKGROUND: Limited data are available of the self-expanding Allegra transcatheter heart valve (THV). The aim of this study was to investigate the safety and outcome of transcatheter aortic valve implantation (TAVI) using the Allegra THV in daily practice.\n\nMETHODS: Between February 2018 and September 2024, 142 consecutive patients underwent Allegra TAVI at the Heart and Vascular Center, Bad Bevensen, Germany, either for native aortic stenosis (AS) (n = 117, median 82 (interquartile range 80-86) years) or degenerated aortic bioprostheses (n = 25, 80 (73-84) years) as valve-in-valve (ViV) procedures. Endpoints were defined according to Valve Academic Research Consortium-3 criteria.\n\nRESULTS: The logistic EuroSCORE II was significantly higher in the cohort of patients with degenerated aortic bioprostheses than in those with native AS (14.4% (6.6-25.3%) versus 3.3% (2.5-5.7%), P < 0.01). Technical success was nearly identical in both cohorts (91.5% of patients with native AS and 92.0% of patients with ViV TAVI). Postinterventional aortic regurgitation ≥ moderate was found in 4.5% of patients with native AS and was not present in any patient with ViV TAVI. In the native AS cohort, mean and maximal aortic pressure gradients decreased from 44 (36-54) mm Hg and 72 (60-87) mm Hg before the intervention to 6 (5-9) mm Hg and 12 (9-15) mm Hg after Allegra TAVI. In the ViV cohort, mean and maximal transvalvular pressure gradients decreased from 34 (27-43) mm Hg and 59 (44-70) mm Hg to 9 (7-11) mm Hg and 16 (14-23) mm Hg, respectively. Periprocedural mortality rates (≤ 30 days) were 6.8% and 12.0% in the native AS and ViV cohorts, respectively. One-year and 3-year survival rates were 87.2% and 73.2% in the native AS cohort and 89.8% and 75.1% in the ViV cohort, respectively.\n\nCONCLUSIONS: TAVI using the self-expanding Allegra THV system is safe and leads to acute hemodynamic improvements in patients with native AS or degenerated aortic bioprostheses.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "valvular"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13719659/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42964227",
-      "pmid": "42964227",
-      "doi": "10.14740/cr2280",
-      "title": "Association Between Hepatitis C Virus Infection and Coronary Artery Disease: A Systematic Review and Meta-Analysis.",
-      "authors": [
-        "Alhashli A"
-      ],
-      "journal": "Cardiology research",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "BACKGROUND: Hepatitis C virus (HCV) infection has been associated with cardiovascular disease, but its relationship with coronary artery disease (CAD) remains uncertain.\n\nMETHODS: This systematic review included observational studies reporting adjusted effect estimates for CAD outcomes among HCV-infected and HCV-uninfected adults. Adjusted hazard ratios, risk ratios, and odds ratios were combined on the logarithmic scale using a random-effects model and are presented as a summary relative association estimate with 95% confidence intervals (CIs). Prespecified subgroup analyses were performed by study design, human immunodeficiency virus (HIV) co-infection status, and CAD outcome type; meta-regression evaluated follow-up duration, mean age, and the proportion of male participants.\n\nRESULTS: Twenty-one studies were included, representing diverse populations including veterans, people living with HIV, dialysis patients, and community-based cohorts. Fifteen studies contributed adjusted estimates to the quantitative synthesis. HCV infection was associated with a modest increase in the pooled relative estimate for CAD (summary estimate 1.21; 95% CI, 1.05-1.40; P = 0.007), with substantial heterogeneity (I2 = 72.1%). The association was statistically significant in cohort studies and in both HIV-specific and non-HIV-specific subgroups, although the HIV-specific subgroup was based on four studies. The myocardial infarction (MI)-specific subgroup was not statistically significant, whereas studies using broader CAD outcomes showed a significant association.\n\nCONCLUSIONS: Chronic HCV infection was associated with a modest increase in the pooled relative estimate for CAD. However, substantial heterogeneity, differences in endpoint definitions and populations, residual confounding, and the combination of different effect measures limit causal interpretation and make the clinical importance uncertain. The nonsignificant MI-specific analysis further supports a cautious interpretation. These findings do not establish a cardiovascular benefit of antiviral therapy; prospective studies with standardized CAD endpoints and detailed data on renal disease, antiviral exposure, and lipid-lowering therapy are needed.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "coronary",
-        "infectious"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13719658/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42964211",
-      "pmid": "42964211",
-      "doi": "10.14740/cr2332",
-      "title": "Septal Reduction Therapy: Thinking Beyond the Conventional.",
-      "authors": [
-        "da Motta PAM",
-        "Motta BD",
-        "de Oliveira CGC",
-        "Caied F",
-        "Osterne EMC",
-        "Osterne TEC",
-        "Osterne ECV",
-        "de Oliveira DC"
-      ],
-      "journal": "Cardiology research",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "For patients with obstructive hypertrophic cardiomyopathy who are refractory to medical treatment, the surgical myectomy is the treatment of choice, but for some patients, alcohol septal ablation (ASA) is an alternative. In the following case report, we described a patient that underwent ASA, but during the follow-up, the gradient came back. This patient did not have septal branches from left anterior descending artery; therefore, she underwent ablation of a marginal branch of the left circumflex artery using an ethylene-vinyl alcohol copolymer guided by evaluation of the invasive gradient (echocardiogram was not performed during the procedure). One year later, the patient presented with refractory symptoms, and color Doppler echocardiography revealed a mean resting left ventricle outflow tract (LVOT) gradient of 72 mm Hg, a basal septum thickness of 21 mm, and a mid- and apical-septal thickness of 10 mm. Coronary angiography showed a pattern similar to that observed at the end of the marginal branch occlusion procedure. A transcatheter treatment attempt was proposed to identify the vessel supplying the basal septum for potential ablation; however, the patient opted for surgical myomectomy, which was performed successfully and without complications. She was discharged on the fifth day of hospitalization. Based on this case, we conclude that septal ablation should not be performed without an echocardiographic assessment during the procedure, other branches than the septal branches may supply the interventricular septum (if ablation of these branches is performed, it must be as selective as possible), and the reduction of the invasive LVOT gradient should not be used as the sole criterion for deciding which branch to occlude.",
-      "publication_types": [
-        "Case Reports",
-        "Journal Article"
-      ],
-      "topics": [
-        "heart-failure",
-        "imaging"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13719644/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42963996",
-      "pmid": "42963996",
-      "doi": "10.1111/jvh.70255",
-      "title": "Associations Between Self-Reported Previous Hepatitis C Diagnosis, Hepatitis C Treatment, and Current Binge Drinking Among Persons Who Inject Drugs-National HIV Behavioural Surveillance, 2015-2024.",
-      "authors": [
-        "Feelemyer J",
-        "Hershow R",
-        "De Leon J",
-        "Broz D",
-        "NHBS Study Group"
-      ],
-      "journal": "Journal of viral hepatitis",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "Persons who inject drugs (PWID) are disproportionately affected by hepatitis C virus (HCV). Excessive alcohol use among PWID can lead to more rapid progression of liver disease among persons with HCV. We assessed associations between ever reporting HCV infection, ever reporting HCV treatment, and current binge drinking among PWID who participated in National HIV Behavioural Surveillance (NHBS) during 2015-2024. NHBS conducted biobehavioural surveys among PWID using respondent-driven sampling in 2015, 2018, 2022, and 2024. We estimated adjusted prevalence ratios (aPR) and 95% confidence intervals (CI) to assess the association between self-report of ever having HCV infection, HCV treatment, and binge drinking in the past 30 days. The percentage of PWID reporting binge drinking was 25.8% in 2015, 24.0% in 2018, 13.3% in 2022, and 17.2% in 2024. In adjusted analysis, we found a significant negative relationship between self-reported ever having HCV infection and binge drinking in the past 30 days in three of the four surveys: 2018 (aPR: 0.90, 95% CI: 0.83-0.99), 2022 (aPR: 0.79, 95% CI:0.70-0.90), and 2024 (aPR:0.78, 95% CI: 0.65-0.93). We did not find significant associations between previously ever receiving treatment for HCV infection and binge drinking in the past 30 days across the four survey years. Among PWID, HCV infection was associated with reduced prevalence of binge drinking in 2018, 2022, and 2024. Our results support the importance of testing PWID for HCV infection and continued education on the harms associated with excessive alcohol use, including among persons who have received treatment for HCV infection.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "gastro-hepatology"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42963989",
-      "pmid": "42963989",
-      "doi": "10.1111/jvh.70257",
-      "title": "Clinical Significance of Indeterminate Antibody to Hepatitis C in Cancer Patients.",
-      "authors": [
-        "Pascucci JA",
-        "Mustafayev K",
-        "Jiang Y",
-        "Raad I",
-        "Guevara EY",
-        "Torres HA"
-      ],
-      "journal": "Journal of viral hepatitis",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "Most patients with cancer are screened for hepatitis C virus (HCV) infection using an antibody to HCV (anti-HCV) test. However, the importance of an indeterminate anti-HCV result is unknown. We investigated the clinical significance of an indeterminate anti-HCV result in cancer patients. We conducted a retrospective cohort study of cancer patients screened for HCV infection using ARCHITECT Anti-HCV at our institution between October 2016 and July 2024. Patients were categorized based on their anti-HCV results as patients with indeterminate anti-HCV and undetectable HCV-RNA in the absence of HCV treatment, and patients with reactive anti-HCV and chronic infection. We compared the two groups using univariable analyses and multivariable logistic regression analysis. Of the 112,180 patients screened with anti-HCV, 114 (0.1%) had indeterminate results; 101 of them with confirmed cancer were further analysed. Anti-HCV testing was repeated in 24 (24%) patients; most (84%) had non-reactive (46%) or indeterminate (38%) results. Among the 101 patients with indeterminate anti-HCV, 98 (97%) did not have proven HCV infection, but 3 (3%) had HCV infection. Multivariable analysis showed that male sex (adjusted odds ratio [aOR] 2.22, 95% confidence interval [CI] 1.40-3.53, p < 0.001), age ≥ 60 years (aOR 1.61, 95% CI 1.01-2.56, p = 0.046), hepatitis B or HIV coinfection (aOR 3.13, 95% CI 1.21-8.11, p = 0.019) and cirrhosis (aOR 6.67, 95% CI 2.05-21.69, p = 0.002) were more likely to have chronic than an indeterminate anti-HCV result. Indeterminate anti-HCV results are uncommon in cancer patients and rarely indicate HCV infection.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "gastro-hepatology"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42963959",
-      "pmid": "42963959",
-      "doi": "10.1111/liv.70930",
-      "title": "Primary Liver Cancer and Other Malignancies in Alcohol Use Disorder and Alcohol-Associated Liver Disease.",
-      "authors": [
-        "Pizarro G",
-        "Alcayaga B",
-        "Rama K",
-        "González-Montero J",
-        "Arrese M",
-        "Arab JP",
-        "Díaz LA"
-      ],
-      "journal": "Liver international : official journal of the International Association for the Study of the Liver",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "Excessive alcohol consumption is a significant global health concern, causing over 200 adverse health outcomes, including liver disease, cardiovascular disease, neuropsychiatric disorders, and malignancies. Among these, alcohol-related liver disease (ALD) stands out as a leading contributor to cirrhosis and hepatocellular carcinoma (HCC) worldwide. Moreover, alcohol accounts for 27% of deaths from cirrhosis and chronic liver disease, with 30% of HCC-related mortality attributed to alcohol use. Despite its severity, abstinence from alcohol markedly improves survival, even in advanced stages of ALD, highlighting the centrality of cessation efforts in disease management. HCC represents a major global health challenge, especially in individuals with ALD. Unfortunately, HCC often presents at an advanced stage, limiting treatment efficacy and resulting in a dismal 5-year survival rate of 3.3%. Beyond HCC, alcohol use is linked to an elevated risk of other malignancies, such as cancers of the oral cavity, pharynx, larynx, oesophagus (squamous cell), liver (hepatocellular), colorectum, and female breast; compounding the disease burden. This review explores the intricate relationship between alcohol exposure, primary liver cancer, and other alcohol-related malignancies. It highlights the pathophysiological mechanisms, epidemiological trends, and the importance of alcohol abstinence in mitigating disease progression. Future research must focus on innovative approaches to improve prevention, surveillance, diagnosis, and treatment in this high-risk population.",
-      "publication_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "topics": [
-        "gastro-hepatology"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42963905",
-      "pmid": "42963905",
-      "doi": "10.1002/mpr.70111",
-      "title": "Effect of Blonanserin on Neurotrophic Factors in Patients With Non-Responsive First-Episode Schizophrenia Treated With Early Risperidone Monotherapy-A Randomized Controlled Trial.",
-      "authors": [
-        "Wei Y",
-        "Liu Y",
-        "Cai L",
-        "Li J",
-        "Zheng D",
-        "Fu H",
-        "Wang S",
-        "Huang G"
-      ],
-      "journal": "International journal of methods in psychiatric research",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "OBJECTIVE: To investigate the efficacy of Blonanserin in patients with schizophrenia who were refractory to Risperidone monotherapy and its effects on various neurotrophic factors.\n\nMETHODS: A total of 120 patients with first-episode schizophrenia who were hospitalized in our hospital from January 2022 to December 2023 and did not respond to early Risperidone monotherapy were selected as the study participants. They were randomly divided into a control group and a research group, with 60 cases in each group. The control group was treated with Clozapine, and the research group was treated with Blonanserin for 3 months. The scores of the Positive and Negative Syndrome Scale (PANSS), the scores of the Generic Quality of Life Inventory (GQOLI-74), the serum brain-derived neurotrophic factor (BDNF), the serum S100β protein, the neuron-specific enolase (NSE), and the Neuregulin-1 (NRG1) levels of the two groups were compared, and the adverse drug reactions of patients were recorded.\n\nRESULTS: After 3 months of treatment, the PANSS scores of both groups decreased compared with those before treatment, and the PANSS scores of the research group were lower. The scores of physical function, social function, and psychological function of the two groups were higher than those before treatment, and the scores of the research group were higher than those of the control group. The differences were statistically significant (p < 0.05 for all). The serum BDNF and NRG1 levels of the two groups were higher than those before treatment, and those of the research group were higher than those of the control group. The S100β and NSE levels of the two groups were lower than those before treatment, and those of the research group were lower than those of the control group. The differences were statistically significant (p < 0.05 for all). No serious adverse reactions occurred in both groups. Most patients with adverse reactions could tolerate them or improved after symptomatic treatment.\n\nCONCLUSION: Blonanserin can effectively relieve the symptoms of schizophrenia and improve the quality of life of first-episode schizophrenia patients who have failed to respond to Risperidone monotherapy in the early stage. Due to the short follow-up time and small sample size of this study, further prospective multicenter studies should be carried out in the future to observe the long-term treatment effect and provide more favorable reference for clinical practice.",
-      "publication_types": [
-        "Journal Article",
-        "Randomized Controlled Trial"
-      ],
-      "topics": [
-        "clinical-trials"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13722897/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42963246",
-      "pmid": "42963246",
-      "doi": "10.1016/j.pan.2026.10.030",
-      "title": "IgG4-related autoimmune pancreatitis: a journey.",
-      "authors": [
-        "Löhr JM"
-      ],
-      "journal": "Pancreatology : official journal of the International Association of Pancreatology (IAP) ... [et al.]",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "IgG4-RD is an immune-mediated fibroinflammatory disease characterized by tumefactive lesions, a characteristic histopathological pattern, and, in many (but not all) patients, elevated serum IgG4 concentrations and dense lymphoplasmacytic infiltrates rich in IgG4-positive plasma cells. Autoimmune pancreatitis (AIP), particularly type 1, is the pancreatic manifestation of this systemic disorder. The conceptualization of IgG4-RD has evolved dramatically over the past century, from isolated case reports of swollen glands to recognition as a unified multiorgan disease. This review traces the historical milestones in the understanding of IgG4-RD and AIP, from Mikulicz's 1892 description of symmetric glandular swelling, the description of autoimmune pancreatitis to contemporary targeted B-cell therapies. The diagnostic evolution from early histopathological observations to the 2011 international consensus criteria are explained, as are the therapeutic advances from corticosteroids to CD19-targeted biological agents demonstrated in the MITIGATE and INDIGO trials. Finally, emerging biomarkers, imaging modalities such as FAPI-PET, and the ongoing debate regarding cancer risk in IgG4-RD are discussed. This historical perspective underscores the rapid translation of pathological insights into clinical practice, offering a framework for future research directions in this fascinating disease entity.",
-      "publication_types": [
-        "Journal Article",
-        "Review",
-        "Historical Article"
-      ],
-      "topics": [
-        "imaging"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42963151",
-      "pmid": "42963151",
-      "doi": "10.1016/j.ccep.2026.09.001",
-      "title": "Multidisciplinary Perspectives in Cardiac Electrophysiology-Part II.",
-      "authors": [
-        "Koneru J",
-        "Lloyd M"
-      ],
-      "journal": "Cardiac electrophysiology clinics",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "",
-      "publication_types": [
-        "Editorial"
-      ],
-      "topics": [
-        "electrophysiology"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42963150",
-      "pmid": "42963150",
-      "doi": "10.1016/j.ccep.2026.08.006",
-      "title": "The Pharmacologic Management of Cardiac Arrest.",
-      "authors": [
-        "Singh A",
-        "Heeney M",
-        "Montgomery ME"
-      ],
-      "journal": "Cardiac electrophysiology clinics",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "The effectiveness of pharmacologic management of cardiac arrest patients is widely debated; however, several studies published in the past 5 years have begun to clarify some of these issues. This article covers the current state of evidence for the effectiveness of the vasopressor epinephrine and the combination of vasopressin-steroids-epinephrine and antiarrhythmic medications amiodarone and lidocaine and reviews the role of other medications such as calcium, sodium bicarbonate, magnesium, and atropine in cardiac arrest care. We additionally review the role of β-blockers for refractory pulseless ventricular tachycardia/ventricular fibrillation and thrombolytics in undifferentiated cardiac arrest and suspected fatal pulmonary embolism.",
-      "publication_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "topics": [
-        "electrophysiology"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42963149",
-      "pmid": "42963149",
-      "doi": "10.1016/j.ccep.2026.08.005",
-      "title": "Defibrillation in the Cardiac Arrest Patient.",
-      "authors": [
-        "Dreyfuss A",
-        "Carlson GK"
-      ],
-      "journal": "Cardiac electrophysiology clinics",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "Defibrillation is one of the few interventions known to favorably impact survival in cardiac arrest. In witnessed arrest, survival improves with defibrillation as early as possible, whereas it may improve outcomes to administer high-quality chest compressions for 90 seconds before defibrillation in unwitnessed arrest. Minimizing pre-, peri-, and post-shock pauses has been shown to have mortality benefits. Refractory ventricular fibrillation has high mortality rates, and there is ongoing research into promising adjunctive treatment modalities. There remains no consensus on optimal pad positioning and defibrillation energy level, however, recent data suggest anteroposterior pad placement may be superior to anterolateral placement.",
-      "publication_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "topics": [
-        "electrophysiology"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42963147",
-      "pmid": "42963147",
-      "doi": "10.1016/j.ccep.2026.08.003",
-      "title": "Perioperative Care of Heart Failure, Arrhythmias, and Valvular Heart Disease.",
-      "authors": [
-        "O'Glasser AY",
-        "Manjarrez EC"
-      ],
-      "journal": "Cardiac electrophysiology clinics",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "Frequently, the question of whether or not a patient is stable for surgery boils down to the question, \"Does this patient need a preoperative stress test?\" However, coronary artery disease and ischemic heart disease are only some of the many cardiac conditions that patients present with preoperatively-and that can negatively impact their intraoperative management and postoperative outcomes. This article will explore the evidence based, patient centered best practices surrounding the perioperative evaluation and management of heart failure, arrhythmias, and valvular heart disease.",
-      "publication_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "topics": [
-        "coronary",
-        "electrophysiology",
-        "hematology",
-        "valvular"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42963146",
-      "pmid": "42963146",
-      "doi": "10.1016/j.ccep.2026.08.002",
-      "title": "Arrhythmias in Adult Congenital Heart Disease Heart Failure.",
-      "authors": [
-        "Dodeja AK",
-        "Upadhyay S"
-      ],
-      "journal": "Cardiac electrophysiology clinics",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "Heart failure and arrhythmias represent 2 major causes of mortality and morbidity in adults with congenital heart disease. Arrhythmias and heart failure are interdependent, and one may exacerbate the other. Treatment of one also has a positive impact on the other. Management approaches need to be multifaceted, including pharmacotherapy, optimization of hemodynamic status with catheter-based or surgical interventions, and specific management of arrhythmia with device or catheter ablation therapy.",
-      "publication_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "topics": [
-        "congenital",
-        "electrophysiology"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42963145",
-      "pmid": "42963145",
-      "doi": "10.1016/j.ccep.2026.08.009",
-      "title": "Cardiac Arrhythmias and Sleep Disorders.",
-      "authors": [
-        "Heinzinger CM",
-        "Mehra R"
-      ],
-      "journal": "Cardiac electrophysiology clinics",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "Sleep disordered breathing (SDB), periodic limb movements of sleep, insomnia, sleep curtailment, and sleep architectural changes are associated with cardiac arrhythmias in community-based and clinical cohort studies. Findings appear to be strongest in magnitude and most consistent for SDB and atrial fibrillation (AF). The mechanisms most consistently identified in animal experimental models include autonomic nervous system fluctuations and intrathoracic pressure alterations, the latter resulting in direct mechanical effects on the thin-walled atria. Other studies point toward intermittent hypoxia. Nonrandomized interventional studies suggest that the treatment of SDB reduces AF recurrence after ablation or cardioversion.",
-      "publication_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "topics": [
-        "electrophysiology"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42963144",
-      "pmid": "42963144",
-      "doi": "10.1016/j.ccep.2026.08.007",
-      "title": "Cardiac Implantable Electronic Devices in Ischemic Cardiomyopathy.",
-      "authors": [
-        "Kamani Y",
-        "Peigh G",
-        "Verma N",
-        "Wasserlauf J"
-      ],
-      "journal": "Cardiac electrophysiology clinics",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "This review discusses the range of device therapy for ischemic cardiomyopathy (ICM). This article will review the primary data supporting guideline indications for cardiac implantable electronic devices in patients with ICM, with a focus on primary/secondary prevention transvenous implantable cardioverter defibrillators (ICDs), cardiac resynchronization therapy, and subcutaneous/extravascular ICDs. In addition, this review discusses emerging device therapy for ICM including left bundle area pacing/defibrillation, cardiac contractility modulation and baroflex activation therapy. Device therapy for ICM continues to evolve to incorporate diverse modalities across the spectrum from prevention of sudden cardiac death to modifying cardiac remodeling and recovery.",
-      "publication_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "topics": [
-        "coronary"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42963143",
-      "pmid": "42963143",
-      "doi": "10.1016/j.ccep.2026.08.008",
-      "title": "Evaluation and Management of Arrhythmias in Ischemic Cardiomyopathy.",
-      "authors": [
-        "Sehgal A",
-        "Peigh G",
-        "Wasserlauf J",
-        "Verma N"
-      ],
-      "journal": "Cardiac electrophysiology clinics",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "Atrial and ventricular arrhythmias are highly comorbid with ischemic cardiomyopathy (ICM) and are associated with worsening symptoms, morbidity, and mortality. This review will discuss the pathophysiology, evaluation, and treatment of each arrhythmia in ICM with a focus on novel evaluation strategies and catheter-directed interventions. For atrial fibrillation /atrial flutter, recent studies have demonstrated mortality and symptom benefit with early rhythm control with catheter ablation. With respect to ventricular tachycardia, scar characterization is being investigated to change primary prevention and novel ablation technologies and strategies are being explored.",
-      "publication_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "topics": [
-        "electrophysiology"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42962981",
-      "pmid": "42962981",
-      "doi": "10.1016/j.alcohol.2026.107464",
-      "title": "MDMA-assisted therapy for veterans with comorbid posttraumatic stress disorder and alcohol use disorder: Clinical outcomes from the first open-label pilot trial.",
-      "authors": [
-        "Eaton E",
-        "Capone C",
-        "Gully BJ",
-        "Severino LN",
-        "Monnig MA",
-        "Worden MS",
-        "Swift RM",
-        "Haass-Koffler CL"
-      ],
-      "journal": "Alcohol (Fayetteville, N.Y.)",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "BACKGROUND: Co-occurring posttraumatic stress disorder and alcohol use disorder (PTSD-AUD) are highly prevalent among U.S. Veterans and associated with greater symptom severity, functional impairment, and poorer outcomes than either disorder alone. Existing treatments demonstrate modest effectiveness, with persistent challenges in engagement, retention, and sustained improvement.\n\nOBJECTIVE: To evaluate the feasibility, safety, tolerability, and preliminary clinical outcomes of investigational 3,4-methylenedioxymethamphetamine (MDMA)-assisted therapy for Veterans with comorbid PTSD-AUD.\n\nMETHODS: We conducted the first open-label trial of MDMA-assisted therapy in Veterans (N = 10) with PTSD-AUD. The intervention included 11 therapy sessions (three preparatory, two MDMA assisted therapy sessions, and six integration), followed by a 4-week follow-up. Primary outcomes were PTSD symptom severity and alcohol consumption, measured by the Clinician-Administered PTSD Scale for DSM-5 (CAPS-5) and Timeline Follow-Back (TLFB). Secondary outcomes assessed safety and tolerability. Exploratory outcomes included alcohol craving and substance misuse.\n\nRESULTS: Recruitment and retention were strong with 90% of enrolled participants completing treatment. MDMA-assisted therapy was associated with significant reductions in PTSD symptoms (p = 0.006, d = 1.241). Descriptive reductions were observed in alcohol consumption, including a 31% reduction in drinks per drinking day and a 54% reduction in heavy drinking days, although these changes did not reach clinical significance. No serious adverse events were reported. Treatment-emergent adverse events were non-serious and consistent with expected acute MDMA effects under protocol monitoring. Substance-use measures did not indicate systematic increases in alcohol or other substance use; one participant reported an isolated recurrence of cocaine use.\n\nCONCLUSIONS: Findings support the safety, feasibility, and tolerability of MDMA-assisted therapy and provide preliminary descriptive evidence of improvement in PTSD symptoms and alcohol-related outcomes. Larger randomized controlled trials are needed to evaluate efficacy, durability, and benefit-risk profile in this population.",
-      "publication_types": [
-        "Journal Article",
-        "Clinical Trial"
-      ],
-      "topics": [
-        "clinical-trials"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
       "source": "PubMed"
     }
   ]
