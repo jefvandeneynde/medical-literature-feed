@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T20:08:49.932014+00:00",
+  "generated_at": "2026-12-21T01:19:46.539201+00:00",
   "articles": [
     {
       "id": "pmid:43212758",
@@ -15995,6 +15995,34 @@
       "source": "PubMed"
     },
     {
+      "id": "pmid:43203110",
+      "pmid": "43203110",
+      "doi": "10.1080/21505594.2026.2780376",
+      "title": "Sodium new houttuyfonate exerts dual antifungal and immunomodulatory effects against Cryptococcus neoformans through multiple modes of action.",
+      "authors": [
+        "Xin C",
+        "Huang J",
+        "Yang R",
+        "Yin L",
+        "Song K",
+        "Zhang J",
+        "Song Z"
+      ],
+      "journal": "Virulence",
+      "date": "2026-12-31",
+      "year": 2026,
+      "abstract": "The high morbidity and mortality associated with pulmonary cryptococcosis and cryptococcal meningitis underscore the urgent need for effective therapeutic agents. Drug repurposing is a promising strategy for developing new treatments for Cryptococcus neoformans infections. Here, we evaluated the antifungal efficacy and immunomodulatory effects of sodium new houttuyfonate (SNH) in vitro and in vivo. In vitro investigations confirmed that SNH significantly inhibited planktonic growth and biofilm formation, reduced key virulence factors (capsule, melanin, and urease), induced cell-wall and membrane damage, and promoted the accumulation of intracellular reactive oxygen species (ROS). RT-qPCR analysis showed that SNH treatment upregulated cell-wall biosynthesis genes and capsule biosynthesis genes, while downregulating cell-wall integrity- and other virulence factor-related genes. In murine infection models, SNH treatment significantly reduced the fungal burden in multiple organs, alleviated histopathological damage, and modulated the plasma levels of cytokines, including interferon γ, tumor necrosis factor α, and interleukin 10. Consistent with this, SNH treatment increased macrophage-associated C. neoformans numbers and enhanced macrophage killing of these associated cryptococci, and elevated intracellular ROS production in macrophages, without causing cytotoxicity. Collectively, SNH exerted potent anticryptococcal activity through direct antifungal and immunomodulatory actions, highlighting its therapeutic potential.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "infectious"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
       "id": "pmid:43202982",
       "pmid": "43202982",
       "doi": "10.1080/19490976.2026.2773842",
@@ -28119,6 +28147,518 @@
       "source": "PubMed"
     },
     {
+      "id": "pmid:43216976",
+      "pmid": "43216976",
+      "doi": "10.1097/MCC.0000000000001458",
+      "title": "Update in the ICU management of cardiac surgery patients undergoing cardio-pulmonary bypass-related procedures.",
+      "authors": [
+        "Luo Z",
+        "Tu GW",
+        "Li X",
+        "Lorusso R"
+      ],
+      "journal": "Current opinion in critical care",
+      "date": "2026-12-21",
+      "year": 2026,
+      "abstract": "PURPOSE OF REVIEW: To summarize recent advances in intensive care management of cardiopulmonary bypass patients, focusing on hemodynamic optimization, organ protection, and enhanced recovery protocols.\n\nRECENT FINDINGS: Recent evidence supports AI-assisted hemodynamic monitoring, biomarker-guided acute kidney injury prevention, and a paradigm shift toward ultra-fast-track extubation and early mobilization. Novel anti-inflammatory strategies and preemptive mechanical circulatory support are redefining clinical stratification.\n\nSUMMARY: Modern ICU care after cardiac surgery emphasizes proactive, multiorgan protection through personalized hemodynamic management, refined anticoagulation, and structured rehabilitation. Future integration of machine learning and biomarker-driven protocols may further improve outcomes.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "critical-care",
+        "hematology",
+        "nephrology"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43215083",
+      "pmid": "43215083",
+      "doi": "10.1515/revneuro-2026-0160",
+      "title": "The brain-gut-bone axis in depression, diabetes mellitus, and their co-occurrence: a possible avenue for future therapeutic research?",
+      "authors": [
+        "Kiskova-Simkova T",
+        "Simkova P",
+        "Simko P",
+        "Jaszcza K",
+        "Martiniakova M",
+        "Omelka R",
+        "Capcarova M",
+        "Karaman M"
+      ],
+      "journal": "Reviews in the neurosciences",
+      "date": "2026-12-21",
+      "year": 2026,
+      "abstract": "Depression and diabetes mellitus (DM) represent highly prevalent chronic disorders with an increasing global incidence. Growing evidence indicates that depression is associated with an elevated risk of developing type 2 diabetes mellitus (T2DM). In turn, depressive disorders occur at an approximately twofold higher rate among individuals with T2DM than in the general population. Furthermore, both conditions are linked to an increased susceptibility to osteoporosis. The coexistence of depression and DM has been widely investigated due to their overlapping genetic, lifestyle, and psychosocial determinants. Recent findings have highlighted the significant involvement of the brain-gut-bone axis in the pathophysiology of these disorders. Consequently, therapeutic strategies designed to preserve homeostasis within this axis, encompassing gut microbiota modulation via targeted probiotics, prebiotics, and dietary interventions; regulation of neural signaling through pharmacological, neurotrophic, or bioelectronic approaches; and preservation of skeletal health via exercise and physical activity, may slow the progression of depression, DM, and osteoporosis. Importantly, the level of clinical evidence varies substantially among these approaches, with some representing established components of care and others remaining experimental for these conditions. Therefore, this review aims to comprehensively characterize depression, DM, and their coexistence within the framework of the brain-gut-bone axis.",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "topics": [
+        "endocrine"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43212698",
+      "pmid": "43212698",
+      "doi": "10.1021/acsami.6c18982",
+      "title": "DOPA-Biodynamers as a Dynamic Fe(III)-Complexing Platform for Fenton-Like Catalysis and Antibacterial Applications.",
+      "authors": [
+        "Zeroug-Metz L",
+        "Nador F",
+        "Capurso M",
+        "Dorn V",
+        "Gan H",
+        "Huang Y",
+        "Haben A",
+        "Pauly C",
+        "Bassil J",
+        "Lehr CM",
+        "Hirsch AKH",
+        "Kautenburger R",
+        "Liu Y",
+        "Lee S"
+      ],
+      "journal": "ACS applied materials & interfaces",
+      "date": "2026-12-21",
+      "year": 2026,
+      "abstract": "Catechol-containing materials combine strong Fe(III) affinity with redox activity, making them attractive for antibacterial applications based on Fenton-like reactive oxygen species (ROS) generation. However, current catechol-Fe systems can exhibit limitations, including poor water compatibility, limited biocompatibility, and reduced complex stability under conditions relevant to infection sites. In this study, we investigated Fe(III) complexation by DOPA-biodynamer (DOPA-BD), a catechol-functionalized, redox-active, biodegradable biodynamer forming nanoscale single-chain polymer structures. Spectroscopic analyses, supported by in silico simulations, confirmed dynamic DOPA-BD/Fe complex formation at a 1:0.7 polymer-to-ion molar ratio at pH 7.4, with Fe(III) coordination occurring primarily through catechol moieties and additional contributions from acylhydrazone groups in the polymer backbone. DOPA-BD and DOPA-BD/Fe showed favorable biocompatibility in A549 cells, while DOPA-BD itself was additionally well tolerated by L929 fibroblasts. Under mildly acidic conditions (pH 5), Fe(III) complexation was partially retained with a 1:0.26 polymer-to-ion molar ratio, while DOPA-BD promoted ROS generation in the presence of H2O2. Correspondingly, antibacterial efficiencies of approximately 100% against Escherichia coli (E. coli) and 97% against Staphylococcus aureus (S. aureus) were achieved. In conclusion, this study identifies DOPA-BD as a biocompatible, adaptive Fe(III)-complexing nanomaterial with Fenton-like catalytic activity and ROS-associated antibacterial effects, highlighting its potential for future redox-based antibacterial applications.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "infectious"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43212250",
+      "pmid": "43212250",
+      "doi": "10.1515/hmbci-2026-0034",
+      "title": "Comparative diagnostic performance of serum calprotectin, tumour necrosis factor-alpha and the diabetic neuropathy symptom score for peripheral neuropathy in adults with type 2 diabetes mellitus from Eastern India: a hospital-based cross-sectional study.",
+      "authors": [
+        "Mohanraj PS",
+        "Sen A",
+        "Nagaram S",
+        "Das A",
+        "Mohandas S",
+        "Velu A",
+        "Keshri N",
+        "Bansal A"
+      ],
+      "journal": "Hormone molecular biology and clinical investigation",
+      "date": "2026-12-21",
+      "year": 2026,
+      "abstract": "OBJECTIVES: Diabetic peripheral neuropathy (DPN) is a disabling complication of type 2 diabetes (T2DM), often missed early. Chronic low-grade inflammation is implicated, yet inflammatory biomarkers have rarely been compared with bedside scores in Indian populations. This study aimed to compare serum calprotectin and TNF-α against the Diabetic Neuropathy Symptom (DNS) score and the Modified Neuropathy Disability Score (NDS) in T2DM adults from eastern India.\n\nMETHODS: In a hospital-based, cross-sectional study at a tertiary institute in eastern Uttar Pradesh, 82 adults with T2DM were allocated by nerve-conduction findings to DPN (n=41) or non-DPN (n=41) cohorts. Fasting serum calprotectin and TNF-α were measured by ELISA. DNS, Modified NDS, glycaemic indices and HOMA-IR were recorded. Group comparisons, correlation, multivariable logistic regression and ROC analysis were performed in SPSS v27.0.\n\nRESULTS: Both biomarkers were elevated in DPN (calprotectin p=0.001; TNF-α p=0.041), although the calprotectin difference (0.90 vs. 0.87 mg/L) lay within assay variability. Both correlated with DNS and NDS (p<0.01). DNS was the strongest independent predictor (OR 5.12, 95 % CI 2.29-11.45; p<0.001), followed by calprotectin (OR 2.09, 95 % CI 1.15-3.83; p=0.018); TNF-α lost independent significance. AUCs were 0.831 (DNS), 0.761 (TNF-α) and 0.742 (calprotectin).\n\nCONCLUSIONS: DNS outperformed both biomarkers for identifying DPN. Calprotectin and TNF-α were modestly elevated but discriminated weakly. DNS should remain the front-line screening tool in resource-limited settings; the biomarkers may play a complementary mechanistic role pending longitudinal confirmation.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "endocrine"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43212126",
+      "pmid": "43212126",
+      "doi": "10.1515/jpm-2026-0581",
+      "title": "Maternal diabetes is associated with reduced fetal corpus callosum morphometry on third-trimester MRI.",
+      "authors": [
+        "Yasar E",
+        "Ozdemir NBU",
+        "Yasar Y",
+        "Kahramanoglu O"
+      ],
+      "journal": "Journal of perinatal medicine",
+      "date": "2026-12-21",
+      "year": 2026,
+      "abstract": "OBJECTIVES: To evaluate the association between maternal diabetes and third-trimester fetal brain morphometry using gestational age-adjusted fetal MRI with false discovery rate (FDR) correction.\n\nMETHODS: This single-center retrospective study included 78 fetuses (DM: n=40 [15 GDM, 25 PGDM]; controls: n=38) who underwent 1.5 T fetal MRI at 31-36 gestational weeks. Two blinded radiologists measured corpus callosum (CC) length, CC-fastigium (CCF) distance, CC genu thickness, biparietal diameter (BPD; scalp and parenchymal), transcerebellar diameter (TCD), and vermis length. We applied gestational age-adjusted linear regression with Benjamini-Hochberg FDR correction.\n\nRESULTS: Interobserver agreement was excellent (ICC: 0.90-0.93). After gestational age adjustment and FDR correction, maternal diabetes was associated with shorter CC length (β=-3.79 mm; q<0.001), shorter CCF distance (β=-4.55 mm; q<0.001), reduced CC genu thickness (β=-0.72 mm; q<0.001), and shorter vermis length (β=-1.11 mm; q=0.011). TCD showed a nominal reduction but did not remain significant after FDR correction (β=-1.23 mm; q=0.060), while BPD measurements did not differ significantly. In exploratory subgroup analyses, callosal reductions were observed in both GDM and PGDM, whereas PGDM also showed additional reductions in TCD and vermis length.\n\nCONCLUSIONS: Maternal diabetes was associated predominantly with smaller corpus callosum measurements on third-trimester fetal MRI, with additional vermian involvement after gestational age adjustment and FDR correction. Exploratory findings suggested broader morphometric involvement in PGDM. These prenatal morphometric associations require prospective validation and cannot establish postnatal neurodevelopmental consequences.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "endocrine"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43211160",
+      "pmid": "43211160",
+      "doi": "10.1021/acsami.6c20961",
+      "title": "Hierarchical Nano-Micro Fibrous Channels Couple Continuous Liquid Transport with Sustained Droplet Release toward Personal Moisture Management.",
+      "authors": [
+        "Zhu D",
+        "Sun J",
+        "Fu S",
+        "Zhou W"
+      ],
+      "journal": "ACS applied materials & interfaces",
+      "date": "2026-12-21",
+      "year": 2026,
+      "abstract": "Developing textiles with timely removal of sweat to prevent moisture saturation is a potential and effective solution to the poor moisture comfort of protective clothing amid high-intensity exercise scenarios and/or escalating summer heatwaves. However, enhancing through-thickness water transport of textiles alone fails to resolve moisture saturation and liquid-film formation when sweat is continuously generated. Herein, we report hierarchical nano-micro fibrous channels that couple through-thickness capillary transport with localized droplet formation and detachment, enabling sustained transport-release cycles. The architecture integrates a progressive pore-size gradient formed by poly(ethylene terephthalate) (PET) and poly(vinylidene fluoride) (PVDF) layers with discrete poly(vinyl alcohol) (PVA)/glutaraldehyde (GA) wetting domains at the outlet. Capillary-pressure analysis and transient computational fluid dynamics simulations reveal that the hierarchical porous structure regulates capillary driving and viscous resistance during liquid penetration, while localized wetting domains suppress lateral spreading and confine emerging liquid for droplet accumulation and detachment. The continuous directional sweat-transport (CDST) textile sustains a directional liquid transport capacity of 16.3 mL cm-2 min-1 and enables repeated droplet shedding at an inclination angle of 45 ± 2°. Under continuous artificial-sweat supply, the transport process evolves from initial channel conditioning to a steady transport-release state, where detached-droplet mass stabilizes at 43.64 ± 1.37 mg. Consequently, retained liquid mass is reduced by 99.82% relative to a commercial textile. These results establish a structure-transport-release relationship and provide design principles for sustaining continuous liquid transport in future fibrous materials used in personal comfort management and other scenarios.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "imaging"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43210668",
+      "pmid": "43210668",
+      "doi": "10.1097/DSS.0000000000005516",
+      "title": "Herpes Zoster Ophthalmicus Masquerading as Postoperative Infection After Mohs Micrographic Surgery.",
+      "authors": [
+        "Kamel K",
+        "Guo W",
+        "Brown MD"
+      ],
+      "journal": "Dermatologic surgery : official publication for American Society for Dermatologic Surgery [et al.]",
+      "date": "2026-12-21",
+      "year": 2026,
+      "abstract": "",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "infectious"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43209249",
+      "pmid": "43209249",
+      "doi": "10.1097/HEP.0000000000001916",
+      "title": "Effect of 2 years of resmetirom treatment on safety and measures of disease activity in patients with compensated MASH cirrhosis.",
+      "authors": [
+        "Alkhouri N",
+        "Taub R",
+        "Lu X",
+        "Noureddin M",
+        "Schattenberg JM"
+      ],
+      "journal": "Hepatology (Baltimore, Md.)",
+      "date": "2026-12-21",
+      "year": 2026,
+      "abstract": "",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "gastro-hepatology"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43196568",
+      "pmid": "43196568",
+      "doi": "10.1063/5.0364166",
+      "title": "Controlling inertial active Brownian motion via stochastic resetting.",
+      "authors": [
+        "Patel M",
+        "Shee A"
+      ],
+      "journal": "The Journal of chemical physics",
+      "date": "2026-12-21",
+      "year": 2026,
+      "abstract": "Inertia is intrinsic to many living and synthetic active systems, from animals and robotic agents to colloidal swimmers, and it strongly shapes transport. Many such systems employ intermittent restart protocols to regulate exploration. Stochastic resetting provides a theoretical framework for these strategies and a route to control nonequilibrium steady states, yet the role of inertia in reset-controlled active dynamics remains poorly understood. Here, we study an inertial active Brownian particle in two dimensions under complete and partial stochastic resetting. We derive exact stationary second- and fourth-order scalar moments for the different protocols wherever their stationary limits exist and obtain the full transient evolution of the mean-squared velocity and displacement under complete resetting. Under complete resetting, inertia strongly enhances localization: at large reset rates, the steady-state mean-squared displacement decays as r-3, rather than following the overdamped scaling r-1. Kurtosis-based phase diagrams reveal strongly non-Gaussian position and velocity statistics, including activity-induced re-entrant behavior as a function of reset rate and inertia. The transient solutions show that resetting shifts the velocity-relaxation rates, whereas the terminal relaxation of the displacement is governed solely by the mean resetting time 1/r, with inertia controlling the faster transient modes. Comparing complete resetting with the partial protocols, we find that resetting the velocity together with the position substantially enhances localization. Resetting the orientation to a fixed or a random direction drives the mean-squared velocity toward opposite limits. These results establish inertia, reset frequency, and the choice of reset variables as coupled control parameters for localization, relaxation, and non-Gaussian fluctuations in active systems.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "research-methods"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43196550",
+      "pmid": "43196550",
+      "doi": "10.1063/5.0358694",
+      "title": "Topological closure drives structural stabilization and fast cooperative dynamics in crowded circular polysomes.",
+      "authors": [
+        "Kobayashi H",
+        "Guzman HV"
+      ],
+      "journal": "The Journal of chemical physics",
+      "date": "2026-12-21",
+      "year": 2026,
+      "abstract": "In linear polysomes, excluded-volume interactions among ribosomes can induce dimensional reduction of mRNA. Yet linear architectures allow steric stress to relax at open ends-limiting how strongly crowding can remodel the mRNA's structure and dynamics. Using coarse-grained molecular-dynamics simulations, we compare circular and linear polysomes over a range of ribosome densities. Circular closure selects a quasi-planar global conformational ensemble (dshape ≈ 2) over a range of ribosome densities. Circular topology and ribosome crowding act cooperatively to suppress structural fluctuations. While closure alone or linear crowding reduces relative global size fluctuations (ΔRg/Rg) only to ≈0.16, their combined effect drives this fluctuation down to ≈0.07. Within this stabilized architecture, increasing ribosome density drives a distinct in-plane reorganization: the ring becomes more isotropic, and the scaling exponent increases toward ν ≃ 0.74-0.77, consistent with a two-dimensional self-avoiding walk-like value over the accessible finite-size window, 1000 ≤ N ≤ 4969. Closure shortens the radius-of-gyration decorrelation time by ≈40-fold relative to matched linear systems, reflecting the topological elimination of free ends. Ribosome crowding further reduces the decorrelation time by up to 20% at the highest density. A fluctuation-informed crossover model links the density dependence of the global scaling exponent to inter-ribosomal subchain statistics. These results distinguish the geometric role of circular closure from the density-dependent steric response that it enables, revealing a confined yet dynamically responsive conformational regime for circular polysomes. By establishing a simple yet robust baseline model, this study provides a physical framework for understanding how circular topology and ribosomal crowding shape polysome architecture.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "research-methods"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43069698",
+      "pmid": "43069698",
+      "doi": "10.1042/EBC20260058",
+      "title": "Structural insights into three key platelet receptors for the discovery and development of anti-thrombotic therapies: PAR-1, αIIbβ3, and GPVI.",
+      "authors": [
+        "Slater A"
+      ],
+      "journal": "Essays in biochemistry",
+      "date": "2026-12-21",
+      "year": 2026,
+      "abstract": "Cardiovascular disease remains the leading cause of mortality worldwide and is strongly driven by thrombosis, which underlies events including stroke, myocardial infarction, pulmonary embolism, and deep vein thrombosis. Platelets are anucleate cell fragments produced by megakaryocytes that are essential for haemostasis but also make major contributions to pathological thrombosis. Although platelet receptors are major targets for antithrombotic therapy, current agents remain limited by bleeding risk, and no new antiplatelet drug has been approved since Cangrelor in 2015. The present review focuses on three structurally and mechanistically distinct platelet receptors with major relevance to drug discovery: PAR1, integrin αIIbβ3, and glycoprotein VI. These receptors represent key nodes spanning the G protein-coupled receptor, integrin, and immunoglobulin superfamily classes, and recent structural studies have clarified their activation mechanisms and drug-binding modes. I highlight how these insights have informed current inhibitors and are guiding the development of safer next-generation antithrombotic therapies. Finally, advancements in studying protein structure and their future impacts on drug design and optimisation are discussed.",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "topics": [
+        "hematology",
+        "neurology"
+      ],
+      "has_full_text": true,
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13882725/",
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43217810",
+      "pmid": "43217810",
+      "doi": "10.1080/17843286.2026.2779846",
+      "title": "Spondylodiscitis and paravertebral abscess formation caused by Peribacillus species: a case report.",
+      "authors": [
+        "Maes J",
+        "Ho E",
+        "Van Kerkhoven D",
+        "Boes J",
+        "Poesen R"
+      ],
+      "journal": "Acta clinica Belgica",
+      "date": "2026-12-20",
+      "year": 2026,
+      "abstract": "OBJECTIVES: Pyogenic spondylodiscitis is a potentially serious infection, most commonly caused by Staphylococcus spp. This case report aims to highlight the diagnostic and therapeutic challenges associated with spondylodiscitis caused by Peribacillus spp., a rarely reported pathogen in this clinical setting.\n\nMETHODS: We retrospectively analysed the patient's clinical course, diagnostic findings and antimicrobial management, placing our findings in the context of previously published literature.\n\nRESULTS: We report a case of pyogenic spondylodiscitis complicated by paravertebral abscess formation. Diagnosis was established through magnetic resonance imaging (MRI) and microbiological cultures obtained from two fine-needle aspirations (FNA), both yielding Peribacillus spp. Initially considered a contaminant, this finding resulted in a 14-day delay in initiating targeted antimicrobial therapy. Initial oral treatment with Clindamycin and Levofloxacin was unsuccessful. Subsequently, intravenous Meropenem was administered for six weeks, partly through outpatient parenteral antimicrobial therapy (OPAT), followed by four weeks of oral clindamycin. This regimen resulted in a favourable clinical evolution.\n\nCONCLUSION: This case report describes the challenges in diagnosis, management, follow-up and the need to consider Peribacillus spp. as a possible cause of spondylodiscitis.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "infectious"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43217760",
+      "pmid": "43217760",
+      "doi": "10.1007/s10484-026-09821-6",
+      "title": "User Experience of People with Stroke in Co-designing Real-Time Gait Biofeedback: A Mixed-Methods Study.",
+      "authors": [
+        "Brunner AS",
+        "Naef AC",
+        "Legrand ML",
+        "Jelitto R",
+        "Nastasi L",
+        "Gassert R",
+        "Lambercy O",
+        "Easthope Awai C"
+      ],
+      "journal": "Applied psychophysiology and biofeedback",
+      "date": "2026-12-20",
+      "year": 2026,
+      "abstract": "Stroke affects over 12 million people annually, with up to 80% still experiencing gait impairments three months post-event. Rehabilitation can improve mobility, but outcomes vary due to limited personalization. Real-time gait biofeedback shows promise for enhancing motor learning, yet current designs are typically developed without end-user input, potentially reducing understanding, enjoyment, and engagement. This study investigated the user experience of people with stroke involved in co-designing personalized real-time gait biofeedback and its associated virtual environment. A mixed-methods approach identified preferred biofeedback features and assessed the impact of personalization on task load and motivation. Ten post-stroke participants completed multiple co-design sessions (kick-off, discovery, consolidation), each approximately one hour. Following an initial gait assessment, an iterative process progressively refined the biofeedback and virtual environment based on individual input. Participants walked in the CAREN while receiving real-time biofeedback on a therapist-selected gait parameter and collaborated with the experimenter to modify feedback modalities and design. Qualitative data came from unstructured interviews; quantitative data from the NASA-Task Load Index and Intrinsic Motivation Inventory. Through co-design, each participant developed a unique setup, though common preferences emerged: positive feedback, movement-mirroring avatars, and multimodal visual-auditory indicators. No significant changes were found in task load, value/usefulness, or effort/importance. A marginally significant 13% increase in perceived competence suggested participants felt more capable with personalized feedback. Although task load and motivation remained unchanged, trends and qualitative reports suggest increased engagement and perceived competence.Trial Registration: Ethical approval was obtained from the ETH Zurich Ethics Commission (EK2022-N173).",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "neurology"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43217753",
+      "pmid": "43217753",
+      "doi": "10.1007/s40261-026-01629-w",
+      "title": "In-Hospital Cost-Consequence Analysis of Systemic Alteplase Versus Unfractionated Heparin in Intermediate-High-Risk Pulmonary Embolism: Hospital Expenditure and Reimbursement.",
+      "authors": [
+        "Marić N",
+        "Milošević M",
+        "Damjanović I",
+        "Duda M",
+        "Likić R"
+      ],
+      "journal": "Clinical drug investigation",
+      "date": "2026-12-20",
+      "year": 2026,
+      "abstract": "BACKGROUND AND OBJECTIVES: Systemic thrombolysis is not routinely recommended in intermediate-high-risk pulmonary embolism (PE), yet it is used in selected patients and may shorten intensive care unit (ICU) stay. Hospitals bear the alteplase acquisition price within a fixed case-based payment, and no study has separated what thrombolysis changes in hospital expenditure from what it changes in payer reimbursement. We estimated both, and the hospital's resulting net position, for alteplase versus unfractionated heparin (UFH).\n\nMETHODS: Patient-level cost-consequence analysis from the hospital perspective over the index admission, alongside a prospective single-centre cohort of 80 ICU-admitted patients (40 alteplase; 40 UFH). Intensive care unit and hospital length of stay (LOS) were modelled by negative binomial regression with marginal standardisation. Expenditure comprised alteplase and UFH at procurement prices, including rescue alteplase in the UFH arm. Reimbursement was taken from diagnosis-related group (DTS) invoices for all 80 admissions. The avoidable cost of a bed-day was treated as an unknown parameter. Uncertainty was assessed by 2000 stratified bootstrap iterations.\n\nRESULTS: Adjusted ICU LOS was 5.60 versus 7.89 days (difference - 2.29; 95% confidence interval [CI] - 4.01 to - 0.53). Every invoice equalled its DTS price, no stay exceeded its DTS limit, and alteplase administration did not itself alter DTS assignment, so the direct reimbursement change was zero. Incremental (essentially pharmaceutical) expenditure was EUR 675.86 per patient (95% CI 581.76-751.01); assuming no avoidable bed-day cost, this was also the deterioration in net position. Neutrality required an avoidable cost of EUR 295.02 per ICU day (95% CI 159.06-1193.12) or an additional payment of EUR 675.86 per admission with initial thrombolysis.\n\nCONCLUSIONS: Our study suggests that, under case-based reimbursement, systemic alteplase in intermediate-high-risk PE increases pharmaceutical expenditure without directly increasing reimbursement. Any offsetting value of shorter ICU stay, and hence the net financial effect, depends on an unmeasured bed-day valuation and a confounded LOS association, and should be regarded as illustrative.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "critical-care"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43217751",
+      "pmid": "43217751",
+      "doi": "10.1556/650.2026.33691",
+      "title": "[Artificial intelligence in healthcare].",
+      "authors": [
+        "Girasek E",
+        "Döbrössy B",
+        "Kolozsvári S",
+        "Győrffy Z"
+      ],
+      "journal": "Orvosi hetilap",
+      "date": "2026-12-20",
+      "year": 2026,
+      "abstract": "INTRODUCTION: Artificial intelligence has become a rapidly expanding component of healthcare-related information seeking. Large language models may support patient education and access to health information, but their use also raises questions regarding reliability, trust and health literacy.\n\nOBJECTIVE: The aim of this study was to assess the awareness, acceptance and use of artificial intelligence-based healthcare solutions among the Hungarian 18-65 years old population, with particular emphasis on generative artificial intelligence and chatbots.\n\nMETHOD: Data were collected by Inspira Research Ltd. between 10 and 20 November 2025 using an online questionnaire. The sample included 1000 respondents and was designed to represent the Hungarian population aged 18-65 years. Cross-tabulation with chi-square tests and analysis of variance were applied and these results were verified using appropriate non-parametric tests using IBM SPSS Statistics 30.\n\nRESULTS: Artificial intelligence, especially in the form of chatbots, is already widely present among respondents. More than three quarters of respondents had used an artificial intelligence-based chatbot, and most chatbot users had used these tools for health-related purposes. Awareness of specific healthcare artificial intelligence-based applications varied considerably. Information obtained from chatbots was generally evaluated as understandable, useful and trustworthy.\n\nDISCUSSION: The findings indicate that artificial intelligence-based chatbots have become part of the health information ecosystem. Their perceived usefulness and understandability may facilitate adoption, while unequal access and varying digital and health literacy may contribute to disparities in use.\n\nCONCLUSION: Artificial intelligence-based chatbots already play an important role in patients' health information seeking. Their growing use highlights the need for reliable, transparent and critically evaluated health information and for guidance supporting safe patient use. Orv Hetil. 2026; 167(51): 2051-2058.",
+      "publication_types": [
+        "English Abstract",
+        "Journal Article"
+      ],
+      "topics": [
+        "research-methods"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43217750",
+      "pmid": "43217750",
+      "doi": "10.1186/s13244-026-02467-2",
+      "title": "Deep-learning image reconstructions enhance the visualization of peripheral lung structures in low-dose lung CT from PET-CT scans, a cross-sectional, retrospective study.",
+      "authors": [
+        "Gennari AG",
+        "Rossi A",
+        "Sartoretti T",
+        "Schoeb T",
+        "Schwyzer M",
+        "Huellner MW",
+        "Messerli M"
+      ],
+      "journal": "Insights into imaging",
+      "date": "2026-12-20",
+      "year": 2026,
+      "abstract": "OBJECTIVE: The deep-learning image reconstruction (DLIR) algorithms aim to replace filtered back projection (FBP) and iterative reconstruction (IR). However, their impact on chest CT images, especially from PET/CT scans, in visualizing peripheral lung structures has not been evaluated. This study thoroughly evaluated the chest CT image quality using different reconstruction algorithms and strengths.\n\nMATERIALS AND METHODS: Chest CT images of 52 consecutive patients who underwent a PET/CT scan between July and August 2022 were retrospectively evaluated. Eight different reconstructions were generated: FBP, ASiR30, ASiR50, ASiR80, ASiR100, DLIR L, DLIR M, and DLIR H. Two readers evaluated the image quality, noise, and sharpness of the right and left lung, focusing on peripheral lung structures (qualitative analysis). Additionally, image noise and signal-to-noise ratio (SNR) were quantified by drawing multiple regions of interest in the patient's trachea.\n\nRESULTS: DLIR H had the best image quality (p < 0.001) and sharpness (p < 0.001), as well as the third lowest noise score (p < 0.001) in the qualitative analysis after ASiR 100 and 80. Further, DLIR H images had the lowest noise and highest SNR ratios possible. For the qualitative analysis, the use of incremental levels of DLIR was associated with a significant and progressive decrease in image noise (p < 0.001) alongside a significant and progressive increase in SNR (p < 0.001).\n\nCONCLUSION: DLIR H was the best algorithm for reconstructing lung CT images when focusing on peripheral lung structures visualization in low-dose images derived from PET/CT scans. Thus, DLIR may represent a step forward in lung CT image reconstruction, compared with FBP and ASiR.\n\nKEY POINTS: Question DLIRs challenge existing reconstruction algorithms, yet their impact on the visualization of peripheral lung structures has not been evaluated. Findings In visual analysis, high-strength DLIR demonstrated the best image quality and sharpness for visualizing peripheral lung structures, with reduced image noise in quantitative analysis. Critical relevance statement High-strength DLIR is the most effective reconstruction method for visualizing peripheral lung structures in low-dose CT scans, representing a meaningful advance over FBP and adaptive statistical IR in low-dose lung CT imaging.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "imaging"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43217748",
+      "pmid": "43217748",
+      "doi": "10.1556/650.2026.33690",
+      "title": "[Pulmonary endarterectomy in the treatment of chronic thromboembolic pulmonary hypertension].",
+      "authors": [
+        "Juhász B",
+        "Bálint OH",
+        "Papp E",
+        "Csobó D",
+        "Sípos E",
+        "Józsa-Holló K",
+        "Baranyai T",
+        "Takács P",
+        "Szabó B",
+        "Nagy Z",
+        "Szegedi M",
+        "Szalay C",
+        "Ng CY",
+        "Andréka P"
+      ],
+      "journal": "Orvosi hetilap",
+      "date": "2026-12-20",
+      "year": 2026,
+      "abstract": "INTRODUCTION: Chronic thromboembolic pulmonary hypertension (CTEPH) is a rare but potentially curable form of pulmonary hypertension. In operable cases, pulmonary endarterectomy (PEA) is the treatment of choice and represents a potentially curative intervention.\n\nOBJECTIVE: We aimed to present the clinical, hemodynamic, perioperative and follow-up outcomes of Hungarian patients who underwent PEA for CTEPH.\n\nMETHOD: In this retrospective study, we analyzed data from patients treated with PEA at the Gottsegen György National Cardiovascular Institute between 28 October 2024 and 17 April 2026. Demographic characteristics, thromboembolic history, diagnostic delay, functional status, six-minute walking distance, NT-proBNP level, echocardiographic and right heart catheterization parameters, surgical data, complications and follow-up results were assessed.\n\nRESULTS: During the study period, 14 patients underwent PEA. The median age was 51.0 years (45.2-60.5); 1 patient (7.14%) was male. Previous pulmonary embolism was documented in 13 patients (92.9%), and deep vein thrombosis in 7 patients (50.0%). The median interval from the index thromboembolic event to CTEPH diagnosis was 78.0 months (12.5-174.0), while the median interval from CTEPH diagnosis to PEA was 8.0 months (6.25-12.75). Before surgery, half of the patients were in WHO/NYHA functional class III-IV. Based on the available follow-up right heart catheterization data, median PVR decreased from 9.3 (6.9-12.4) to 4.53 (2.89-4.95) Wood units, and median mPAP decreased from 46.5 (41.5-55.0) to 29.0 (25.5-35.5) mmHg. In-hospital and 30-day mortality was 28.6%. During follow-up, functional status, six-minute walking distance and NT-proBNP level improved.\n\nCONCLUSION: In our cohort, the diagnosis of CTEPH was frequently delayed. PEA resulted in marked hemodynamic and functional improvement among survivors, whereas the outcome of high-risk patients remained uncertain. Our findings highlight the importance of early recognition, operability assessment in a CTEPH center and multidisciplinary care. Orv Hetil. 2026; 167(51): 2059-2069.",
+      "publication_types": [
+        "English Abstract",
+        "Journal Article"
+      ],
+      "topics": [
+        "hematology",
+        "prevention",
+        "pulmonary-vascular"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43217747",
+      "pmid": "43217747",
+      "doi": "10.1556/650.2026.33731",
+      "title": "[Frequency of recurrence of acute myocardial infarction, factors determining the risk of reinfarction].",
+      "authors": [
+        "Jánosi A"
+      ],
+      "journal": "Orvosi hetilap",
+      "date": "2026-12-20",
+      "year": 2026,
+      "abstract": "The author investigated the frequency of recurrent acute myocardial infarction (rAMI) and the factors influencing its occurrence by following 53,248 survivors of myocardial infarction (51.1% STEMI) for a median of 6.8 years. During the observation period, 6182 rAMIs occurred (11.6%). The incidence of rAMI was higher in men than in women (12.2 vs. 10.7). According to the type of index infarction, rAMI was more common after NSTEMI than after STEMI (12.4% vs. 10.8%). In the STEMI patient group, rAMIs were the most common among patients aged 50 years or younger at the time of the index infarction, whereas the lowest rate was among patients aged 85 years or older (13.3% vs. 9.54%). In NSTEMI patients, no differences were found between age groups in the incidence of rAMI. Based on the results of the logistic regression analysis, diabetes mellitus (OR: 1.29; 95% CI: 1.188-1.401; p = 0.0000) and peripheral vascular disease (OR: 1.420; 95% CI: 1.249-1.614; p = 0.0000) were the two most significant factors associated with increased risk of rAMI. In the case of diabetes mellitus, there was 4% more rAMI than in the group where patients did not have diabetes (14.5% vs. 10.5%). Male gender and active smoking significantly increased, and older age decreased the risk of rAMI. Further investigation is needed to clarify how the observation that PCI was performed during the index event, and the recommendation of aspirin and beta-blocker treatment at discharge, increased the risk of rAMI. Orv Hetil. 2026; 167(51): 2046-2050.",
+      "publication_types": [
+        "English Abstract",
+        "Journal Article"
+      ],
+      "topics": [
+        "endocrine"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43217743",
+      "pmid": "43217743",
+      "doi": "10.1007/s13318-026-01056-4",
+      "title": "Organic Anion Transporter 3-Dependent Interactions of Therapeutic Agents or Uremic Toxins with p-Cresol Sulfate or Indoxyl Sulfate Uptake in a Conditionally Immortalized Proximal Tubule Epithelial Cell Model.",
+      "authors": [
+        "Al-Dajani AR",
+        "Adhiya J",
+        "Rong Y",
+        "Kiang TKL"
+      ],
+      "journal": "European journal of drug metabolism and pharmacokinetics",
+      "date": "2026-12-20",
+      "year": 2026,
+      "abstract": "BACKGROUND: Protein-bound uremic toxins (PBUTs), specifically p-cresol sulfate (pCS) and indoxyl sulfate (IxS), accumulate during kidney dysfunction and contribute to multi-organ pathology. Both toxins are substrates for organic anion transporter 3 (OAT3) in the renal proximal tubule. The primary objective of this study was to evaluate OAT3-mediated uptake of pCS and IxS and the inhibitory effects of co-accumulated PBUTs and commonly prescribed drugs in chronic kidney disease and post-transplantation. The secondary objective evaluated fluorescein as a surrogate probe for predicting OAT3-mediated pCS or IxS interactions.\n\nMETHODS: Differentiated conditionally immortalized proximal tubule cells overexpressing OAT3 (ciPTEC-OAT3) were utilized. Cells were exposed to pCS, IxS (both at 250 µM) or fluorescein (3 µM) in the presence or absence of 8 co-accumulated PBUTs and 14 therapeutic drugs, including angiotensin-converting enzyme inhibitors, angiotensin II receptor blockers, loop diuretics, proton-pump inhibitors, statins, and post-transplant immunosuppressants, at two separate physiological concentrations representing the lower and upper limits of literature ranges. Intracellular accumulation was quantified using a validated ultrahigh-performance liquid chromatography-tandem mass spectrometry method. Probenecid (90-150 µM) served as positive control. The predictive performance of fluorescein as a surrogate for pCS and IxS was assessed via Passing-Bablok regression, mean prediction error (MPE), root-mean-square error (RMSE), and Bland-Altman analyses.\n\nRESULTS: Uptake inhibition values are reported as mean ± standard error of the mean (SEM) and considered significant where p < 0.05 (N = 3-6). Probenecid inhibited pCS, IxS, and fluorescein uptake by 73-93%. PBUTs and drugs produced substrate- and compound-dependent inhibition, with divergent effects even within the same drug class. For example, p-cresol glucuronide and indoxyl glucuronide inhibited pCS uptake at their low and high tested concentrations (67-84%, percentage inhibition) with no effects on IxS uptake. Simvastatin inhibited pCS/IxS uptake (49-68%), while pravastatin had no effects. Losartan inhibited pCS uptake at high concentration (74.3 ± 24.8%), while VAL inhibited IxS uptake at both low and high concentrations (77.6 ± 3.4% and 78.2 ± 3.5%). Furosemide/torsemide inhibited pCS/IxS uptake at both tested concentrations (41-96%), and esomeprazole/lansoprazole had no effects. Tacrolimus was the only immunosuppressant that inhibited pCS uptake at low and high concentrations (46.9 ± 14.1% and 49.3 ± 12.1%), and none of the immunosuppressants affected IxS uptake. Passing-Bablok, MPE/RMSE, and Bland-Altman analyses indicated evident bias and substantial imprecision of fluorescein in predicting OAT3-mediated uptake inhibition of pCS and IxS.\n\nCONCLUSIONS: This study demonstrates distinct inhibitory effects of co-accumulated PBUTs and common medications on the OAT3-mediated uptake of pCS and IxS, providing a rational mechanistic basis for further investigating specific PBUTs and potentially selecting therapeutic drugs that exhibit minimal transport interactions. Furthermore, the results indicate that the commonly used fluorescein probe is not a suitable surrogate marker for predicting OAT3-mediated uptake inhibition of pCS and IxS.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "nephrology"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
       "id": "pmid:43217699",
       "pmid": "43217699",
       "doi": "10.1002/jmri.70653",
@@ -34094,6 +34634,62 @@
       ],
       "topics": [
         "critical-care"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43217811",
+      "pmid": "43217811",
+      "doi": "10.1249/MSS.0000000000004243",
+      "title": "Effects of Eccentric versus Concentric Cycling Training on Peripheral Microvascular Adaptation in Heart Failure with Reduced Ejection Fraction (Hfref).",
+      "authors": [
+        "Wigati KW",
+        "Stauborg LM",
+        "McLaughlin RA",
+        "Haynes A",
+        "Nosaka K",
+        "Maiorana A",
+        "Hillis GS",
+        "Lloyd D",
+        "Naylor LH",
+        "Green DJ"
+      ],
+      "journal": "Medicine and science in sports and exercise",
+      "date": "2026-12-18",
+      "year": 2026,
+      "abstract": "BACKGROUND: Peripheral microvascular dysfunction is a hallmark of heart failure with reduced ejection fraction (HFrEF) and contributes to impaired thermoregulation and reduced exercise tolerance. Exercise training improves vascular function in HFrEF; however, whether different exercise modalities differentially modulate peripheral microvascular adaptations remains unclear.\n\nOBJECTIVES: This study aimed to compare the effects of eccentric and concentric training on peripheral microvascular adaptations in HFrEF patients.\n\nMETHODS: Patients with HFrEF completed supervised eccentric cycling training (ECT; n=11) or concentric cycling training (CCT; n=10) for a minimum of 28 sessions at matched relative intensities (40-70% heart rate reserve). Cutaneous microvascular responses to local heating (LH) were assessed before and after training using optical coherence tomography (OCT) and laser Doppler flowmetry.\n\nRESULTS: Significant time × group interactions were observed for LH-induced changes in OCT-derived velocity (P=0.034), flow (P=0.019), and density (P=0.031). Following ECT, the magnitude of change in velocity, flow, and density increased from 102±11 to 126±9 µm·s⁻¹, 283±43 to 360±36 pL·s⁻¹, and 17.3±1.2 to 20.5±1.0%, respectively. In contrast, these responses remained unchanged or decreased following CCT (velocity: 106±12 to 100±10 µm·s⁻¹; flow: 351±45 to 318±38 pL·s⁻¹; density: 20.2±1.3 to 18.8±1.0%).\n\nCONCLUSIONS: Eccentric training enhanced cutaneous microvascular adaptation in patients with HFrEF, as evidenced by augmented microvascular responses to local heating. These findings support the use of eccentric exercise as a strategy to improve peripheral microvascular function in HFrEF. OCT enabled non-invasive assessment of cutaneous microvascular adaptations following exercise training.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "heart-failure"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43217799",
+      "pmid": "43217799",
+      "doi": "10.1249/MSS.0000000000004231",
+      "title": "Inter-Exercise Cold Air Inhalation Mitigates Elevations in Core Temperature During Intermittent Exercise in the Heat: An Innovative Cooling Strategy.",
+      "authors": [
+        "Katagiri A",
+        "Nishiyasu T",
+        "Watanabe K",
+        "Fujii N"
+      ],
+      "journal": "Medicine and science in sports and exercise",
+      "date": "2026-12-18",
+      "year": 2026,
+      "abstract": "PURPOSE: Prolonged exercise in hot environments augments physiological strain through hyperthermia, which can be alleviated by cooling strategies. Here, we hypothesized that during intermittent exercise in the heat, inter-exercise cold air inhalation would alleviate the elevations in core temperature, with greater effects at lower generated air temperatures.\n\nMETHODS: Three separate experiments were conducted using different cooling devices, with device-generated air temperatures of 13.5°C (Study 1, n = 9), 1.7°C (Study 2, n = 11), and -10.4°C (Study 3, n = 11). Participants performed moderate-intensity exercise at 60% of peak oxygen uptake, consisting of eight sets of 5-min exercise followed by 3-min post-exercise rest, in the heat (35°C, 50% relative humidity). During each post-exercise rest period, participants inhaled either ambient air (35°C, control) or cooled air (cooled-air trial).\n\nRESULTS: In Study 1, inspired air temperature was ~26°C in the cooled-air trial, and the increase in esophageal temperature did not differ between the control and cooled-air trials (final exercise-bout difference [95% CI]: 0.12 [-0.05, 0.29] °C). In contrast, inspired air temperature in the cooled-air trial was ~14°C in Studies 2 and 3. In Study 2, the increase in esophageal temperature was smaller in the cooled-air than the control trial from the fourth rest period onward (all P < 0.050; final exercise-bout difference: 0.22 [0.07, 0.37] °C). In Study 3, the increase in esophageal temperature was smaller overall in the cooled-air trial (P = 0.010 for trial effect; final exercise-bout difference: 0.15 [-0.01, 0.31] °C).\n\nCONCLUSIONS: Inhalation of cold air (~14°C) during inter-exercise rest periods attenuated the increase in esophageal temperature during intermittent exercise in the heat, whereas no attenuation was observed with inhalation of temperate air (~26°C).",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "neurology"
       ],
       "has_full_text": false,
       "full_text_url": null,
@@ -61979,34 +62575,6 @@
         "endocrine",
         "neurology",
         "prevention"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:43203110",
-      "pmid": "43203110",
-      "doi": "10.1080/21505594.2026.2780376",
-      "title": "Sodium new houttuyfonate exerts dual antifungal and immunomodulatory effects against Cryptococcus neoformans through multiple modes of action.",
-      "authors": [
-        "Xin C",
-        "Huang J",
-        "Yang R",
-        "Yin L",
-        "Song K",
-        "Zhang J",
-        "Song Z"
-      ],
-      "journal": "Virulence",
-      "date": "2026-12-17",
-      "year": 2026,
-      "abstract": "The high morbidity and mortality associated with pulmonary cryptococcosis and cryptococcal meningitis underscore the urgent need for effective therapeutic agents. Drug repurposing is a promising strategy for developing new treatments for Cryptococcus neoformans infections. Here, we evaluated the antifungal efficacy and immunomodulatory effects of sodium new houttuyfonate (SNH) in vitro and in vivo. In vitro investigations confirmed that SNH significantly inhibited planktonic growth and biofilm formation, reduced key virulence factors (capsule, melanin, and urease), induced cell-wall and membrane damage, and promoted the accumulation of intracellular reactive oxygen species (ROS). RT-qPCR analysis showed that SNH treatment upregulated cell wall biosynthesis genes and capsule biosynthesis genes, while downregulating cell wall integrity- and other virulence factor-related genes. In murine infection models, SNH treatment significantly reduced the fungal burden in multiple organs, alleviated histopathological damage, and modulated the plasma levels of cytokines, including interferon γ, tumor necrosis factor α, and interleukin 10. Consistent with this, SNH treatment increased macrophage-associated C. neoformans numbers and enhanced macrophage killing of these associated cryptococci, and elevated intracellular ROS production in macrophages, without causing cytotoxicity. Collectively, SNH exerted potent anticryptococcal activity through direct antifungal and immunomodulatory actions, highlighting its therapeutic potential.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "infectious"
       ],
       "has_full_text": false,
       "full_text_url": null,
@@ -357772,756 +358340,6 @@
       ],
       "has_full_text": false,
       "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:43000203",
-      "pmid": "43000203",
-      "doi": "10.1002/jca.70202",
-      "title": "Individualizing Apheresis Processing Volumes Using a Predictive Algorithm: Analysis of the CAR T-Cell Collection Protocol Utilized in ACIT001/EXC002, a Phase Ib/II Trial of Decentralized Production of CAR T Cells for Treatment of Relapsed/Refractory Aggressive NHL and ALL.",
-      "authors": [
-        "Croden J",
-        "Breckenridge Z",
-        "Yin C",
-        "Debes-Marun C",
-        "Thapa B",
-        "Sandhu I",
-        "Chu MP"
-      ],
-      "journal": "Journal of clinical apheresis",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "Chimeric antigen receptor (CAR) T-cell therapy has become an established treatment for relapsed or refractory B-cell malignancies. Apheresis collection of peripheral blood mononuclear cells (PBMCs) is a critical first step in CAR T-cell manufacturing. However, the total blood volume (TBV) required to achieve adequate T-cell yield is difficult to predict. As a result, standard practice often involves processing two to four TBVs, which may lead to unnecessary time on machine (TOM) and increased risk of procedure-related complications such as citrate toxicity, hypovolemia, and thrombocytopenia. As part of the ACIT001/EXC002 clinical trial evaluating point-of-care CAR T-cell manufacturing for relapsed/refractory non-Hodgkin lymphoma (NHL) or acute lymphoblastic leukemia (ALL), we developed a pragmatic protocol to individualize TBV processing. This protocol uses a preliminary TBV estimate based on an assumed CD3-positive T-cell collection efficiency (CE) of 50%, followed by a midpoint product assessment to measure actual CE and adjust the remaining TBV and TOM. Using this approach, the preliminary estimate was adequate or conservative in 72% of procedures, and over 75% of patients required less than the standard two to four TBVs. The target CD3-positive T-cell yield was achieved in 93% of patients. These findings demonstrate that a midpoint-adjusted TBV calculation protocol can minimize unnecessary TOM while maintaining reliable T-cell collection, thereby improving resource utilization and patient safety. TRIAL REGISTRATION: ClinicalTrials.gov identifier: NCT03938987.",
-      "publication_types": [
-        "Clinical Trial, Phase I",
-        "Clinical Trial, Phase II",
-        "Journal Article",
-        "Multicenter Study"
-      ],
-      "topics": [
-        "clinical-trials"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:43000053",
-      "pmid": "43000053",
-      "doi": "10.1542/peds.2025-075313",
-      "title": "Father-Inclusive Perinatal Obesity Prevention: A Randomized Clinical Trial.",
-      "authors": [
-        "Whooten R",
-        "Gundewar A",
-        "Kotelchuck M",
-        "Luo M",
-        "Caballero-Gonzalez A",
-        "Kwete G",
-        "Farar-Muir H",
-        "Perkins M",
-        "Fiechtner L",
-        "Smith N",
-        "Taveras E"
-      ],
-      "journal": "Pediatrics",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "BACKGROUND AND OBJECTIVES: Although fathers influence early child feeding, growth, and health behaviors, they are rarely included in early life obesity prevention interventions. We hypothesized that the father-inclusive First Heroes program would reduce rapid infant weight gain and improve parental weight-related and health behavior outcomes.\n\nMETHODS: We conducted a randomized controlled trial (2020-2023) in a Massachusetts health care system, enrolling 227 English- or Spanish-speaking mother-father dyads during the second trimester. Dyads were randomized to the First Heroes intervention-three virtual health coaching sessions plus multimedia content from pregnancy through 12 months postpartum-vs safety education control group. Primary outcomes were odds of rapid infant weight gain from birth to 6 and 12 months and infant overweight at 12 months. Secondary outcomes included maternal postpartum weight retention, paternal body mass index (BMI) change, and parent health care and infant-care behaviors.\n\nRESULTS: Among 194 infants, intervention participants had lower odds of rapid infant weight gain vs control participants at 6 months (adjusted odds ratio [aOR], 0.42; 95% CI, 0.19-0.93) and 12 months (aOR, 0.49; 95% CI, 0.25-0.99); however, there was no difference in odds of infant overweight between groups. Fathers in the intervention vs control group had greater BMI reduction at 6 months postpartum (adjusted difference, -1.08; 95% CI, -2.06 to -0.11). Maternal weight outcomes were not significantly different by randomization group.\n\nCONCLUSIONS: The First Heroes trial was associated with improvements in rapid infant weight gain, although other primary infant growth outcomes were not significantly different between groups. Future studies should examine strategies to sustain family-based obesity prevention across infancy.",
-      "publication_types": [
-        "Journal Article",
-        "Randomized Controlled Trial"
-      ],
-      "topics": [
-        "clinical-trials"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42999988",
-      "pmid": "42999988",
-      "doi": "10.1161/JAHA.126.055490",
-      "title": "Thymectomy Extent, Immune Recovery, and Infectious Burden After Neonatal Cardiac Surgery.",
-      "authors": [
-        "Rojas A",
-        "Katasani H",
-        "Faateh M",
-        "Potter AS",
-        "Chappell G",
-        "Mantell BS",
-        "Morales DLS",
-        "Karamlou T",
-        "Moore C"
-      ],
-      "journal": "Journal of the American Heart Association",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "BACKGROUND: Neonatal cardiac surgery frequently requires thymectomy, but the consequences of extensive thymic removal remain uncertain.\n\nMETHODS: We retrospectively studied 105 neonates undergoing sternotomy (2015-2024), comparing infections and 6-month lymphocyte recovery after partial versus total thymectomy, with Firth regression adjusted for bypass duration and surgical era. Separate cohorts underwent paired plasma biomarker (n=8) and whole-blood RNA sequencing (n=4) analysis before and after thymectomy.\n\nRESULTS: Among 105 neonates, 27 underwent partial and 78 total thymectomy. Multiple infections occurred in 2 of 27 (7%) after partial and 23 of 78 (30%) after total thymectomy (P=0.02); after adjustment for bypass duration and surgical era, the association was not statistically significant (Firth-adjusted odds ratio, 2.99 [95% CI, 0.82-15.85]; P=0.10). Median lymphocyte count decreased after total but increased after partial thymectomy (change, -0.8 versus +0.9×103/μL; P=0.011). Tumor necrosis factor-α decreased in all 8 biomarker participants (unadjusted P=0.0078). RNA sequencing in 4 patients (2 partial, 2 total thymectomy) identified 835 differentially expressed genes; pre-T-cell receptor α decreased in all 4 pairs (log2 fold change, -2.50; adjusted P=6×10-6).\n\nCONCLUSIONS: Total thymectomy was associated with reduced 6-month lymphocyte recovery and higher unadjusted odds of multiple infections. The infection association was not statistically significant after adjustment, and few events (2 of 27 after partial thymectomy) limit precision and cannot exclude a clinically important effect; these findings are hypothesis generating. Biomarker and transcriptomic findings are exploratory and cannot distinguish thymectomy from surgery, maturation, or postoperative recovery. Prospective studies are underway to evaluate thymic preservation and autologous reimplantation.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "congenital",
-        "infectious"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42999923",
-      "pmid": "42999923",
-      "doi": "10.1002/smmd.70062",
-      "title": "Cold-Inducible RNA-Binding Protein Alleviates Hypertensive Renal Injury Through the KEAP1-NRF2 Pathway.",
-      "authors": [
-        "Zhang Y",
-        "Li Q",
-        "Luo M",
-        "Hua D",
-        "Sheng Y",
-        "Wang L",
-        "Li P"
-      ],
-      "journal": "Smart medicine",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "Angiotensin II (Ang II) plays crucial roles in renal dysfunction, fibrotic changes, apoptosis, and oxidative stress. CIRBP, a cold-inducible RNA-binding protein, functions to maintain cellular homeostasis. However, its role in renal damage elicited by Ang II remains unclear. Here, we investigated the mechanisms through which Cirbp overexpression alleviates renal damage caused by Ang II, and Cirbp deletion induces basal renal injury. Transcriptomic analysis identified the involvement of Cirbp in hypertension-related renal injury. Across the animal and cell models, Cirbp overexpression attenuated Ang II-induced renal dysfunction, fibrosis, apoptosis, and inflammation, whereas Cirbp deficiency aggravated basal injury and increased renal susceptibility to injury. CIRBP activated the KEAP1-NRF2 antioxidant pathway to mitigate redox stress. This renoprotective effect was reversed following the application of the NRF2 inhibitor ML385, but was resumed by the NRF2 agonist RA839. Together, CIRBP modulates redox imbalance during Ang II-mediated renal damage through KEAP1-NRF2 signaling.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "prevention"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13744398/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42999919",
-      "pmid": "42999919",
-      "doi": "10.1016/j.jtumed.2026.10.001",
-      "title": "Cardiovascular diseases and guideline-directed medical therapy in low socio-economic status patients: A single center experience.",
-      "authors": [
-        "Alhadramy OM"
-      ],
-      "journal": "Journal of Taibah University Medical Sciences",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "OBJECTIVES: Patients with a low socio-economic status (SES) exhibit high cardiovascular risk factors (CVRFs) and a high burden of cardiovascular disease (CVD), but they are under-recognized in clinical practice. In this study, we explored CVRFs and CVD in low-SES patients, and estimated the guideline-directed medical therapy (GDMT) prevalence for each CVD.\n\nMETHODS: Consecutive individuals with low-SES who attended the primary care and cardiology clinics within a single charitable medical center between 2024 and 2025 were retrospectively recruited. Data on SES, symptoms, CVRFs, CVDs, and treatment strategies were collected and analyzed descriptively. GDMT comprised class I medications reported by patients and documented in their medical records at the time of data collection for each CVD.\n\nRESULTS: Among the 2374 patients, the mean age was 58.7 ± 6 years (57.2% females). Common CVRFs included hypertension (39.5%), diabetes (28.6%), and hyperlipidemia (27.4%). Common CVDs included coronary artery disease (CAD) (12.4%), heart failure (HF) (6%), and atrial fibrillation (AF) (1.7%) (mean ages: 55.79, 63.12, and 62.4 years, respectively). CAD patients had a high prevalence of acute coronary syndrome (74.2%), with most managed noninvasively (87%), but 38.5% received GDMT. HF with reduced ejection fraction (HFrEF) exceeded HF with preserved EF (HFpEF) (63.6% vs. 32.8%). Prevalent HF causes included CAD, hypertension, and valvular disease (33.6%, 27.3%, and 26.6%, respectively). GDMT rates for HFrEF and HFpEF were 18.7% and 34%, respectively. The mean CHA2DS2-VASc score was 3.5 for AF patients, with 42.8% on GDMT (78% on warfarin).\n\nCONCLUSIONS: Low-SES patients had a high prevalence of CVRF, where CAD, HF, and AF were most common. The patients were relatively young and managed conservatively, but GDMT rates were low. These findings may guide policymakers to improve cardiovascular care in low-SES individuals.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "coronary",
-        "electrophysiology",
-        "endocrine",
-        "heart-failure",
-        "prevention"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13744377/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42999890",
-      "pmid": "42999890",
-      "doi": "10.1016/j.bbrep.2026.102858",
-      "title": "Stem cells for hepatic regeneration: Evaluating mechanisms, sources, and clinical outcomes.",
-      "authors": [
-        "Dastmalchi N",
-        "Rahbarghazi R",
-        "Barzegari A",
-        "Safaralizadeh R",
-        "Mansoori B",
-        "Khojasteh SMB",
-        "Hajiasgharzadeh K"
-      ],
-      "journal": "Biochemistry and biophysics reports",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "Despite rapid advances in regenerative medicine, the clinical translation of stem cell-based therapies for end-stage liver disease remains limited. These approaches seek to promote hepatic repair through cell replacement, paracrine signaling, and immunomodulation, but differ substantially in their mechanisms, functional capabilities, and translational readiness. The distinctive contribution of this review is a mechanism-based and translation-oriented framework that links the biological properties of different stem-cell sources to the requirements for clinical application. We critically compare mesenchymal stem cells, embryonic stem cells, induced pluripotent stem cells, hematopoietic stem/progenitor cells, and liver-resident progenitors according to their predominant regenerative mechanisms, differentiation capacity, immunogenicity, safety, manufacturing feasibility, and clinical evidence. Particular attention is given to distinguishing direct hepatocyte replacement from paracrine support and stimulation of endogenous repair, while separating preclinical findings from evidence obtained in human studies. We also examine MSC-derived extracellular vesicles as an emerging cell-free approach and assess how organoid-based differentiation, three-dimensional encapsulation, and scalable bioreactor systems may address limitations in hepatocyte maturation and functional stability. Importantly, hepatocyte-marker expression is distinguished from mature metabolic function when evaluating the therapeutic potential of stem-cell-derived hepatic cells. By integrating these biological and engineering considerations with product heterogeneity, tumorigenic risk, manufacturing reproducibility, and the need for validated, mechanism-linked potency assays, this review identifies the principal barriers to clinical translation. Rather than providing a descriptive catalog of therapeutic platforms, it offers a comparative framework for evaluating how regenerative mechanisms, functional maturity, and manufacturing constraints shape the clinical readiness of stem cell-based strategies for hepatic regeneration.",
-      "publication_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "topics": [
-        "gastro-hepatology"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13744311/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42999888",
-      "pmid": "42999888",
-      "doi": "10.1016/j.ahjo.2026.100988",
-      "title": "Comment on \"Outcomes of isolated ostial LAD PCI versus multivessel PCI including ostial LAD lesions\".",
-      "authors": [
-        "Cheke RS",
-        "Yadav U",
-        "Verma MP",
-        "Bhise MR"
-      ],
-      "journal": "American heart journal plus : cardiology research and practice",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "",
-      "publication_types": [
-        "Letter"
-      ],
-      "topics": [
-        "coronary"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13744329/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42999887",
-      "pmid": "42999887",
-      "doi": "10.1016/j.ahjo.2026.100984",
-      "title": "Comment on \"Polygenic risk score for early identification of coronary artery disease in a real-world clinical setting within the Latvian patient population\".",
-      "authors": [
-        "Bayan K",
-        "Kholmurod Q",
-        "Yadav R"
-      ],
-      "journal": "American heart journal plus : cardiology research and practice",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "",
-      "publication_types": [
-        "Letter"
-      ],
-      "topics": [
-        "coronary"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13744354/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42999874",
-      "pmid": "42999874",
-      "doi": "10.1016/j.ahjo.2026.100986",
-      "title": "Comment on \"Early efficacy of oral lipid lowering therapy in achieving LDL-C targets following acute coronary syndrome: A real-world observational study\".",
-      "authors": [
-        "Shaikh SA",
-        "Subramaniam SK",
-        "Gopinath A"
-      ],
-      "journal": "American heart journal plus : cardiology research and practice",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "",
-      "publication_types": [
-        "Letter"
-      ],
-      "topics": [
-        "coronary"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13744352/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42999848",
-      "pmid": "42999848",
-      "doi": "10.1016/j.chpulm.2026.100284",
-      "title": "Severe Exacerbation Trajectories After Inhaled Corticosteroid Initiation in Young Children With Asthma: A Longitudinal Quasi-Experimental Study.",
-      "authors": [
-        "Owora AH",
-        "Jiang B",
-        "Shah Y"
-      ],
-      "journal": "CHEST pulmonary",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "BACKGROUND: Inhaled corticosteroids (ICSs) are foundational therapy in pediatric asthma; however, evidence guiding initiation and response in preschool-aged children remains limited because of diagnostic uncertainty and inflammatory heterogeneity.\n\nRESEARCH QUESTION: Among young children with asthma, is initiation of ICSs associated with changes in severe asthma exacerbation trajectories?\n\nSTUDY DESIGN AND METHODS: We conducted a retrospective longitudinal quasi-experimental study using electronic health record data from the Indiana Network for Patient Care (2010-2024). Children who initiated ICSs between 2010 and 2023 and had ≥ 12 months of observation before and after initiation were included (N = 1,396). Annualized severe asthma exacerbations (hospitalization or emergency department visits) were analyzed using piecewise generalized linear mixed-effects models to estimate preinitiation and postinitiation slopes. Recurrent exacerbations were evaluated using Andersen-Gill models, and marginal structural models were applied to address time-varying confounding.\n\nRESULTS: Severe asthma exacerbation incidence increased in the year before ICS initiation (13%-38%) and declined during the 1 to 3 years after initiation. In adjusted models, the odds of ≥ 1 severe asthma exacerbation decreased by 34% per year after initiation (adjusted OR, 0.66; 95% CI, 0.59-0.74). ICS initiation was associated with lower recurrent exacerbation hazard in Andersen-Gill models and remained associated with reduced risk in marginal structural models. Greater reductions were observed among children with higher baseline asthma risk, whereas age at initiation did not significantly modify response.\n\nINTERPRETATION: Our results show that ICS initiation was associated with significant attenuation of severe exacerbation burden in young children with asthma. These findings support early controller therapy in high-risk preschool populations while underscoring persistent heterogeneity and disparities in asthma outcomes.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "respiratory"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13744286/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42999753",
-      "pmid": "42999753",
-      "doi": "10.1016/j.radcr.2026.09.031",
-      "title": "Systemic cardiac microcoil migration: A rare complication of CT-guided lung localization.",
-      "authors": [
-        "Almutairi A",
-        "AlHarbi H",
-        "Aldayhani A"
-      ],
-      "journal": "Radiology case reports",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "CT-guided microcoil localization facilitates minimally invasive resection of small pulmonary nodules, but intravascular migration is rare and potentially serious. A 63-year-old man with treated classical Hodgkin lymphoma underwent localization of an FDG-avid right upper lobe semisolid nodule before planned video-assisted thoracoscopic resection. Cone-beam CT showed a 7.6 × 19.1 mm lesion 37.3 mm from the pleura. With the patient supine, a 0.7 mm × 5 cm Visicoil marker was deployed once through a 10 cm, 18-gauge coaxial needle positioned 2.7 mm from the lesion. No pleural anchoring was used, and vascular puncture was not recognized. Immediate fluoroscopy and cone-beam CT showed no coil at the target and a small tract hematoma; short-interval imaging demonstrated changing cardiac-vascular projections. The procedure was aborted. Echocardiography did not visualize the coil or show thrombus, valvular interaction, or new myocardial injury. Dedicated cardiac CT was interpreted as showing the coil along the inferior right ventricular wall, but the discordant earlier nongated images prevented reconstruction of a physiologic migration route. The asymptomatic patient had an unchanged coil projection on serial radiographs. Because retrieval risk was judged substantial, multidisciplinary consensus favored conservative management with temporary antithrombotic therapy. No migration-related symptoms were documented through 5 months. This case emphasizes immediate postdeployment confirmation, vascular-trajectory planning, definitive cardiac localization, and individualized assessment of retrieval versus observation.",
-      "publication_types": [
-        "Case Reports",
-        "Journal Article"
-      ],
-      "topics": [
-        "imaging"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13743871/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42999720",
-      "pmid": "42999720",
-      "doi": "10.1016/j.radcr.2026.10.006",
-      "title": "A rare neurovascular complication of Lemierre syndrome: Skull base pachymeningitis and reversible inflammatory stenosis of the petrous-cavernous internal carotid artery.",
-      "authors": [
-        "Tsioukaka GD",
-        "Traoré WM",
-        "Ye DDL",
-        "Drabo ED",
-        "Onka B",
-        "Omor Y"
-      ],
-      "journal": "Radiology case reports",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "Lemierre syndrome is a septic thrombophlebitis of the internal jugular vein that follows an oropharyngeal infection, most often caused by Fusobacterium necrophorum. Its intracranial complications are predominantly venous; arterial involvement is uncommon and its nature is rarely characterized on imaging. We report the case of a 22-year-old woman admitted with fever, headache, left cervical pain and vomiting 1 week after an acute pharyngitis treated with azithromycin. Blood cultures grew F necrophorum, and contrast-enhanced cervical computed tomography showed thrombosis of the left internal jugular vein extending to the jugular bulb. Magnetic resonance imaging (MRI) on day 3 showed skull base pachymeningitis with patent dural sinuses. On day 7, the patient developed raised intracranial pressure and diplopia. Time-of-flight angiography showed segmental narrowing of the petrous and cavernous segments of the left internal carotid artery, and contrast-enhanced black-blood 3D T1-weighted fast spin-echo images showed circumferential thickening and enhancement of its wall, absent before contrast and on the contralateral side, consistent with an inflammatory arteritis contiguous to the infected jugular foramen; the dural sinuses remained patent. Treatment combined 21 days of intravenous antibiotic therapy active against anaerobes, therapeutic anticoagulation and acetazolamide. On day 15, MRI with the same sequences showed resolution of the mural enhancement, a normal arterial caliber, regression of the pachymeningitis and partial regression of the jugular thrombosis, and the patient had fully recovered by day 28. This case illustrates how vessel wall MRI, even with a routine sequence interpreted against internal controls, can characterize arterial involvement in Lemierre syndrome and document its reversibility.",
-      "publication_types": [
-        "Case Reports",
-        "Journal Article"
-      ],
-      "topics": [
-        "hematology",
-        "infectious"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13743868/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42999719",
-      "pmid": "42999719",
-      "doi": "10.1002/ansa.70116",
-      "title": "Multi-Analytical Characterization and Taxonomic Distinction of Australian Plant Exudates.",
-      "authors": [
-        "Vogelsang SA",
-        "Paredes-Mellone O",
-        "Georgiou R",
-        "Gardezi SM",
-        "McDonald J",
-        "Sokaras D",
-        "Popelka-Filcoff RS",
-        "Bergmann U"
-      ],
-      "journal": "Analytical science advances",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "Plant exudates have been used worldwide for millennia in broad applications due to their unique physicochemical properties. Indigenous Australians have used exudates in long-standing cultural and technical practices, including hafting adhesives and paint binders. Chemical characterization and botanical identification can provide important insight into the origin, properties, and usage of exudate materials from the archaeological past to the present. However, Australian exudates and cultural heritage materials have been far less examined compared to European, Asian, and North African counterparts. Here, we report combined Fourier transform infrared (FTIR) spectroscopy, X-ray Raman scattering (XRS) spectroscopy, nuclear magnetic resonance (NMR) spectroscopy, and pyrolysis gas chromatography mass spectrometry (py-GC-MS) analyses for atomic- to molecular-level characterization of over 20 genera of Australian exudates. This research contributes to fundamental understanding of the chemistry of exudates that drives their usage as natural binders. Integration of all four techniques and multivariate statistics reveals chemical differences at both the genus and species level. We establish correlations between taxonomic groupings and chemical composition to identify key features for distinction of exudates. Our multi-analytical approach provides new insight into the unique chemistry of less well-studied Australian exudates, with impact on the characterization of exudates in important cultural and archaeological materials worldwide.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "research-methods"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13744402/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42999688",
-      "pmid": "42999688",
-      "doi": "10.1002/lio2.70626",
-      "title": "Immunogenicity of the 9-Valent Human Papillomavirus Vaccine in Occupationally-Exposed Adults.",
-      "authors": [
-        "Thurber CMS",
-        "Stone L",
-        "Derkay CS"
-      ],
-      "journal": "Laryngoscope investigative otolaryngology",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "OBJECTIVE: HPV is the most common sexually transmitted infection and has a well-established role in the pathogenesis of recurrent respiratory papillomatosis (RRP) and oropharyngeal squamous cell carcinoma (OPSCC). HPV DNA is detectable in surgical smoke, and case reports have linked occupational exposure to laryngeal papillomatosis in healthcare workers. In 2026 a joint European Laryngological Society/Union of European Phoniatricians Delphi consensus agreed that occupational exposure is plausible and that vaccination should be offered to workers at risk, but stronger recommendations were not issued due to absence of transmission and immunogenicity data. Immunogenicity data in adults over 26-particularly men-remain minimal in the literature.\n\nMETHODS: In a single-center prospective study, 9-valent HPV vaccine naïve operating room staff and surgeons within otolaryngology, general surgery, urology, and obstetrics-gynecology aged 27-69 were recruited to receive the standard three-dose 9-valent vaccine. Antibody titers for HPV 6, 11, 16, 18, 31, 33, 45, 52, and 58 were measured at baseline (Month 0) and after the completion of their vaccine series (Month 7).\n\nRESULTS: Of 33 enrolled adults, 21 completed the study (18 male, 3 female; mean age 36 years, range 27-61; 4 aged > 45 years). At Month 7, all 21 seroconverted for all nine types of HPV (100% seroconversion).\n\nCONCLUSION: The 9-valent HPV vaccine produced 100% seroconversion in a predominantly older, male, occupationally-exposed cohort that has been under-represented in prior research. This data suggests that offering vaccination to at-risk workers, addressing the immunogenicity gap identified by the ELS/UEP consensus.\n\nLEVEL OF EVIDENCE: 3.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "infectious"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13743629/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42999643",
-      "pmid": "42999643",
-      "doi": "10.1016/j.jtumed.2026.10.002",
-      "title": "Impact of BMI on Ramadan fasting in individuals with type 2 diabetes mellitus: Insights from the DaR Global Surveys 2020-2022.",
-      "authors": [
-        "Alzaman N",
-        "Habib M",
-        "Uddin F",
-        "Rosandi R",
-        "Shaikh S",
-        "Hassanein M"
-      ],
-      "journal": "Journal of Taibah University Medical Sciences",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "INTRODUCTION: Fasting during the holy month of Ramadan is a central religious practice for Muslims worldwide, including individuals living with type 2 diabetes mellitus (T2DM). Managing diabetes during prolonged fasting presents significant clinical challenges, particularly balancing glycemic control and preventing complications such as hypoglycemia. The body mass index (BMI) is a widely used surrogate marker for metabolic status and may significantly influence the physiological response and tolerance to fasting in individuals with T2DM. However, data are limited regarding the relationship between BMI and fasting experiences among diabetic individuals in diverse Muslim-majority populations. This study used data from the Diabetes and Ramadan (DaR) Global Survey, conducted via SurveyMonkey, to examine the associations between BMI and fasting-related outcomes among adults with T2DM in Muslim-majority countries. The findings may support more personalized risk stratification and clinical guidance for safe fasting practices in this population.\n\nMETHODS: Using a specifically designed SurveyMonkey questionnaire, Muslim individuals with T2DM were surveyed in several countries in different geographical regions and stratified by BMI. Basic demographic, clinical, and fasting-related data were collected and analyzed using descriptive and inferential statistics to explore differences between subgroups.\n\nRESULTS: Among 6530 participants, 42.4% were overweight and 37.7% were obese, and obesity was more prevalent in females and the Gulf region. Individuals with obesity were younger and had a slightly longer duration of diabetes. Glycemic control (mean HbA1c ∼ 8.2-8.4%) was similar among BMI groups. Obesity was associated with higher systolic blood pressure, hypertension, hyperlipidemia, and microalbuminuria. Pharmacologic management patterns varied little, although use of GLP-1 receptor agonists was greater among individuals with obesity, and Ramadan fasting intentions and practices remained consistent across BMI groups. Self-reported hypoglycemia and hyperglycemia rates were comparable, although overweight participants had higher rates of emergency visits (p = 0.01). Most participants received Ramadan-specific diabetes education, but self-monitoring of blood glucose adherence varied.\n\nCONCLUSION: Individuals with T2DM in all BMI categories were able to fast safely during Ramadan, with no significant differences in fasting behavior or adverse events. Despite a higher burden of cardiometabolic comorbidities among obese participants, glycemic control and complication rates during fasting were comparable. These findings highlight the importance of structured education and individualized care for supporting safe fasting among people with diabetes, regardless of BMI.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "endocrine",
-        "prevention",
-        "research-methods"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13744288/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42999629",
-      "pmid": "42999629",
-      "doi": "10.1016/j.bbiosy.2026.100152",
-      "title": "Fibrin microstructures reveal differential pericellular fibrin degradation in breast cancer cells.",
-      "authors": [
-        "Hamilton JAG",
-        "Ocampo N",
-        "Lee S",
-        "Takayama S"
-      ],
-      "journal": "Biomaterials and biosystems",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "Deciphering the regulation of localized proteolytic activity of cancer cells requires convenient and robust readouts of proteolytic activity. Toward this end, this paper describes a printed fibrin microstructure degradation analysis workflow with time lapse imaging based, parallelized measurement of pericellular fibrin degradation. This workflow is applied to two types of breast cancer cells and a normal mammary epithelial cell line. The baseline pericellular fibrin degradation activity as well as response upon exposure to bacteria-derived lipopolysaccharide (LPS), varies significantly between these cell types. Recombinant plasminogen activator inhibitor 1 (PAI1), which inhibits production of the main fibrinolytic protease plasmin, dose dependently inhibits fibrin degradation by the two breast cancer cell lines but has only a small effect on the normal epithelial cell line consistent with reports that normal cells generally have lower plasminogen activator expression than cancer cells. Interestingly, all the epithelial cell lines degrade the fibrin microstructures in a minimal media that excludes the plasminogen containing serum, suggesting sensitivity of this assay to the activity of fibrin-degrading enzymes other than plasmin. This workflow of determining plasmin and non-plasmin mediated as well as cell context dependent pericellular fibrin degrading activity, when applied to a previously reported endothelial fibrin degradation assay reconfirms the highly plasmin dependent nature of endothelial cell fibrin degradation while newly revealing significant fibrin degradation enhancing effects of VEGF and FGF. This expanded and updated fibrin microstructure degradation assay workflow clearly visualizes previously underappreciated cell type and cell context dependence of pericellular fibrin degrading activity with implications for breast cancer studies and beyond.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "hematology"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13744272/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42999582",
-      "pmid": "42999582",
-      "doi": "10.1016/j.lanepe.2026.101889",
-      "title": "Regional and national variation in donor and recipient characteristics, transplant practice, and outcomes after liver transplantation (the IMPROVEMENT collaborative): a multicentre cohort study.",
-      "authors": [
-        "Avolio AW",
-        "Pascale MM",
-        "Lai Q",
-        "Burra P",
-        "Cillo U",
-        "Croome KP",
-        "De Santibanes M",
-        "Egawa H",
-        "Gastaca MM",
-        "Guo Z",
-        "Martins PN",
-        "Oniscu GC",
-        "Polak WG",
-        "Quintini C",
-        "Rela M",
-        "Sapisochin G",
-        "Wiederkehr JC",
-        "Baccarani U",
-        "Balci D",
-        "Barbier LA",
-        "de Fatima Santana Ferreira Boin I",
-        "Braun F",
-        "Caccamo L",
-        "Carraro A",
-        "Cescon M",
-        "Chen Z",
-        "Ciccarelli O",
-        "De Carlis LG",
-        "Di Benedetto F",
-        "Ekser B",
-        "Ettorre GM",
-        "Feiwen D",
-        "Ghinolfi D",
-        "Grat MJ",
-        "Gruttadauria S",
-        "Gupta S",
-        "Hammond J",
-        "He X",
-        "Hu Z",
-        "Ito T",
-        "Junrungsee S",
-        "Lesurtel M",
-        "Llado L",
-        "Mabrut JY",
-        "Maluf D",
-        "Mazzaferro V",
-        "Mejia GA",
-        "Monakhov A",
-        "Nadalin S",
-        "Nguyen BM",
-        "Nguyen NQ",
-        "Noonthasoot B",
-        "Patel MS",
-        "Perera T",
-        "Perini MV",
-        "Pinelli D",
-        "Pulitano C",
-        "Romagnoli R",
-        "Rossi M",
-        "Salame E",
-        "Sudhindran S",
-        "Tandoi F",
-        "Taner T",
-        "Testa G",
-        "Vennarecci G",
-        "Vivarelli M",
-        "Zhu ZJ",
-        "Schirra E",
-        "Angelico R",
-        "Arcerito M",
-        "Berardi G",
-        "Yang B",
-        "Boldyrev M",
-        "Bonaccorsi-Riani E",
-        "Bongini M",
-        "Bronzoni J",
-        "Bucur P",
-        "Camagni S",
-        "Caputo F",
-        "Caracciolo D",
-        "Chandler CS",
-        "Chiappori D",
-        "Cirillo G",
-        "Cocchi L",
-        "Couillerot J",
-        "Crawford M",
-        "Do DH",
-        "Ataide EC",
-        "De Goeij FHC",
-        "Della Penna A",
-        "De Carlis R",
-        "De Jonge J",
-        "Dey R",
-        "De Stefano N",
-        "Di Sandro S",
-        "Dondossola D",
-        "Felli E",
-        "Ferraro D",
-        "Fink M",
-        "Finotti M",
-        "Garcia-Guix M",
-        "Gunasekaran V",
-        "Gundlach JP",
-        "Gupta A",
-        "Habermann A",
-        "Jones R",
-        "Kelleher N",
-        "Kirimker EO",
-        "Krasnodębski M",
-        "Krishnamurthy J",
-        "Kruk E",
-        "Kubal SA",
-        "Lanari J",
-        "Lauterio A",
-        "Leipnitz I",
-        "Li S",
-        "Massutti A",
-        "Melandro F",
-        "Miele L",
-        "Miglior I",
-        "Nguyen SBC",
-        "Pagano D",
-        "Partipilo T",
-        "Patrono D",
-        "Pencovich N",
-        "Perfecto-Valero A",
-        "Prasadh J",
-        "Pravisani R",
-        "Rammohan A",
-        "Ramos ME",
-        "Ravaioli M",
-        "Rendina M",
-        "Rossi R",
-        "Sanabria-Mateos R",
-        "Sivaprasadan S",
-        "Silvestri P",
-        "Spoletini G",
-        "Sun LY",
-        "Sun Q",
-        "Thepbunchonchai A",
-        "Toti L",
-        "Uchida Y",
-        "Uno-Tala JW",
-        "Vidgren MVA",
-        "Violi P",
-        "Vorasittha A",
-        "West CA",
-        "Worakitti L",
-        "Ying L",
-        "Zaffaroni G",
-        "Giannarelli D",
-        "Pasciuto T",
-        "Agopian VG"
-      ],
-      "journal": "The Lancet regional health. Europe",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "BACKGROUND: Outcome variability in liver transplantation remains globally driven by differences in donor-recipient characteristics and in risk-mitigation strategies. Prediction models lack geographic balance and fail to account for current disease classification and advanced organ preservation methods. The IMPROVEMENT study (ClinicalTrials.gov, NCT05289609) aimed to characterise the donor-recipient risks and to develop and validate global prognostic algorithms (mortality and complication rate).\n\nMETHODS: This non-competitive, international, cohort study involved 61 centres across Europe, Asia, North and South America, Oceania. Centres provided 83 balanced data series. 5218 patients were enroled in retrospective (2017-2019) and/or prospective (2022-2023) cohorts to avoid COVID-19 confounding. A four-step analytical hierarchy process (world maps, radar graphs, donor versus recipient risk plot, and mixed-effects generalised models) enables visualisation of risk propensity, namely, \"aggressiveness\", and risk-mitigation balance, namely \"coverage adequacy\". Outcome measures were 90-, 365-, and 730-day mortality and high complication rates.\n\nFINDINGS: Overall survival rates at 90 days, 1 year and 5 years were 93, 90 and 80, respectively. Predictors of mortality included recipient age, CAD, pre-operative complex portal thrombosis, preoperative ventilatory life support, MASLD, MELD 3.0 > 30, packed red blood transfusions (PRBC), and cold ischaemia time ≥360 min. The high complication rate resulted dependent from preoperative ventilatory life support, complex portal thrombosis, TIPS and PRBC. Notably, donor factors had a low impact on outcomes, reflecting successful donor-recipient matching and new graft perfusion modalities. Transplant at high-volume centres (>65 transplants/year) was a significant protective factor (mortality and complication rates). C-statistics of 90-day mortality and high complication rate models were 0.78 and 0.77, respectively.\n\nINTERPRETATION: The IMPROVEMENT study shows that, unlike before, recipient and system-level factors now appear to account for the largest proportion of outcome variability. Implementing risk-mitigation strategies can offset high-risk profiles. These findings provide a robust framework for equitable health resource allocation and clinical decision-making worldwide.\n\nFUNDING: Italian Ministry of Health #RF-2021-12372422 grant.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "hematology",
-        "research-methods"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13743410/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42999578",
-      "pmid": "42999578",
-      "doi": "10.1016/j.lanepe.2026.101893",
-      "title": "Health-care burden of metabolic dysfunction-associated steatotic liver disease in European tertiary-care outpatient clinics (CONSTANS): a prospective multicentre cohort study.",
-      "authors": [
-        "Ratziu V",
-        "Dufour JF",
-        "Ponnaiah M",
-        "Pais R",
-        "Thormann M",
-        "Bugianesi E",
-        "Marra F",
-        "Boyle M",
-        "Hallsworth K",
-        "Aspite S",
-        "Drazilova S",
-        "Ravaioli F",
-        "Gomez MR",
-        "Kara L",
-        "Anstee QM",
-        "Schattenberg J"
-      ],
-      "journal": "The Lancet regional health. Europe",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "BACKGROUND: Despite modeling-based epidemiological studies of MASLD, precise estimates of the prevalence and health-care resource utilization in outpatient clinical practice are unknown. We assessed, in a real-life setting, the prevalence of suspected/confirmed MASLD and described health-care resource utilization.\n\nMETHODS: A prospective, observational study of patients attending the outpatient hepato-gastroenterology clinics of eight European tertiary care centers during three months. Follow-up data of patients with suspected/confirmed MASLD were recorded 12 months after the screening visit: final diagnosis, disease stage, diagnostic work-up and the use of health-care resources.\n\nFINDINGS: 5240 outpatients from Germany, France, United Kingdom, Switzerland, Italy, Spain and Slovakia were screened. The main reasons for visit were: chronic viral hepatitis, 33.4% (1749/5240), miscellaneous hepatobiliary conditions including neoplasms, 32.9% (1725/5240) and known/suspected MASLD, 24.7% (1293/5240) (pooled prevalence of 26.1% (95% CI: 19.1-34.7)). 1134 suspected/confirmed MASLD patients were included, the diagnosis was confirmed in 80.2% (909/1134). Significant fibrosis was documented in 22.7% (257/1134) and cirrhosis (including burn-out MASLD) in 21.3% (241/1134). Procedures performed differed between countries, overall 66.4% (753/1134) had imaging studies, 65.3% (740/1134) non-invasive fibrosis tests, 20.4% (231/1134) liver biopsy, while referral for further cardiometabolic assessment or therapy was minimal (144/1134, 15.8%). The cost of all procedures and visits was in the range of that recommended for exploring hepatitis C before treatment, although highly variable between countries.\n\nINTERPRETATION: MASLD was the second most frequent single cause for outpatient visits in eight European tertiary care centers. Significant fibrosis including cirrhosis was diagnosed in 44% of patients. The cost of required additional visits and procedures was equivalent to that recommended for hepatitis C before antiviral treatment.\n\nFUNDING: IMI2-Grant Agreement 777377-LITMUS.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "gastro-hepatology"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13743415/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42999552",
-      "pmid": "42999552",
-      "doi": "10.1016/j.euros.2026.10.003",
-      "title": "Development and External Validation of an Updated Nomogram Including Both MRI and Local PSMA PET/CT Information for the Prediction of Side-specific Extraprostatic Extension in Patients Treated with Radical Prostatectomy.",
-      "authors": [
-        "Sweere V",
-        "Slot AB",
-        "Heetman JG",
-        "Hermsen R",
-        "Wever L",
-        "Lavalaye J",
-        "Vinken M",
-        "Bahler CD",
-        "Tann M",
-        "Kesch C",
-        "Telli T",
-        "Fendler WP",
-        "Chiu PK",
-        "Kit Wu SK",
-        "Zattoni F",
-        "Evangelista L",
-        "Ceci F",
-        "Miszczyk M",
-        "Rajwa P",
-        "Matsukawa A",
-        "Fazekas T",
-        "Barletta F",
-        "Briganti A",
-        "Gandaglia G",
-        "Van Basten JA",
-        "Van Melick HHE",
-        "Van den Bergh RCN",
-        "Marra G",
-        "Scheltema MJV",
-        "Soeterik TFW"
-      ],
-      "journal": "European urology open science",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "BACKGROUND AND OBJECTIVE: The predictive value of prostate-specific membrane antigen (PSMA) positron emission tomography/computed tomography (PET/CT) for extraprostatic extension (EPE) in prostate cancer remains unclear.\n\nOBJECTIVE: We assessed whether adding PSMA PET/CT to magnetic resonance imaging (MRI) and clinical factors improves side-specific EPE prediction.\n\nMETHODS: Patients undergoing PSMA PET/CT and MRI before radical prostatectomy were analysed retrospectively. The endpoint was side-specific EPE (≥pT3a). Predictors were selected by backward elimination, and the final nomogram was fitted using generalised estimating equations to account for clustering of lobes within patients. Discrimination, calibration, and net benefit were assessed, with external validation in an independent single-centre cohort.\n\nRESULTS AND LIMITATIONS: Development and validation cohorts included 801 and 287 lobes. The final model comprised prostate-specific antigen density (odds ratio [OR] 1.54 [95% confidence interval {CI} 0.94-2.50]; biopsy International Society of Urological Pathologists grade group (2 vs benign/1: OR 2.01 [95% CI 1.27-3.19]; 3 vs benign/1: OR 3.82 [95% CI 2.30-6.35]; 4 vs benign/1: OR 2.50 [95% CI 1.54-4.08]; 5 vs benign/1: OR 4.05 [95% CI 2.18-7.53]), MRI T-stage (organ-confined with a lesion [OC] vs organ-confined with no lesion [NL]: OR 1.31 [95% CI 0.86-1.99]; EPE vs NL: OR 4.11 [95% CI 2.56-6.60]), PSMA T-stage (OC vs NL: OR 1.67 [95% CI 1.07-2.61]; EPE vs NL: OR 2.59 [95% CI 1.49-4.49]), PSMAtotal (OR 1.72 [95% CI 1.33-2.23]). In development, the PSMA-MRI nomogram showed superior discrimination (area under the receiver operating characteristic curve [AUC] 0.80 vs 0.71, p < 0.001). On validation, the updated model demonstrated discrimination comparable to the reference model (AUC 0.85 vs 0.86, p = 0.9), with minor risk overestimation and similar net clinical benefit. Limitations include a relatively small validation cohort.\n\nCONCLUSIONS: The PSMA-MRI nomogram appeared to outperform the MRI-only model in development, but this was not confirmed in validation, indicating limited, context-dependent incremental value.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "imaging"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13743373/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42999548",
-      "pmid": "42999548",
-      "doi": "10.1016/j.iliver.2026.100280",
-      "title": "Erratum to \"Regulatory roles and translational potential of the Kruppel-like factor family in liver disease\" [iLIVER 5 (2026) 100252].",
-      "authors": [
-        "Chen H",
-        "Huang S",
-        "Zhou Z",
-        "Li J",
-        "Peng Q",
-        "Tu J"
-      ],
-      "journal": "iLIVER",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "[This corrects the article DOI: 10.1016/j.iliver.2026.100252.].",
-      "publication_types": [
-        "Published Erratum"
-      ],
-      "topics": [
-        "gastro-hepatology"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13743382/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42999395",
-      "pmid": "42999395",
-      "doi": "10.1210/jendso/bvag248",
-      "title": "Effectiveness of incretin receptor agonists compared to metreleptin in partial lipodystrophy: a retrospective study.",
-      "authors": [
-        "Podyma BM",
-        "Lightbourne M",
-        "Brown RJ"
-      ],
-      "journal": "Journal of the Endocrine Society",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "CONTEXT: Lipodystrophy syndromes are rare disorders of abnormal fat distribution and metabolic disease. The only approved therapy for generalized lipodystrophy is recombinant leptin (metreleptin), which is not approved for partial lipodystrophy. Recent data suggest efficacy of glucagon-like peptide-1 receptor agonists and glucagon-like peptide-1 receptor agonist/glucose-dependent insulinotropic polypeptide (GIP) dual agonists (collectively referred to as incretins) to treat complications of lipodystrophy.\n\nOBJECTIVE: To compare metabolic outcomes of incretin therapies vs metreleptin in partial lipodystrophy.\n\nDESIGN: Retrospective review of patients who received metreleptin as part of a clinical trial and incretins during routine care under a natural history study.\n\nSETTING: NIH Clinical Center.\n\nPATIENTS: Twelve female patients with partial lipodystrophy, aged 16-85 years. All but 1 patient had diabetes.\n\nINTERVENTION: Eleven patients with partial lipodystrophy were treated with metreleptin (mean duration 104 ± 38 months) before switching to incretin therapy (duration 32 ± 13 months). A twelfth patient took metreleptin and an incretin concurrently.\n\nMAIN OUTCOME MEASURES: Outcome measures included hemoglobin A1c, insulin dose, Matsuda index, insulinogenic index, disposition index, fasting glucose and insulin, homeostatic model of beta cell function (HOMA-B), homeostatic model assessment of insulin resistance (HOMA-IR), weight, lipids, liver elastography, and liver steatosis.\n\nRESULTS: Hemoglobin A1c was significantly lower during incretin vs metreleptin treatment (mean difference -1.1 ± 0.4%, range -4.75% to -0.1%, P = .005), associated with modest weight reduction (mean difference -1.5 ± 3.9 kg, range -10.4 to 3 kg, P = .046). Most other metabolic parameters did not differ significantly between treatment periods.\n\nCONCLUSION: In patients with partial lipodystrophy, incretins may provide better diabetes control than metreleptin, with comparable control of other metabolic parameters.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "endocrine"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13743424/",
       "source": "PubMed"
     }
   ]
