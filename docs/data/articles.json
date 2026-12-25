@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T11:36:44.929486+00:00",
+  "generated_at": "2026-12-25T21:21:38.740052+00:00",
   "articles": [
     {
       "id": "pmid:43238220",
@@ -5441,6 +5441,34 @@
       "source": "PubMed"
     },
     {
+      "id": "pmid:43216976",
+      "pmid": "43216976",
+      "doi": "10.1097/MCC.0000000000001458",
+      "title": "Update in the ICU management of cardiac surgery patients undergoing cardio-pulmonary bypass-related procedures.",
+      "authors": [
+        "Luo Z",
+        "Tu GW",
+        "Li X",
+        "Lorusso R"
+      ],
+      "journal": "Current opinion in critical care",
+      "date": "2027-02-01",
+      "year": 2027,
+      "abstract": "PURPOSE OF REVIEW: To summarize recent advances in intensive care management of cardiopulmonary bypass patients, focusing on hemodynamic optimization, organ protection, and enhanced recovery protocols.\n\nRECENT FINDINGS: Recent evidence supports AI-assisted hemodynamic monitoring, biomarker-guided acute kidney injury prevention, and a paradigm shift toward ultra-fast-track extubation and early mobilization. Novel anti-inflammatory strategies and preemptive mechanical circulatory support are redefining clinical stratification.\n\nSUMMARY: Modern ICU care after cardiac surgery emphasizes proactive, multiorgan protection through personalized hemodynamic management, refined anticoagulation, and structured rehabilitation. Future integration of machine learning and biomarker-driven protocols may further improve outcomes.",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "topics": [
+        "critical-care",
+        "hematology",
+        "nephrology"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
       "id": "pmid:43209150",
       "pmid": "43209150",
       "doi": "10.3892/ijmm.2026.6088",
@@ -7406,6 +7434,32 @@
       ],
       "topics": [
         "endocrine"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:42973233",
+      "pmid": "42973233",
+      "doi": "10.1097/QCO.0000000000001250",
+      "title": "HIV: tackling inequalities and sustaining access to care in an era of global health regression.",
+      "authors": [
+        "Garcia-Iglesias J",
+        "Ford J",
+        "Kasstan-Dabush B",
+        "Morroni C"
+      ],
+      "journal": "Current opinion in infectious diseases",
+      "date": "2027-02-01",
+      "year": 2027,
+      "abstract": "PURPOSE OF REVIEW: The global HIV response has entered a critical moment. Tools to prevent and treat HIV are more effective than ever, yet financing cuts, political and policy regression, and persistent inequalities threaten access to these tools. This review examines key developments over the past 18 months, focusing on how inequality is shaping progress in the global HIV response.\n\nRECENT FINDINGS: Progress against HIV remains highly uneven across regions and populations. New infections are increasingly concentrated among key populations - including gay and bisexual men, sex workers, transgender people, and people who inject drugs - and among adolescent girls and young women in some regions, reflecting persistent criminalization, stigma, gender inequality, and economic exclusion. The 2025 global health financing shock has disproportionately disrupted prevention, treatment, community-led services, and monitoring systems, making its full impact difficult to assess. Meanwhile, lenacapavir and other long-acting prevention technologies could transform HIV prevention, but their impact will depend on financing, infrastructure, and whether they reach the populations most likely to benefit.\n\nSUMMARY: Addressing these challenges requires less emphasis on developing new HIV technologies than on ensuring that existing and emerging tools reach the populations who need them most. Sustained progress will require financing, protection of human rights, community leadership, and health systems capable of delivering prevention and treatment to populations most affected by HIV.",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "topics": [
+        "critical-care"
       ],
       "has_full_text": false,
       "full_text_url": null,
@@ -20582,6 +20636,29 @@
       "source": "PubMed"
     },
     {
+      "id": "pmid:43241426",
+      "pmid": "43241426",
+      "doi": "10.1080/10641963.2026.2784546",
+      "title": "Reproducibility of unadjusted risk estimates in severe hypertension: Comment on Barjas et al.",
+      "authors": [
+        "Karaca Y",
+        "Kavalcı V"
+      ],
+      "journal": "Clinical and experimental hypertension (New York, N.Y. : 1993)",
+      "date": "2026-12-31",
+      "year": 2026,
+      "abstract": "",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "prevention"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
       "id": "pmid:43239725",
       "pmid": "43239725",
       "doi": "10.1080/15384047.2026.2763203",
@@ -30118,6 +30195,34 @@
       "source": "PubMed"
     },
     {
+      "id": "pmid:43241472",
+      "pmid": "43241472",
+      "doi": "10.1080/15502783.2026.2779919",
+      "title": "Acute beta-caryophyllene supplementation improves static apnea duration in elite divers: a double-blind crossover trial.",
+      "authors": [
+        "Ho CC",
+        "Shiu YJ",
+        "Tsou YC",
+        "Chen CH",
+        "Zhuang HY",
+        "Chiu CH"
+      ],
+      "journal": "Journal of the International Society of Sports Nutrition",
+      "date": "2026-12-30",
+      "year": 2026,
+      "abstract": "BACKGROUND: The purpose of this study was to investigate the effect of supplementation with β-caryophyllene (BCP), which activates cannabinoid receptor 2 (CB2), on the duration of maximal static apnea.\n\nMETHODS: Fourteen elite freedivers (age: 32 ± 6 years; height: 174 ± 6 cm; mass: 74 ± 11 kg) participated in both the BCP trial (BCP) and the placebo trial (PLA) in a randomized, double-blind, crossover study. Following the resting metabolic rate (RMR) test, participants ingested the 200 mg BCP capsule (BCP trial) or placebo capsule (PLA trial) and rested for 30 min. The RMR, cerebral and thigh tissue saturation index (TSI) were then reassessed before a single maximal static apnea test. During the maximal static apnea test, heart rate and cerebral and thigh TSI were recorded. Immediately after the test, participants reported their blood oxygen saturation and ratings of perceived exertion (RPE).\n\nRESULTS: The apneic time from maximal apnea was significantly greater in the BCP trial than in the PLA trial (+11.72%, P = 0.007). RMR before the maximal static apnea test was significantly lower in the BCP trial (-8.8%, P = 0.046). The RPE scores (-44.6%, P = 0.001) and cerebral TSI levels (-13.1%, P = 0.043) were significantly lower in the BCP trial than in the PLA trial at the end of the test. However, there were no significant differences between the two trials in either cerebral and leg TSI levels or blood oxygen saturation during the static apnea test.\n\nCONCLUSIONS: This study suggested that beta-caryophyllene supplementation improved maximum voluntary static apnea duration, whereas the underlying mechanisms remain unresolved and require direct experimental verification.",
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "topics": [
+        "clinical-trials"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
       "id": "pmid:43241276",
       "pmid": "43241276",
       "doi": "10.1080/15502783.2026.2756711",
@@ -31685,6 +31790,252 @@
       ],
       "topics": [
         "critical-care"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43241527",
+      "pmid": "43241527",
+      "doi": "10.1002/lary.71140",
+      "title": "The Role of Otolaryngologists in Rural Medicare Parathyroid Surgery: A National Workforce Analysis.",
+      "authors": [
+        "Black JL",
+        "Willingham J",
+        "Kim-Thiesse N",
+        "Dundar Y"
+      ],
+      "journal": "The Laryngoscope",
+      "date": "2026-12-25",
+      "year": 2026,
+      "abstract": "OBJECTIVE: To characterize temporal trends in specialty participation in Medicare parathyroid surgery and evaluate differences in specialty distribution between rural and urban practice settings.\n\nMETHODS: A retrospective longitudinal analysis of Medicare Physician and Other Practitioners by Provider and Service data was performed for parathyroid surgery (CPT 60500, 60,502, 60,505) from 2013 to 2024. Providers were classified by specialty and by Rural-Urban Commuting Area code. Procedural volume, provider participation, specialty share, and provider-volume strata were evaluated. Temporal trends were assessed using linear regression, and rural-urban differences in provider-volume strata were assessed using modified Poisson regression.\n\nRESULTS: A total of 1040 providers accounted for 120,415 parathyroid procedures. General surgery accounted for 70.8% of services, followed by otolaryngology (18.4%), surgical oncology (7.7%), and endocrinology (3.1%). Only 1.4% of reported services occurred in rural settings. Within this rural volume, otolaryngologists represented 41.4% of rural providers and 37.5% of rural services compared with 30.1% of urban providers and 17.9% of urban services. Specialty share increased for general surgery and surgical oncology, remained stable for otolaryngology, and decreased among endocrinology. Rural otolaryngology provider-years were more likely than urban provider-years to fall within the 11-15 annual service stratum (80.0% vs 53.4%; RR, 1.50; 95% CI, 1.29-1.75; p < 0.001).\n\nCONCLUSION: General surgeons remain the predominant specialty performing Medicare parathyroid surgery, while otolaryngologists represented a greater proportion of the rural workforce than the urban workforce. Although rural procedures accounted for a small proportion of reported services, these findings emphasize the complementary roles of general surgeons and otolaryngologists within the rural surgical workforce.\n\nLEVEL OF EVIDENCE: N/A.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "endocrine"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43241526",
+      "pmid": "43241526",
+      "doi": "10.1111/jfd.70349",
+      "title": "Not Just a Pretty Face: Rhabdochona spp. Infections in Labeobarbus spp.",
+      "authors": [
+        "Masango N",
+        "Dos Santos QM",
+        "Avenant-Oldewage A"
+      ],
+      "journal": "Journal of fish diseases",
+      "date": "2026-12-25",
+      "year": 2026,
+      "abstract": "Labeobarbus aeneus (Burchell, 1822) and Labeobarbus kimberleyensis (Gilchrist and Thompson, 1913) are freshwater cyprinids endemic to the Orange-Vaal River system in South Africa. Despite their ecological and socio-economic importance and their declining numbers, little is known about their parasites. Two intestinal nematodes of the genus Rhabdochona Railliet, 1916, have recently been reported from these hosts, but their impacts are unknown. We report lesions associated with the attachment sites of the nematodes within the intestinal mucosa of the smallmouth yellowfish and provide numerical parameters of the infections in the two fish species examined. Unattached parasites and resin-embedded infected host tissue sections were studied with light (LM) and scanning electron microscopy (SEM). The parasites have an aggregated distribution. Although some nematodes tunnelled into the mucosa, the majority occurred unattached between the intestinal villi. Examination of sections showed epithelial damage, inflammatory cell infiltration, mucous cell hyperplasia, and early granuloma formation in infected hosts. Cellular content occurring within intestine supported the hypotheses that the teeth cause tissue damage and that the parasites consume host tissue. This study provides the first description of uninfected intestinal tissue and histopathology associated with Rhabdochona spp. infection linking it to the morphology of the parasites.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "infectious"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43241513",
+      "pmid": "43241513",
+      "doi": "10.1213/ANE.0000000000008549",
+      "title": "Unplanned Interruptions to Enteral Nutrition in Hospitalized Adults: A Systematic Review of Causes, Nutrition Delivery, and Clinical Outcomes.",
+      "authors": [
+        "Ramaswamy T",
+        "Di Vezza F",
+        "Carbone F",
+        "Wong C",
+        "Nagrebetsky A",
+        "Bilotta F"
+      ],
+      "journal": "Anesthesia and analgesia",
+      "date": "2026-12-25",
+      "year": 2026,
+      "abstract": "Many hospitalized adults require enteral nutrition (EN), yet unplanned interruptions frequently reduce nutrition delivery. Although EN interruptions are well described, the frequency and duration of interruption, nutritional consequences, associated clinical outcomes, and evidence beyond the intensive care unit (ICU) have not been systematically synthesized. We conducted a systematic review to characterize the causes, frequency, and duration of unplanned EN interruptions, their impact on nutrition delivery (the proportion of prescribed calories and protein received), and associated clinical outcomes across hospitalized adults. This systematic review followed the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) 2020 guidelines and was registered with the International Prospective Register of Systematic Reviews (PROSPERO; CRD420251067529). MEDLINE, Embase, CINAHL, and The Cochrane Library were searched from inception to September 2025. All studies of hospitalized adults receiving EN that described unplanned interruptions were eligible. Because of substantial heterogeneity across studies, the causes, frequency, and duration of interruptions, nutrition delivery deficits, and clinical outcomes were synthesized narratively using a prespecified clinical, procedural, and organizational framework. Seventy-six studies met inclusion criteria (75 ICU, one non-ICU). More than half of ICU patients experienced at least one EN interruption. Clinical factors were the most frequently reported causes, although procedural and organizational contributors were also common. Interruptions were accompanied by nutrition deficits, with a median delivery of approximately 70% of prescribed calories and 63% of prescribed protein. Clinical outcomes were widely reported, but few studies directly compared them by EN interruption. Only one non-ICU study met inclusion criteria, highlighting a major evidence gap outside critical care. Unplanned EN interruptions represent a common and potentially modifiable contributor to inadequate nutrition delivery in hospitalized adults. By integrating the causes, frequency, and duration of EN interruption with nutrition delivery and associated clinical outcomes within a single synthesis, this review identifies procedural and organizational interruptions as potentially modifiable and highlights the need for prospective studies, particularly outside the ICU, to clarify the link between EN interruption and patient-centered outcomes.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "critical-care"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43241495",
+      "pmid": "43241495",
+      "doi": "10.1080/1744666X.2026.2786109",
+      "title": "The future of house dust mite allergy diagnosis: the role of molecular skin testing.",
+      "authors": [
+        "Caraballo L"
+      ],
+      "journal": "Expert review of clinical immunology",
+      "date": "2026-12-25",
+      "year": 2026,
+      "abstract": "",
+      "publication_types": [
+        "Editorial"
+      ],
+      "topics": [
+        "respiratory"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43241474",
+      "pmid": "43241474",
+      "doi": "10.4274/dir.2026.264442",
+      "title": "The utility of different ultrasound transducers in evaluating liver steatosis and stiffness in metabolic dysfunction-associated steatotic liver disease: comparison of the 9C2 and deep abdominal transducer probes with magnetic resonance imaging-proton density fat fraction and magnetic resonance elastography as reference standards.",
+      "authors": [
+        "İdilman İS",
+        "Toğrul İ",
+        "Çakmak F",
+        "Özkan A",
+        "Yılmaz V",
+        "Karakaya J",
+        "Ellik ZM",
+        "Akata D",
+        "Özmen MN",
+        "İdilman R",
+        "Balaban HY",
+        "Keskin O",
+        "Karcaaltıncaba M"
+      ],
+      "journal": "Diagnostic and interventional radiology (Ankara, Turkey)",
+      "date": "2026-12-25",
+      "year": 2026,
+      "abstract": "PURPOSE: To evaluate the diagnostic performance of ultrasound (US)-derived fat fraction (UDFF) and automated point shear wave elastography (auto-pSWE) obtained using the 9C2 and deep abdominal transducer (DAX) US transducers for quantifying hepatic steatosis and liver stiffness in patients with metabolic dysfunction-associated steatotic liver disease (MASLD), using magnetic resonance imaging (MRI)-proton density fat fraction (MRI-PDFF) and MR elastography (MRE) as reference standards.\n\nMETHODS: This retrospective study included 109 of 217 screened adults with suspected or established MASLD who underwent US and MRI within 30 days. We measured UDFF and auto-pSWE with both the 9C2 and DAX transducers, using MRI-PDFF and MRE as reference standards. Repeatability, agreement with MRI-based methods, and diagnostic performance were assessed using intraclass correlation coefficients (ICCs), Passing-Bablok regression, Bland-Altman analysis, and receiver operating characteristic curve analysis.\n\nRESULTS: UDFF showed excellent repeatability for both probes (ICC = 0.925 for 9C2; 0.933 for DAX), whereas auto-pSWE repeatability was good for both the 9C2 (ICC = 0.838) and DAX (ICC = 0.899) probes. For detecting hepatic steatosis (MRI-PDFF ≥ 5.75%), the 9C2 probe had significantly higher diagnostic accuracy than DAX [area under the curve (AUC) = 0.957 vs. 0.851; P = 0.028; cut-offs > 7% and > 12%, respectively], with proportional positive bias compared with MRI-PDFF that increased at higher fat fractions. For stiffness assessment, DAX significantly outperformed 9C2 at an MRE threshold of 3.0 kPa (AUC = 0.844 vs. 0.601; P < 0.001; cut-offs > 4.9 and > 4.8 kPa, respectively), whereas performance was comparable at 2.5 kPa.\n\nCONCLUSION: The 9C2 and DAX transducers both provide repeatable UDFF and auto-pSWE measurements but are not interchangeable. The 9C2 probe showed higher diagnostic accuracy for steatosis detection, whereas the DAX probe showed better performance for detecting elevated liver stiffness only at the MRE ≥ 3.0 kPa threshold, a finding that requires confirmation in larger studies.\n\nCLINICAL SIGNIFICANCE: The 9C2 and DAX transducers have different diagnostic strengths and are not interchangeable, and UDFF systematically overestimates MRI-PDFF at higher fat fractions. Clinicians should therefore not directly compare UDFF and auto-pSWE values across transducers, and should validate transducer-specific cut-off values in independent cohorts before clinical use.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "gastro-hepatology"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43241473",
+      "pmid": "43241473",
+      "doi": "10.1080/14796678.2026.2784692",
+      "title": "Cannabis-associated ST-segment elevation myocardial infarction in a 20-year-old without significant coronary atherosclerosis: a case report.",
+      "authors": [
+        "Donkor DKA",
+        "Qamar AR",
+        "Adrejiya P",
+        "Akinfisoye T",
+        "Thandra A"
+      ],
+      "journal": "Future cardiology",
+      "date": "2026-12-25",
+      "year": 2026,
+      "abstract": "Myocardial infarction in very young adults is uncommon and may involve nontraditional etiologies, including substance exposure. Cannabis has emerged as a potential precipitant of acute coronary events, although its cardiovascular effects remain incompletely understood. We report a 20-year-old man without traditional cardiovascular risk factors who developed an inferior ST-segment elevation myocardial infarction approximately 30 minutes after cannabis use. Coronary angiography demonstrated complete distal left circumflex artery occlusion without significant atherosclerotic disease, while intravascular ultrasound showed no evidence of plaque rupture. Extensive evaluation for alternative embolic, hypercoagulable, autoimmune, inflammatory, and infectious etiologies did not establish a definitive alternative cause of coronary occlusion. This case highlights cannabis as a potential precipitating factor for acute myocardial infarction in otherwise low-risk young adults. It underscores the importance of considering nontraditional triggers of acute coronary syndromes in this population.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "endocrine",
+        "hematology"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43241470",
+      "pmid": "43241470",
+      "doi": "10.1080/14796678.2026.2784686",
+      "title": "Case report: primary percutaneous coronary intervention for ST-segment elevation myocardial infarction following tenecteplase thrombolysis in acute ischemic stroke.",
+      "authors": [
+        "Ashfield S",
+        "Ojha U",
+        "Zafar R",
+        "Mallek K"
+      ],
+      "journal": "Future cardiology",
+      "date": "2026-12-25",
+      "year": 2026,
+      "abstract": "Acute ST-segment elevation myocardial infarction (STEMI) shortly after thrombolysis for acute ischemic stroke (AIS) is rare and presents a major therapeutic dilemma because coronary reperfusion and antithrombotic treatment must be balanced against intracranial bleeding risk. A 65-year-old man received intravenous tenecteplase for AIS and developed hemodynamic deterioration with anterior ST-segment elevation 2 hours later. Emergency coronary angiography demonstrated thrombotic mid-left anterior descending artery (LAD) occlusion and chronic right coronary artery (RCA) occlusion. A drug-coated balloon strategy was initially attempted to minimize the required duration of dual antiplatelet therapy (DAPT); however, acute recoil and re-occlusion required aspiration thrombectomy and drug-eluting stent (DES) implantation. The course was complicated by complete heart block requiring temporary pacing, severe left ventricular (LV) systolic dysfunction, and LV apical thrombus requiring anticoagulation. Serial neuroimaging showed no hemorrhagic transformation. Primary percutaneous coronary intervention (PCI) should not be deferred when acute coronary occlusion causes hemodynamic instability following stroke thrombolysis. Procedural and antithrombotic strategies should be individualized through multidisciplinary assessment of competing intracranial bleeding, stent thrombosis, and systemic embolic risks.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "coronary",
+        "critical-care",
+        "hematology",
+        "neurology"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43241442",
+      "pmid": "43241442",
+      "doi": "10.1021/acs.biomac.6c02182",
+      "title": "Multienzyme-Integrated Smart Hydrogel with Spatiotemporally Regulated H2O2 Dynamics and NO Release for Diabetic Wound Management.",
+      "authors": [
+        "Jiang P",
+        "Liu Y",
+        "Jiang W",
+        "Qiao Z",
+        "Fu Y",
+        "Xue B",
+        "Liu T",
+        "Wang B",
+        "Zhan S",
+        "Liu C",
+        "Yang HY"
+      ],
+      "journal": "Biomacromolecules",
+      "date": "2026-12-25",
+      "year": 2026,
+      "abstract": "Diabetic wound healing is impeded by hyperglycemia, excessive reactive oxygen species (ROS) accumulation, bacterial infection, and inflammation. Herein, a multienzyme-integrated smart hydrogel (PNA-HA@PGCL) with high bioadhesion and self-healing capacities was prepared through a multiple interactions between the N-isopropyl acrylamide-co-acrylic acid copolymers with hyaluronic acid, into which polypyrrole@polydopamine, glucose oxidase, CeO2 nanozymes and l-arginine were incorporated. Obtained hydrogel exhibited the capability of reducing glucose, generating H2O2, photothermal and antibacterial (exceeding 90% against Staphylococcus aureus and Escherichia coli) abilities. The PNA-HA@PGCL hydrogel incorporating CeO2 nanozymes regulated conversion of H2O2 into O2 with scavenging of ROS, and concurrently triggered the release of nitric oxide (NO). Importantly, this hydrogel remodeled the wound microenvironment and promoted wound closure (96.8%) with favorable biosafety, accompanied by statistically enhanced angiogenesis, collagen deposition and relieved inflammation. These results support further evaluation of the hydrogel as a clinical strategy for diabetic wounds healing.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "infectious"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43241439",
+      "pmid": "43241439",
+      "doi": "10.1080/02640414.2026.2778000",
+      "title": "Statistical analysis methods for comparing technical and tactical performance in football: A scoping review.",
+      "authors": [
+        "Corbisieri A",
+        "Stone JA",
+        "Kelley J",
+        "Suppiah H",
+        "Varley MC"
+      ],
+      "journal": "Journal of sports sciences",
+      "date": "2026-12-25",
+      "year": 2026,
+      "abstract": "Football performance research has expanded rapidly alongside the availability of commercial data, yet studies frequently employ foundational statistical methods that may not fully capture the hierarchical nature of football data. This scoping review mapped the analytical methodologies used to compare technical and tactical performance in professional football. Following PRISMA-ScR guidelines, PubMed, SPORTDiscus, Scopus, and Web of Science were searched from database inception to February 2026. Data were extracted across eight domains, including statistical analysis method, comparison scope, data source and statistical reporting practices. Of 4,448 records screened, 252 articles were included, 130 of which were published between 2021 and 2026. Commercial or institutional data were used in 70% of articles. Inferential statistics were most prevalent (75%), while the combined use of modelling (49%) and data reduction (25%) approaches increased over time. Most research used within-competition comparisons (76%), and mixed or multilevel models were used in 30 articles (12%). Effect sizes and confidence intervals were reported in 65% and 33% of articles, respectively, while 28% reported p-values alone. Where data are clustered or repeated, wider use of multilevel approaches may provide more nuanced findings, and fuller reporting of effect magnitude and uncertainty represents a further opportunity for the field.",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "topics": [
+        "research-methods"
       ],
       "has_full_text": false,
       "full_text_url": null,
@@ -45405,8 +45756,8 @@
       "topics": [
         "gastro-hepatology"
       ],
-      "has_full_text": false,
-      "full_text_url": null,
+      "has_full_text": true,
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13900394/",
       "source": "PubMed"
     },
     {
@@ -54075,8 +54426,8 @@
         "heart-failure",
         "imaging"
       ],
-      "has_full_text": false,
-      "full_text_url": null,
+      "has_full_text": true,
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13900395/",
       "source": "PubMed"
     },
     {
@@ -93050,33 +93401,6 @@
       ],
       "topics": [
         "critical-care"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:43216976",
-      "pmid": "43216976",
-      "doi": "10.1097/MCC.0000000000001458",
-      "title": "Update in the ICU management of cardiac surgery patients undergoing cardio-pulmonary bypass-related procedures.",
-      "authors": [
-        "Luo Z",
-        "Tu GW",
-        "Li X",
-        "Lorusso R"
-      ],
-      "journal": "Current opinion in critical care",
-      "date": "2026-12-21",
-      "year": 2026,
-      "abstract": "PURPOSE OF REVIEW: To summarize recent advances in intensive care management of cardiopulmonary bypass patients, focusing on hemodynamic optimization, organ protection, and enhanced recovery protocols.\n\nRECENT FINDINGS: Recent evidence supports AI-assisted hemodynamic monitoring, biomarker-guided acute kidney injury prevention, and a paradigm shift toward ultra-fast-track extubation and early mobilization. Novel anti-inflammatory strategies and preemptive mechanical circulatory support are redefining clinical stratification.\n\nSUMMARY: Modern ICU care after cardiac surgery emphasizes proactive, multiorgan protection through personalized hemodynamic management, refined anticoagulation, and structured rehabilitation. Future integration of machine learning and biomarker-driven protocols may further improve outcomes.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "critical-care",
-        "hematology",
-        "nephrology"
       ],
       "has_full_text": false,
       "full_text_url": null,
@@ -359498,348 +359822,6 @@
       ],
       "has_full_text": true,
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13889970/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:43222382",
-      "pmid": "43222382",
-      "doi": "10.1371/journal.pntd.0014899",
-      "title": "Epidemiology of Venezuelan haemorrhagic fever in Barinas state, Venezuela.",
-      "authors": [
-        "García MM",
-        "Rodríguez X",
-        "Hernandez Rangel RI",
-        "López SJ",
-        "Reyes Dorante JJ",
-        "Aldana EJ",
-        "Orduño NE",
-        "Lugo A",
-        "Salazar D",
-        "Carvallo N",
-        "Rivas Y",
-        "Estofolete CF",
-        "Nogueira ML",
-        "Vasilakis N",
-        "Lezcano-Coba C",
-        "Galué J",
-        "Juárez Y",
-        "Donnelly CA",
-        "Franco JN",
-        "Carrera JP"
-      ],
-      "journal": "PLoS neglected tropical diseases",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "BACKGROUND: Venezuelan haemorrhagic fever (VHF), caused by Guanarito virus (GTOV), is a zoonotic disease endemic to the western plains of Venezuela. Despite decades of recognition, its epidemiology and clinical profile remain poorly characterised.\n\nMETHODOLOGY: We analysed individual-level data from standardised case report forms submitted to the Venezuelan National Epidemiological Surveillance System between 2017 and 2024 for suspected VHF cases in Barinas, Apure, and Portuguesa. Demographic, clinical, and laboratory variables were examined to characterise temporal and geographical patterns and to define the clinical profile of VHF compared with endemic arboviral infections.\n\nPRINCIPAL FINDINGS: Among 480 suspected cases, 72 (15.0%) were laboratory-confirmed GTOV infections. Confirmed cases occurred predominantly in men engaged in agricultural or service-related occupations, with the highest prevalence among individuals aged 46-90 years. A marked seasonal pattern was observed, with most cases occurring between September and January. The most frequently reported symptoms included headache, haemorrhage, sore throat, and diarrhoea. Compared with other endemic arboviral infections, GTOV was more strongly associated with headache, myalgia, sore throat, haemorrhage, and abdominal pain, delineating a distinct clinical phenotype relative to diseases caused by encephalitic alphaviruses, chikungunya virus, dengue virus, and Zika virus. The case fatality ratio among laboratory-confirmed cases was 36.1% (95% CI: 25.1-48.3). GTOV infection was independently associated with mortality (adjusted relative risk [aRR] 3.66; 95% CI 2.28-5.87; p < 0.001), underscoring its substantial clinical severity.\n\nCONCLUSION: GTOV remains endemically transmitted in western Venezuela, disproportionately affecting older men engaged in agricultural and service-related occupations. Its seasonality and clinical phenotype, characterised by haemorrhage, sore throat, and gastrointestinal symptoms, highlight the need for clinical awareness and improved differential diagnosis, particularly in remote endemic settings with limited access to laboratory testing.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "infectious"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:43219610",
-      "pmid": "43219610",
-      "doi": "10.7759/cureus.121478",
-      "title": "Blood Pressure Control and Lifestyle Modification Through Digital Therapeutics, Dietary Counseling, and Physician Support.",
-      "authors": [
-        "Taguchi N",
-        "Yanagisawa S",
-        "Tsunekawa K",
-        "Ota R",
-        "Kitahara T",
-        "Miyagawa E",
-        "Miyahara H",
-        "Suzuki M",
-        "Murohara T"
-      ],
-      "journal": "Cureus",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "A 63-year-old woman presented with an office blood pressure of 158/98 mmHg and reported morning home blood pressure readings in the 140s/80s mmHg. Her blood pressure at health checkups from ages 53 to 63 was below 140/90 mmHg. She had received dietary counseling at ages 60 and 61 after elevated brachial-ankle pulse wave velocity (baPWV) was noted. She declined the recommended antihypertensive medication and remained off medication during follow-up. After a multifaceted intervention including digital therapeutics (DTx), dietary counseling, and continued physician support that promoted patient empowerment, her office blood pressure decreased from 152/97 mmHg at DTx initiation to 129/80 mmHg one month later, and her mean morning home blood pressure over the four weeks preceding that visit was 123/87 mmHg, although maintaining lifestyle changes remained challenging. DTx, dietary counseling, continuous physician support, and repeated assessment of the spot urinary sodium-to-potassium ratio during regular outpatient visits may have supported patient empowerment and reinforced long-term behavioral modification tailored to her daily life. She declined the recommended antihypertensive medication and remained off medication during follow-up. At the final visit, approximately one year after DTx initiation, her office blood pressure was 124/81 mmHg. Spot urinary sodium-to-potassium ratios were repeatedly low during follow-up. This case report underscores the importance of physicians engaging with patients' backgrounds, approaching treatment with sincerity, and using an advanced, informative tool such as DTx to help patients choose lifestyle changes they can sustain in daily life. However, the findings are observational and hypothesis-generating rather than evidence of treatment efficacy, and require further study.",
-      "publication_types": [
-        "Case Reports",
-        "Journal Article"
-      ],
-      "topics": [
-        "prevention"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13889306/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:43219563",
-      "pmid": "43219563",
-      "doi": "10.1093/omcr/omag244",
-      "title": "Fulminant dengue-associated endothelial injury and thrombotic microangiopathy after kidney transplantation.",
-      "authors": [
-        "Hewageegana AP",
-        "Hewageegana SN"
-      ],
-      "journal": "Oxford medical case reports",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "Severe dengue infection may rarely precipitate fulminant endothelial injury with secondary thrombotic microangiopathy (TMA). We report a 62-year-old man who developed probable dengue-associated TMA early after living donor kidney transplantation. Dengue infection was confirmed by positive non-structural protein 1 (NS1) antigen testing on postoperative day 8 and subsequent dengue polymerase chain reaction (PCR) positivity (9060 copies/mL), following fever, haemodynamic instability, capillary leak, abrupt thrombocytopenia, schistocytic microangiopathic haemolytic anaemia, neurological dysfunction, and worsening graft function. Peripheral blood film demonstrated numerous schistocytes consistent with microangiopathic haemolysis. Lactate dehydrogenase was markedly elevated, coagulation parameters remained preserved, and tacrolimus trough concentrations were markedly supratherapeutic during the early postoperative period, potentially amplifying endothelial vulnerability. A PLASMIC score of 6 indicated a high probability of severe ADAMTS13 deficiency and supported empiric therapeutic plasma exchange; however, ADAMTS13 activity testing was unavailable locally in Sri Lanka. Plasma exchange produced transient neurological and haematological improvement but was followed by relapse, major haemorrhagic complications, refractory shock, multiorgan failure, and death on postoperative day 18. This case highlights severe dengue as a probable trigger of TMA in the early post-transplant setting.",
-      "publication_types": [
-        "Case Reports",
-        "Journal Article"
-      ],
-      "topics": [
-        "critical-care",
-        "infectious"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13889013/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:43219547",
-      "pmid": "43219547",
-      "doi": "10.1093/omcr/omag242",
-      "title": "Hyperbaric oxygen therapy for upper-extremity calciphylaxis in a Hemodialysis patient: a case report and literature review.",
-      "authors": [
-        "Siddiq A"
-      ],
-      "journal": "Oxford medical case reports",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "Calciphylaxis is an uncommon but frequently fatal occlusive microvascular disorder which usually affects patients with end stage renal disease and producing exquisitely painful necrotic ulcers. Upper-extremity and digital presentations are particularly unusual and may be diagnostically challenging because distal ischemia, infection, vasculitis, embolic disease and access-related steal can overlap clinically. We report a 39-year-old African American man with type 1 diabetes mellitus, end-stage renal disease on hemodialysis via a functioning right arteriovenous fistula, coronary disease after bypass surgery, hypertension, hyperlipidemia, chronic obstructive pulmonary disease and diabetic retinopathy who developed painful necrotic lesions of right thumb and fingers. Calciphylaxis was diagnosed clinically. He completed 43 hyperbaric oxygen therapy sessions at 40 feet of seawater (40 fsw; approximately 2.2 ATA), without toxicity. Pain decreased, lesions partially resolved and no progression occurred. This case supports hyperbaric oxygen therapy as a feasible adjacent when conventional calciphylaxis care is limited.",
-      "publication_types": [
-        "Case Reports",
-        "Journal Article"
-      ],
-      "topics": [
-        "endocrine",
-        "infectious",
-        "prevention",
-        "respiratory"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13889019/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:43217572",
-      "pmid": "43217572",
-      "doi": "10.1002/ccr3.74114",
-      "title": "Acute Common Hepatic Artery Thrombosis With Concurrent Acute Pancreatitis Despite Therapeutic Apixaban: A Case Report.",
-      "authors": [
-        "Khan N",
-        "Irtaza A",
-        "Israr F",
-        "Khan SY",
-        "Usman H"
-      ],
-      "journal": "Clinical case reports",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "Our case highlights two rare, clinically significant events: Spontaneous hepatic artery thrombosis occurring despite chronic apixaban therapy. Evidence-based management strategies are lacking, with treatment guided by clinician's apprehension and patient-specific factors. Although heparin based anticoagulation is reasonable, further research is needed to define optimal anticoagulation approaches in such cases.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "hematology"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13888403/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:43217527",
-      "pmid": "43217527",
-      "doi": "10.7759/cureus.121374",
-      "title": "Knowledge, Attitudes, and Practices Regarding Diabetic Retinopathy Screening Among Family Physicians Working in Saudi Arabia: A Cross-Sectional Study.",
-      "authors": [
-        "Alanazi BA",
-        "Aldawsari NA",
-        "Almuhaydili AO",
-        "Alangari AK",
-        "Alobidan A",
-        "Altamimi SM",
-        "Amer MG",
-        "Alsuliman MN"
-      ],
-      "journal": "Cureus",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "Background Diabetic retinopathy is a common microvascular complication of diabetes and one of the leading causes of avoidable blindness. Physicians involved in the treatment of patients with diabetes can help identify risk factors, provide advice to patients, and arrange ophthalmology consultations. Objective This study's objective is to assess knowledge of diabetic retinopathy, attitudes toward ophthalmology referral, and self-reported screening and referral practices among family physicians in Saudi Arabia. Methods A cross-sectional questionnaire-based survey was conducted among 326 family physicians. The questionnaire assessed demographic information, knowledge about diabetes-related diseases of the eyes, risk factors for diabetic retinopathy, symptoms and signs, treatment options, the necessity of referring patients with different types of diabetes to an ophthalmologist, and the frequency of performing eye exams and consultations. Knowledge score was calculated out of 100 and classified into low, average, and high categories. The associations between knowledge category and various demographic characteristics were tested using a chi-square test. Results The average knowledge score was 52.1, suggesting moderate knowledge among physicians. The knowledge category was statistically significantly associated with age (χ² = 48.78; p < 0.001), nationality (χ² = 9.28; p = 0.010), and years of clinical experience (χ² = 42.23; p < 0.001), but not gender (χ² = 4.28; p = 0.118). Almost all physicians (320 (98.2%)) identified uncontrolled blood glucose levels, the presence of diabetes for a long time (299 (91.7%)), and hypertension (281 (86.2%)) as risk factors for diabetic retinopathy; however, only a third (108 (33.1%)) pointed out that pregnancy was such a risk factor. Most physicians (295 (90.5%)) believed that patients with type 2 diabetes should immediately be referred to an ophthalmologist; there was no consensus concerning type 1 diabetes. At the same time, despite the fact that most of the physicians stated that they referred all their patients with diabetes to an ophthalmologist, less than half of the respondents admitted that they performed an eye exam at least once. Conclusion Family medicine physicians in Saudi Arabia showed moderate overall knowledge, with good recognition of major risk factors and of the need for referral in type 2 diabetes, but gaps in knowledge and eye-examination practice.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "endocrine",
-        "prevention"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13888378/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:43217474",
-      "pmid": "43217474",
-      "doi": "10.7759/cureus.121421",
-      "title": "Implementation of a Lean Real-Time Structured Reporting Workflow in Outpatient Vascular Ultrasound: A Blueprint for Operational Efficiency and Rapid Clinical Turnaround.",
-      "authors": [
-        "Oliveira A"
-      ],
-      "journal": "Cureus",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "Diagnostic delays in outpatient vascular ultrasound frequently stem from administrative bottlenecks, manual reporting backlogs, and fragmented communication with referring physicians, potentially delaying critical interventions such as anticoagulation for deep vein thrombosis or revascularization planning. This technical report describes the design, implementation, and 12-month operational metrics of a Lean healthcare workflow integrating pre-visit insurance eligibility verification and prior authorization, dedicated in-room medical scribes, guideline-based structured reporting, and instant digital and printed report delivery in a high-volume outpatient vascular imaging center. A four-stage standardized protocol was evaluated over 12 consecutive months (December 2025 to November 2026) across a three-room outpatient vascular diagnostic facility performing an average of 600 examinations per month (approximately 7,200 examinations over the evaluation period), tracking workflow metrics, including examination duration, post-scan report generation time, and total patient length of stay, without accessing individual patient clinical data. The standardized workflow reduced total patient length of stay from a historical institutional baseline of 60-90 minutes to a maximum of 30 minutes, representing a 50% to 67% reduction. Mean examination duration was 20 minutes, while post-scan report verification, printing, and signature required only 2 to 3 minutes while the patient dressed, achieving immediate report delivery to both patients and referring physicians at discharge. Integrating real-time structured reporting with in-room nursing scribes and pre-visit prior authorization eliminates administrative and reporting bottlenecks without compromising guideline adherence, offering a reproducible operational blueprint that may streamline front-end check-in workflows, reduce clerical burden, and facilitate timely clinical communication, although downstream clinical and economic outcomes were not directly evaluated.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "hematology"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13888273/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:43217340",
-      "pmid": "43217340",
-      "doi": "10.1002/fsn3.72686",
-      "title": "METS-IR as a Nutrition-Related Metabolic Marker for Mortality Risk Stratification in Adults With NAFLD.",
-      "authors": [
-        "Gu Y",
-        "Fang L",
-        "Song H",
-        "Shan X",
-        "Huang X",
-        "Yu H"
-      ],
-      "journal": "Food science & nutrition",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "Nonalcoholic fatty liver disease (NAFLD) is closely associated with insulin resistance (IR) and cardiovascular mortality. Because direct IR assessment is impractical in routine settings, surrogate IR indices are widely used. We compared four IR surrogates, including TyG, METS-IR, TG/HDL-C, and HOMA-IR, for predicting all-cause and cardiovascular mortality in adults with NAFLD. Adults aged ≥ 18 years with NAFLD, defined by a United States Fatty Liver Index score ≥ 30, were identified from NHANES 2001-2018. Mortality through 2019 was determined by linkage to the National Death Index. Associations were examined using survey-weighted Cox models. Restricted cubic splines, piecewise Cox models, and competing-risk models were used to assess non-linearity and cause-specific mortality. Machine-learning models evaluated incremental predictive value using cross-validation and temporal hold-out validation. GBD 2021 comparative risk assessment data were additionally used to contextualize the population-level contributions of metabolic and behavioral risk factors to NAFLD-related deaths and disability-adjusted life years. Among 2402 adults with NAFLD, 356 all-cause deaths and 119 cardiovascular deaths occurred during a mean follow-up of approximately 98 months. In fully adjusted Cox models, continuous METS-IR was not significantly associated with all-cause mortality (HR, 1.083; 95% CI, 0.966-1.213; p = 0.171) or cardiovascular mortality (HR, 1.008; 95% CI, 0.981-1.035; p = 0.580), and its quartile trends were also non-significant. Restricted cubic splines indicated non-linearity for METS-IR for all-cause (p for non-linearity = 0.006) and cardiovascular mortality (p for non-linearity = 0.043). An exploratory two-piecewise model identified an inflection point of 40.249, although the slopes above this point were not statistically significant. Adding METS-IR to the XGBoost baseline model increased the AUROC from 0.825 to 0.836 for all-cause mortality (p = 0.004) and from 0.817 to 0.831 for cardiovascular mortality (p = 0.045); the other indices showed no statistically significant AUROC increases over the baseline model. METS-IR showed non-linear associations with mortality, although linear Cox estimates were not statistically significant. It was also the only index to yield small, statistically significant AUROC gains in exploratory machine-learning analyses. Its non-linear pattern and potential threshold require prospective and external validation before clinical use.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "gastro-hepatology"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13887034/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:43217329",
-      "pmid": "43217329",
-      "doi": "10.1002/ccr3.74145",
-      "title": "Double Outlet Right Ventricle in a Neonate With Clinically Suspected Edwards Syndrome (Trisomy 18): A Case Report and Review of the Literature.",
-      "authors": [
-        "Okejomoe AO",
-        "Ishimwe MPS",
-        "Achiro K",
-        "Muhumuza A",
-        "Derrick A",
-        "Otto J",
-        "Otto KA",
-        "Adoch CO",
-        "Nteziyaremye T",
-        "Hakizimana T"
-      ],
-      "journal": "Clinical case reports",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "We report a preterm neonate with clinically suspected Edwards syndrome (Trisomy 18) who presented with severe intrauterine growth restriction, persistent fetal bradycardia, polyhydramnios, and multiple dysmorphic features, including clenched hands, overlapping fingers, micrognathia, and rocker-bottom feet. Postnatal echocardiography demonstrated a double outlet right ventricle associated with a large ventricular septal defect, atrial septal defect, patent foramen ovale, and patent ductus arteriosus. Edwards's syndrome was clinically suspected from the characteristic phenotype but remained unconfirmed because cytogenetic testing was unavailable. Echocardiography confirmed double outlet right ventricle and associated cardiac abnormalities. This case illustrates the diagnostic uncertainty and management challenges encountered when complex congenital heart disease coexists with a suspected chromosomal disorder in a resource-limited setting.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "congenital",
-        "imaging"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13887085/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:43216195",
-      "pmid": "43216195",
-      "doi": "10.1002/alz71968_005903",
-      "title": "Implementation of a Flexible Community‐informed Toolkit for Returning Amyloid Pet Results in CLARiTI.",
-      "authors": [
-        "Simone S",
-        "Rahman‐Filipiak A",
-        "Kohl H",
-        "Chin NC",
-        "Erickson C",
-        "Dickerson BC",
-        "Johnson S",
-        "Mormino EC",
-        "Clark L"
-      ],
-      "journal": "Alzheimer's & Dementia",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "BACKGROUND: The Consortium for Clarity in Alzheimer’s Disease and Related Dementias Through Imaging (CLARiTI) Return of Results (RoR) Core developed a flexible, community‐informed “Toolkit” for returning individual amyloid PET research results to participants across 37 study sites. This study presents preliminary findings on the implementation of the RoR protocol and Toolkit and RoR visit outcomes.\n\nMETHODS: Participants at CLARiTI sites offering return of results completed pre‐RoR procedures, including consent, indication of their preferences for learning results, and recommended psychological screening and safety measures. Participants who elected to receive results completed a RoR visit during which amyloid PET scan results were disclosed. Toolkit components were provided to all CLARiTI sites (e.g., educational resources, amyloid PET summary report, semi‐structured interview) and utilized as appropriate throughout the RoR process. Data on preferences, reasons for receiving or declining results, psychological measures, and preliminary outcomes of disclosure visits were collected.\n\nRESULTS: As of December 2025, 297 participants were consented to participate in CLARiTI with the option to learn amyloid PET results; of these, 83 participants completed pre‐RoR procedures. Most participants (96.4%, n = 80) elected to receive their amyloid PET results, with common reasons including learning more about personal health, engaging in treatments or research studies, and future planning. Pre‐RoR psychological measures indicated overall low levels of depressive and anxiety symptoms. Fifteen RoR visits were completed: ten with individuals with elevated amyloid, four with non‐elevated amyloid, and one with unknown amyloid status. RoR visits were conducted in person (60%) or virtually (33% video, 7% telephone), lasting an average of 66 minutes. Of the Toolkit materials provided, all 15 visits utilized the educational brochure and PET summary report; 13 utilized the semi‐structured interview, and 11 administered post‐RoR psychological screening. None of the visits provided materials on diagnosis, risk reduction, or patient/caregiver support.\n\nCONCLUSION: Preliminary findings suggest that participants are interested in learning their amyloid PET results and experience low psychological distress prior to disclosure. Sites are actively using the RoR Toolkit to guide RoR visits. Future analyses will examine outcomes across a larger sample, including Toolkit component usage, amyloid status distribution, and post‐RoR follow‐up outcomes.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "imaging"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13883857/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:43216193",
-      "pmid": "43216193",
-      "doi": "10.1002/alz71968_007065",
-      "title": "Exploring Patient and Care Partner Experiences on the Integration of Advanced Biomarkers in Alzheimer’s Disease Diagnosis.",
-      "authors": [
-        "Chalmers K",
-        "Crozier O",
-        "Maretzki M",
-        "Borrie MJ",
-        "Ploeg KV",
-        "Bhangu J",
-        "Elliott J"
-      ],
-      "journal": "Alzheimer's & Dementia",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "BACKGROUND: The use of biomarkers is transforming the Alzheimer’s Disease (AD) diagnosis process by allowing for a biological, rather than clinical, diagnosis, enabling identification at earlier stages of the disease. While the use of biomarkers to detect amyloid plaques and neurofibrillary tangles has been validated, access to imaging and fluid biomarkers in Canada remains limited. Research has yet to examine patient perspectives on the integration of biomarker testing in AD diagnosis. Furthermore, given the critical roles of care partners in navigating and managing an AD diagnosis, gathering their unique insights is essential. Thus, we aimed to explore patient and care partner experiences within a biomarker‐based diagnostic process to inform future clinical practice.\n\nMETHODS: This qualitative study was nested within a larger observational study (BioMIND NCT06843109) and focused on experiences with lumbar punctures and brain amyloid positron emission tomography (PET) scans. Semi‐structured interviews were conducted with 25 patients and 14 care partners after they received their diagnostic results. Interviews were conducted in‐person or via telephone, lasted 15–60 minutes, and were audio‐recorded and transcribed verbatim. Data were analyzed using thematic analysis with emergent coding.\n\nRESULTS: Participants were satisfied with the clinical utility and workflow of biomarker‐based AD diagnosis. A positive diagnostic experience was characterized by information‐sharing and the in‐person delivery of results, which facilitated patient‐provider communication. The use of visual aids, such as viewing one’s PET scan, enhanced diagnostic clarity and empowered patients to better understand their condition. Participants expressed the need for scheduled follow‐up appointments to provide time for reflection, question consideration, and the discussion of next steps in their disease management. To ensure the continuity of care, both patients and care partners emphasized the importance of sharing biomarker results with all providers within their circle of care.\n\nCONCLUSION: Patients and care partners valued the insights provided by advanced biomarker testing for AD diagnosis, noting that the depth of information facilitated the development of self‐management and advanced planning strategies. As biomarkers become increasingly integrated into AD diagnosis, it is essential for clinicians to prioritize in‐person diagnostic disclosure, structured follow‐up appointments, and integrating care across providers to support patient health outcomes.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "imaging"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13883420/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:43216188",
-      "pmid": "43216188",
-      "doi": "10.1002/alz71968_007375",
-      "title": "Caregiving Perceptions of Adult‐child and Spousal Caregivers Following Long‐term Care Placement of a Family Member with Dementia.",
-      "authors": [
-        "Han SG",
-        "Kim H",
-        "Paun O"
-      ],
-      "journal": "Alzheimer's & Dementia",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "BACKGROUND: Family members of persons with dementia continue to perceive themselves as primary caregivers even after placing their family members with dementia in long‐term care (LTC) facilities. This ongoing role perception contributes to increased negative emotions and chronic grief. Spousal and adult‐child caregivers may experience caregiving differently after LTC placement, yet little research has compared these groups. This secondary analysis explored caregiving perceptions, grief, and depressive symptoms among spousal and adult‐child caregivers after placement of their family member with dementia in LTC facilities.\n\nMETHODS: This cross‐sectional, descriptive study analyzed baseline data from two intervention trials focused on grief management among family caregivers of persons with dementia in LTC. Outcomes included: (1) caregiving perceptions (conflict with facility staff, role captivity, guilt, relationship loss), (2) grief (personal sacrifice burden, heartfelt sadness and longing, worry and felt isolation), and (3) depressive symptoms. These baseline data were derived from assessments of 159 caregivers using the Family Perceptions of Caregiving role (FPCR) scale, the Marwit‐Meuser Caregiver Grief Inventory, and the CES‐D 20‐item scale. Descriptive statistics and independent t‐tests of these results were conducted using SPSS version 31.0.\n\nRESULTS: Among 159 caregivers, 127 (79.9%) were adult children and 32 (20.1%) were spouses. Spousal caregivers (mean±standard deviation [M±SD] = 73.75±6.59) were significantly older than adult‐child caregivers (M±SD = 57.13±8.46; p < .01). While time since LTC placement did not differ by spousal and adult‐child groups (p ≥ .05), their emotional responses varied. Spousal caregivers reported significantly greater perceptions of relationship loss with their spouse with dementia compared with adult children (spouse: M±SD = 34.37±7.07 vs. adult child: M±SD = 30.32±7.91; p < .01). In contrast, adult child caregivers scored higher on the worry and felt isolation subscale of chronic grief than spousal caregivers (spouse: M±SD = 39.56±10.11 vs. adult child: M±SD = 45.31±13.91; p = 0.02). No significant differences were found for depressive symptoms between the two groups (p ≥ .05).\n\nCONCLUSION: Findings indicate that spousal and adult‐child caregivers experience different emotional challenges after placing a family member with dementia in LTC facilities. These distinct patterns highlight the importance of developing tailored interventions that address the unique grief and emotional needs of each caregiver group following LTC placement.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "research-methods"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13884183/",
       "source": "PubMed"
     }
   ]
