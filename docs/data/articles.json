@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T21:21:38.740052+00:00",
+  "generated_at": "2026-12-26T02:23:09.544969+00:00",
   "articles": [
     {
       "id": "pmid:43238220",
@@ -31796,6 +31796,262 @@
       "source": "PubMed"
     },
     {
+      "id": "pmid:42918385",
+      "pmid": "42918385",
+      "doi": "10.1016/j.ejphar.2026.179477",
+      "title": "Tetramethylpyrazine enhances angiogenesis in diabetic hindlimb ischemia by modulating the THBS1/PI3K/AKT signaling axis and reversing aberrant expression of MFN1/FIS1-related mitochondrial fusion-fission proteins.",
+      "authors": [
+        "Pan Y",
+        "Li S",
+        "Shan C",
+        "Song J",
+        "Yu Z",
+        "Shi R",
+        "Ye C",
+        "Ji X",
+        "Zhang B",
+        "Zhang Y",
+        "Chen B"
+      ],
+      "journal": "European journal of pharmacology",
+      "date": "2026-12-26",
+      "year": 2026,
+      "abstract": "BACKGROUND: Type 1 diabetes with hindlimb ischemia (T1DM-HLI) is a prevalent diabetic microvascular complication characterized by impaired angiogenesis. Tetramethylpyrazine (TMP) demonstrates therapeutic potential in vascular disorders, but its role in T1DM-HLI remains unclear.\n\nPURPOSE: This study investigates the protective effect of TMP on impaired angiogenesis in T1DM-HLI and underlying mechanisms.\n\nMETHODS: We evaluated TMP's effects on angiogenesis, oxidative stress, and mitochondrial fusion/fission balance in streptozotocin-induced and femoral artery-ligated T1DM-HLI mice and high-glucose-treated human umbilical vein endothelial cells (HUVECs). RNA sequencing identified key molecular mechanisms. Molecular docking predicted an interaction between TMP and thrombospondin-1 (THBS1). We show that TMP rescues impaired angiogenesis and disordered mitochondrial dynamics, effects possibly mediated through suppression of THBS1 and activation of the PI3K/AKT axis.\n\nRESULTS: TMP restored hindlimb perfusion and promoted vascular endothelial growth factor A (VEGFA)-driven angiogenesis in T1DM-HLI mice, while enhancing HUVEC proliferation, migration, and tube formation. It attenuated oxidative stress and reversed aberrant expression of proteins to mitochondrial fusion and fission. RNA sequencing revealed the THBS1/PI3K/AKT axis may play a central role in mediating the therapeutic effects of TMP. Molecular docking predicted a potential interaction between TMP and THBS1, identifying THBS1 as a candidate target of TMP. In vitro and in vivo experiments confirmed TMP treatment reduced THBS1 expression and increased PI3K and AKT phosphorylation.\n\nCONCLUSION: Our findings demonstrate that TMP may reverse dysregulated expression of mitochondrial fusion-fission proteins and enhance angiogenesis in T1DM-HLI by inhibiting THBS1 and activating the PI3K/AKT pathway, supporting TMP as a therapeutic candidate for diabetic hindlimb ischemia.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "endocrine"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:42918374",
+      "pmid": "42918374",
+      "doi": "10.1016/j.ejphar.2026.179447",
+      "title": "Sinomenine pretreatment ameliorates septic acute lung injury through α7 nicotinic acetylcholine receptor-dependent inhibition of glycocalyx degradation and endothelial-to-mesenchymal transition.",
+      "authors": [
+        "Zhao J",
+        "Zhang Y",
+        "Wu X",
+        "Wang Z",
+        "Liao J",
+        "Zou X",
+        "Yu J",
+        "Huang F"
+      ],
+      "journal": "European journal of pharmacology",
+      "date": "2026-12-26",
+      "year": 2026,
+      "abstract": "Sepsis is an organ dysfunction syndrome driven by microbial invasion, characterized by endothelial barrier damage, microcirculatory failure, and hyper-inflammation. Sinomenine (SIN), an alkaloid from Sinomenium acutum, has been demonstrated to alleviate sepsis by suppressing inflammation and modulating metabolism. However, its effects on the endothelial barrier and its underlying mechanisms remain to be fully elucidated. This study explores the effects of SIN on the endothelial glycocalyx and endothelial-mesenchymal transition (EndMT) in septic acute lung injury (ALI) and elucidates the critical role of the cholinergic anti-inflammatory pathway (CAP). The sepsis model was induced via cecal ligation and puncture, and cellular inflammation was modeled in HUVECs and RAW264.7 cells with LPS. IHC, ELISA, and Evans blue assay were employed to assess pulmonary glycocalyx degradation and vascular permeability. Molecular docking and Cellular Thermal Shift Assay (CETSA) were performed to validate the interaction between SIN and α7 nicotinic acetylcholine receptor. WB and qRT-PCR were used to detect CAP, EndMT, and inflammation markers. These assays showed that SIN can directly bind to α7 nicotinic acetylcholine receptor in a manner analogous to acetylcholine (ACh), while exhibiting a more sustained anti-inflammatory effect. SIN pretreatment activates the CAP by upregulating CAP-related molecules to inhibit the inflammatory response, downregulates the glycocalyx-degrading enzymes HPSE and MMP9 to reduce glycocalyx degradation, and inhibits TGF-β/NOX4-mediated EndMT. However, AAV6-mediated specific knockdown of pulmonary Chrna7 significantly weakened these effects. Collectively, our findings demonstrate that SIN pretreatment alleviates ALI and endothelial barrier damage by inhibiting α7 nicotinic acetylcholine receptor-dependent glycocalyx degradation and EndMT.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "critical-care"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:42918372",
+      "pmid": "42918372",
+      "doi": "10.1016/j.ejphar.2026.179472",
+      "title": "Pharmacological activation of vitamin D receptor by paricalcitol attenuates ferroptosis-associated myocardial injury after ischemia-reperfusion.",
+      "authors": [
+        "Ramiro-Ponce V",
+        "Fedichkina R",
+        "Martín-Nunes L",
+        "Prieto P",
+        "Fernández-Velasco M",
+        "Bueno-Sen A",
+        "Garrido A",
+        "Landauro-Vera R",
+        "Piedras MJ",
+        "Balsinde J",
+        "Boscá L",
+        "Delgado C"
+      ],
+      "journal": "European journal of pharmacology",
+      "date": "2026-12-26",
+      "year": 2026,
+      "abstract": "Ferroptosis is a regulated form of cell death driven by iron-dependent lipid peroxidation and characterized by oxidative damage to membrane phospholipids. Increasing evidence indicates that ferroptosis contributes to myocardial ischemia-reperfusion injury (MIRI), a condition that worsens cardiac damage following restoration of blood flow to the ischemic myocardium. This study aimed to investigate the role of ferroptosis in MIRI and to determine whether pharmacological activation of the vitamin D receptor (VDR) by paricalcitol modulates ferroptosis-associated cardiac injury. Myocardial ischemia-reperfusion was induced in mice by transient ligation of the left anterior descending coronary artery followed by reperfusion. Cardiac function was evaluated by cardiac magnetic resonance imaging. Ferroptosis-related pathways were analyzed through transcriptional profiling of antioxidant and iron-regulating genes, lipidomic assessment of oxidized phospholipid species, and ultrastructural mitochondrial evaluation. Complementary in vitro experiments were performed using human AC16 cardiomyocyte-like cells under ferroptotic stress. Ischemia-reperfusion led to a sustained deterioration of cardiac structure and function and induced several alterations consistent with ferroptosis activation, including changes in ferroptosis-related gene expression, accumulation of oxidized phospholipid species, and mitochondrial structural abnormalities. Pharmacological activation of VDR by paricalcitol attenuated ferroptosis-related transcriptional alterations, reduced lipid peroxidation, and mitigated mitochondrial structural damage, collectively limiting ferroptosis-associated cardiomyocyte injury and early ventricular dilation and systolic dysfunction. These findings suggest that VDR activation limits ferroptosis-associated cardiac injury during myocardial ischemia-reperfusion and may represent a pharmacologically relevant strategy to mitigate cardiac damage linked to ferroptosis.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "imaging"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:42750566",
+      "pmid": "42750566",
+      "doi": "10.1093/imammb/dqag011",
+      "title": "The role and source of respiratory heart rate variability: exploration using mathematical models of heart rate regulation and blood circulation.",
+      "authors": [
+        "Ai W",
+        "Gibbs A",
+        "Paton JFR",
+        "Ben-Tal A"
+      ],
+      "journal": "Mathematical medicine and biology : a journal of the IMA",
+      "date": "2026-12-26",
+      "year": 2026,
+      "abstract": "Respiratory heart rate variability (RespHRV), also known as respiratory sinus arrhythmia, is a healthy variation of heart rate (HR) whereby HR increases during inhalation and decreases during exhalation. Although RespHRV has long been used as a prognostic indicator of heart health, several hypotheses have been suggested for its physiological benefits. The aim of this study was to test the hypothesis that RespHRV minimizes the work done by the left ventricle of the heart while maintaining physiological levels of carbon dioxide in the blood. To do this, we coupled a previously published mathematical model of HR control, which includes a model of the lungs and gas exchange, with two different mechanical models of blood circulation. This allowed us to calculate the work done by the left ventricle of the heart from its pressure and volume and study the effects of different models of heart contraction, which could not have been done previously. We found that although the central respiratory modulation of HR is the main source of RespHRV in our model, changes in the intrathoracic pressure also have a sizeable effect on RespHRV. The two models of heart contraction led to different responses when the effect of the intrathoracic pressure on blood flow was removed from the models, providing a potential way to test the models experimentally. We calculated the work done by the left ventricle of the heart over a whole interval or beat-by-beat and although the two work calculation methods gave a value of RespHRV for which a minimum work exists, the beat-by-beat calculations gave lower values, closer to physiological values.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "electrophysiology"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:42547458",
+      "pmid": "42547458",
+      "doi": "10.1093/imammb/dqag008",
+      "title": "Deformable registration of MRA and 4D Flow images to facilitate the estimation of flow properties within large blood vessels.",
+      "authors": [
+        "Lior D",
+        "Rusin CG",
+        "Weigand J",
+        "Montez KV",
+        "Wang Y",
+        "Molossi S",
+        "Penny DJ",
+        "Puelz C"
+      ],
+      "journal": "Mathematical medicine and biology : a journal of the IMA",
+      "date": "2026-12-26",
+      "year": 2026,
+      "abstract": "A method is presented for registering magnetic resonance angiography (MRA) and 4D Flow images of large blood vessels (e.g. aorta, brachiocephalic, left common carotid and left subclavian) with the aim of combining information from both modalities to calculate blood flow properties within these vessels. In particular, the vessel surface segmented from an MRA image is aligned with the blood velocity field extracted from a corresponding 4D Flow image. The registration algorithm is driven by aligning vessel centerlines extracted from the two images. The proposed method is robust to small deformations, partial omissions of vessel surfaces and noise in the blood velocity field. It is tested on image pairs from 8 patients with single-ventricle physiology. The quality of the resulting alignment is assessed using $(i)$ histograms of distances between corresponding vessel centerlines, $(ii)$ estimates of blood flow using the aligned and unaligned segmentations (as extracted from the MRA image) and $(iii)$ visual comparisons of the aligned and unaligned segmentations together with the (possibly deficient) segmentation extracted from the corresponding 4D Flow image. Following registration, medians of the distance histograms between corresponding centerlines decrease by an average of 80.6%, blood flow estimates at systole increase at all three measured locations along the aorta for every patient and visualizations show a significant improvement in the alignment between corresponding segmentations.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "congenital"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43241581",
+      "pmid": "43241581",
+      "doi": "10.1109/TVCG.2026.3767977",
+      "title": "Conveying Causality through Visualization: A Survey of Visual Causal Inference.",
+      "authors": [
+        "Wang AZ",
+        "Borland D",
+        "Gotz D"
+      ],
+      "journal": "IEEE transactions on visualization and computer graphics",
+      "date": "2026-12-25",
+      "year": 2026,
+      "abstract": "While data visualization has historically focused on revealing frequencies, correlations, and other descriptive patterns, relying on descriptive statistics alone during exploratory data analysis may lead to spurious conclusions. Consequently, Visual Causal Inference (VCI) has emerged as a critical research topic, combining data visualization, an understanding of human perception and cognition, human-computer interaction, and the rigor of statistical causal inference and modeling. Reflecting the broad applicability of such work, the literature surrounding VCI has addressed a variety of research questions, fragmented across different contribution types, venues, and application domains. This paper provides the first systematic review of the VCI landscape and proposes a taxonomy for structuring the domain across three core categories: the Structural Pillar, examining interactive visual analytics techniques with a graphical structure presenting causal structures; the Augmentative Pillar, exploring techniques to estimate causal effects using auxiliary representations; and the Cognitive Pillar, studying how humans perceive and comprehend causality from visualizations. By synthesizing these areas, we map the current design space and identify critical gaps and emerging opportunities in VCI, calling for future actions in unifying the pillars, navigating design trade-offs, and bridging the evaluation gap for better visual communication of causality.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "research-methods"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43241575",
+      "pmid": "43241575",
+      "doi": "10.1109/TVCG.2026.3767978",
+      "title": "Mixed Uncertainty in One View: Co-Visualizing Statistical Variability and Qualitative Confidence.",
+      "authors": [
+        "Fygenson R",
+        "Padilla L",
+        "Matzen LE"
+      ],
+      "journal": "IEEE transactions on visualization and computer graphics",
+      "date": "2026-12-25",
+      "year": 2026,
+      "abstract": "Forecasting involves multiple forms of uncertainty, including both uncertainties that can be quantified directly (quantitative uncertainty) and those that must be expressed through experts' subjective judgments about the forecast and its context (qualitative confidence). Past work has established that conveying both quantitative uncertainty and qualitative confidence in forecasts can alter readers' decision making, but little research investigates the impact of how these forms of uncertainty are presented. In this work, we present three preregistered human-subjects studies (total $n$ = 923) on how different methods of visualizing qualitative uncertainty alongside line charts' confidence intervals affects non-experts' decision making. In particular, we investigate representing qualitative uncertainty separately via text and icons, and integrated into quantitative confidence intervals via color, transparency, and a blurred stroke design. In Experiment 1, we confirm that showing qualitative confidence alongside statistical variability can change patterns of decision making, replicating findings from previous work in the new context of time-series line charts. In Experiments 2 and 3, we find several non-textual encoding techniques that produce similar effects in participants' incorporation of qualitative confidence into their judgments. Our findings suggest actionable guidelines for visualization designers who seek to represent multiple forms of uncertainty for a single line chart forecast.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "neurology"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43241530",
+      "pmid": "43241530",
+      "doi": "10.1111/jocn.70715",
+      "title": "From Mobility Level to Trajectory: Mobility in the First 72 Hours of Intensive Care and Its Association With Clinical Outcomes.",
+      "authors": [
+        "Chen M",
+        "Peng Y",
+        "Chen X",
+        "Xia Q",
+        "Xu S",
+        "Wang M",
+        "Liu D",
+        "Kang Y",
+        "Yang T",
+        "Tao S"
+      ],
+      "journal": "Journal of clinical nursing",
+      "date": "2026-12-25",
+      "year": 2026,
+      "abstract": "AIM: To describe early mobility attainment and trajectories and examine clinical correlates and outcomes.\n\nDESIGN: Retrospective cohort study.\n\nMETHODS: We analysed 7495 adults in the Medical Information Mart for Intensive Care IV database, version 3.1. Maximum Johns Hopkins Highest Level of Mobility scores were recorded across six 12 h windows. Regression examined attainment of a score of at least three. Latent class models identified trajectories among patients reaching this threshold. Multivariable models assessed 30 and 90-day mortality after the 72 h landmark, non-home discharge and trajectory membership. Multiple imputation and sensitivity analyses were used.\n\nRESULTS: Of 7495 patients, 3913 (52.2%) attained the threshold. Four trajectories emerged: low-level gradual improvement (48.9%), declining mobility (10.5%), rapid sustained improvement (32.1%), and sustained high mobility (8.5%). Declining mobility was associated with higher mortality, whereas rapid sustained improvement was associated with lower mortality and lower odds of non-home discharge. Higher Sequential Organ Failure Assessment scores, respiratory rates, and cerebrovascular disease history were associated with less frequent attainment; higher consciousness scores with more frequent attainment.\n\nCONCLUSION: Early ICU mobility varied in level and direction. Decline after initial threshold attainment was associated with higher mortality, whereas rapid improvement was associated with favourable outcomes. Serial assessments may inform individualised rehabilitation evaluation.\n\nIMPLICATIONS FOR THE PROFESSION AND/OR PATIENT CARE: Serial assessments may help nurses identify mobility decline and reassess rehabilitation needs.\n\nIMPACT: Single assessments overlook change. Distinct trajectories showed different outcomes. Findings may inform nurses caring for critically ill adults.\n\nREPORTING METHOD: We followed Strengthening the reporting of observational studies in epidemiology guidelines for cohort studies.\n\nPATIENT OR PUBLIC CONTRIBUTION: No patients or public representatives participated in this de-identified secondary analysis.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "critical-care"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43241529",
+      "pmid": "43241529",
+      "doi": "10.1111/jocn.70729",
+      "title": "Primary Healthcare Visits and the Prevalence of Nurse Visits Among Patients With Heart Failure: A Register-Based Study.",
+      "authors": [
+        "Kiljo M",
+        "Lahtinen M",
+        "Kääriäinen M",
+        "Junttila J",
+        "Lauri T",
+        "Keränen J",
+        "Sneck S",
+        "Rajala M"
+      ],
+      "journal": "Journal of clinical nursing",
+      "date": "2026-12-25",
+      "year": 2026,
+      "abstract": "BACKGROUND: Regular treatment prevents exacerbations and hospitalisations in patients with heart failure. National current care guidelines recognise cardiac nurses' role, yet many patients lack primary care follow-up.\n\nAIM: To describe the frequency and nature of primary care visits and nurse visits among patients with heart failure and examine associations between nurse visits and urgent care visits and/or ward admissions.\n\nDESIGN: A retrospective register-based study.\n\nMETHODS: Data comprised 2124 encounters involving 466 patients with nurses and doctors at two health centres during 2020-2022. Data were analysed descriptively and using cross-tabulations.\n\nRESULTS: Patients with heart failure visited doctors more often than nurses in primary care. Nurse follow-up was inconsistently arranged and documented across the centres. At one centre, a smaller proportion of patients with documented nurse follow-up had an urgent care visit or ward admission than those without documented follow-up. This comparison was unadjusted. Documentation practices varied between centres.\n\nCONCLUSION: Cardiac nurse management of patients with heart failure in primary care does not always align with national current care guidelines.\n\nIMPLICATIONS FOR THE PROFESSION AND/OR PATIENT CARE: Regular check-ups are crucial to prevent urgent care visits and ward admissions.\n\nIMPACT: Patients with heart failure may experience avoidable urgent care visits and ward admissions during exacerbations because of limited engagement in nurse-led disease management and self-care. Although such care reduces hospitalisations and premature deaths, patients rarely use it. Raising awareness may improve treatment and support healthcare professionals.\n\nREPORTING METHOD: The study followed EQUATOR guidelines and used the STROBE checklist.\n\nPATIENT OR PUBLIC CONTRIBUTION: No patient or public contribution.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "heart-failure"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
       "id": "pmid:43241527",
       "pmid": "43241527",
       "doi": "10.1002/lary.71140",
@@ -43175,6 +43431,31 @@
       ],
       "topics": [
         "clinical-trials"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43241613",
+      "pmid": "43241613",
+      "doi": "10.4103/aam.aam_1194_26",
+      "title": "Occupational Pesticide Exposure and its Association with Depression, Anxiety, and Stress among Farm Workers in Rural Chengalpattu District, Tamil Nadu.",
+      "authors": [
+        "Kumar MP",
+        "Pradeep MVM",
+        "Easwarr C",
+        "Bincy K"
+      ],
+      "journal": "Annals of African medicine",
+      "date": "2026-12-23",
+      "year": 2026,
+      "abstract": "BACKGROUND: Agricultural workers exposure to pesticides while work is a serious public health concern, especially in poorer nations where protective gear is frequently insufficient. Long-term exposure to pesticides has been linked to negative mental health consequences, such as stress, anxiety, and depression.\n\nOBJECTIVES: To assess the association between occupational pesticide exposure and depression, anxiety, and stress among farm workers in rural chengalpattu district, Tamilnadu.\n\nMETHODOLOGY: 408 farm workers in rural areas in Tamil Nadu's Chengalpattu district participated in a community-based cross-sectional survey. Multistage simple random sampling with probability related to size was used to choose participants. A pretested structured questionnaire was used to gather information on sociodemographic traits, occupational pesticide exposure, pesticide handling procedures, and the usage of personal protective equipment (PPE). The Depression Anxiety Stress Scale-21 was used to evaluate mental health outcomes. Descriptive statistics, the Chi-square test, and multivariable logistic regression were used to examine the data.\n\nRESULTS: Anxiety, depression, and stress were prevalent at 28.9%, 26.2%, and 23.5%, respectively. Adverse mental health outcomes were strongly correlated with prolonged pesticide exposure (>60 days/year) (adjusted odds ratio [AOR]: 1.83; 95% confidence interval [CI]: 1.15-2.91). Age over 50 (AOR: 1.78; 95% CI: 1.12-2.84), smoking (AOR: 1.56; 95% CI: 1.01-2.42), alcohol use (AOR: 1.49; 95% CI: 1.02-2.18), and not using PPE (AOR: 1.42; 95% CI: 1.03-3.25) were additional significant predictors.\n\nCONCLUSION: Agricultural workers' exposure to pesticides at work is strongly linked to stress, anxiety, and depression, underscoring the need for better occupational safety protocols and mental health screening initiatives.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "research-methods"
       ],
       "has_full_text": false,
       "full_text_url": null,
@@ -59456,7 +59737,7 @@
       "journal": "Journal of cardiovascular pharmacology",
       "date": "2026-12-22",
       "year": 2026,
-      "abstract": "Previous studies have demonstrated notable sex-based differences in atrial fibrillation (AF) across multiple dimensions. However, the differences in the transcriptome characteristics related to sex in AF have remained elusive. In our study, RNA sequencing and transcriptomic analyses were performed on peripheral blood leukocytes from 18 patients, and the scRNA-seq dataset (GSE224959) of left atrial appendage tissues from AF patients was obtained from the Gene Expression Omnibus (GEO). The results were then validated through RT-qPCR in a subsequent cohort. Our findings suggested that sex-related differences in peripheral blood transcriptomic profiles and associated biological pathways among patients with AF. Genes upregulated in females, including CLC and EGR1, appeared to be enriched in macrophage-related functions, whereas genes upregulated in males, such as DUSP1, were associated with inflammation. Single-cell analysis revealed sex-related differences in non-cardiomyocyte composition in left atrial appendage tissues from patients with AF. Communication analysis found that the number and the intensity of cellular interactions in male AF samples were lower than those in female AF samples, such as CD46 signaling pathways. Drug repositioning analysis suggested that several computationally predicted drug candidates, including digoxin and propantheline, may have potential sex-dependent effects in AF. These results revealed molecular differences in the pathogenesis of AF between male and female patients, which provides a theoretical basis for understanding sex differences in AF.",
+      "abstract": "Previous studies have demonstrated notable sex-based differences in atrial fibrillation (AF) across multiple dimensions. However, the differences in the transcriptome characteristics related to sex in AF have remained elusive. In our study, RNA sequencing and transcriptomic analyses were performed on peripheral blood leukocytes from 18 patients, and the scRNA-seq dataset (GSE224959) of left atrial appendage tissues from AF patients was obtained from the Gene Expression Omnibus (GEO). The results were then validated through RT-qPCR in a subsequent cohort. Our findings suggested that sex-related differences in peripheral blood transcriptomic profiles and associated biological pathways among patients with AF. Genes upregulated in females, including CLC and EGR1 , appeared to be enriched in macrophage-related functions, whereas genes upregulated in males, such as DUSP1 , were associated with inflammation. Single-cell analysis revealed sex-related differences in non-cardiomyocyte composition in left atrial appendage tissues from patients with AF. Communication analysis found that the number and the intensity of cellular interactions in male AF samples were lower than those in female AF samples, such as CD46 signaling pathways. Drug repositioning analysis suggested that several computationally predicted drug candidates, including digoxin and propantheline, may have potential sex-dependent effects in AF. These results revealed molecular differences in the pathogenesis of AF between male and female patients, which provides a theoretical basis for understanding sex differences in AF.",
       "publication_types": [
         "Journal Article"
       ],
@@ -59486,7 +59767,7 @@
       "journal": "Therapeutic drug monitoring",
       "date": "2026-12-22",
       "year": 2026,
-      "abstract": "BACKGROUND: Cardiac cachexia, a catabolic state frequently observed in patients with heart failure, may alter the pharmacokinetics of edoxaban and increase bleeding risk. Our aim was to evaluate the plasma concentrations of edoxaban and its metabolites in patients with cardiac cachexia and investigate their relationship with bleeding risk.\n\nMETHODS: Forty-four patients receiving edoxaban were enrolled in this study. The steady-state trough concentrations of edoxaban, M4, and M6 were measured using high-performance liquid chromatography-tandem mass spectrometry. Associations among plasma concentrations, cytochrome P450 (CYP) 3A5 genotype, cardiac cachexia according to Evans criteria, and bleeding events during a maximum follow-up period of 3 years were assessed using nonparametric methods and Cox regression.\n\nRESULTS: The median follow-up period was 0.74 years. Thirteen patients (29.5%) who met the criteria for cardiac cachexia had significantly higher total active anticoagulant levels (edoxaban plus M4; 15.1 × 10-8 mol/L versus 9.6 × 10-8 mol/L, P = 0.047). CYP3A5 was not associated with edoxaban pharmacokinetics. The total active anticoagulant level was significantly higher in patients who experienced major bleeding. In multivariable Cox regression, cardiac cachexia (adjusted hazard ratio [aHR]: 4.09, 95% confidence interval [CI], 1.17-14.3), absolute concentration of edoxaban (aHR: 1.18, 95% CI, 1.03-1.35), and absolute concentration of edoxaban plus M4 (aHR: 1.13, 95% CI, 1.03-1.24) were independently associated with clinically relevant bleeding (CRB). The concordance index for predicting CRB was 0.667 for cardiac cachexia, 0.793 for absolute concentration of edoxaban, and 0.802 for the absolute concentration of edoxaban plus M4.\n\nCONCLUSIONS: Patients with cardiac cachexia had higher active anticoagulant exposure and more bleeding events. Careful interpretation of drug levels and anticoagulant management may be required in patients with cachexia receiving edoxaban.",
+      "abstract": "BACKGROUND: Cardiac cachexia, a catabolic state frequently observed in patients with heart failure, may alter the pharmacokinetics of edoxaban and increase bleeding risk. Our aim was to evaluate the plasma concentrations of edoxaban and its metabolites in patients with cardiac cachexia and investigate their relationship with bleeding risk.\n\nMETHODS: Forty-four patients receiving edoxaban were enrolled in this study. The steady-state trough concentrations of edoxaban, M4, and M6 were measured using high-performance liquid chromatography-tandem mass spectrometry. Associations among plasma concentrations, cytochrome P450 ( CYP ) 3A5 genotype, cardiac cachexia according to Evans criteria, and bleeding events during a maximum follow-up period of 3 years were assessed using nonparametric methods and Cox regression.\n\nRESULTS: The median follow-up period was 0.74 years. Thirteen patients (29.5%) who met the criteria for cardiac cachexia had significantly higher total active anticoagulant levels (edoxaban plus M4; 15.1 × 10 -8 mol/L versus 9.6 × 10 -8 mol/L, P = 0.047). CYP3A5 was not associated with edoxaban pharmacokinetics. The total active anticoagulant level was significantly higher in patients who experienced major bleeding. In multivariable Cox regression, cardiac cachexia (adjusted hazard ratio [aHR]: 4.09, 95% confidence interval [CI], 1.17-14.3), absolute concentration of edoxaban (aHR: 1.18, 95% CI, 1.03-1.35), and absolute concentration of edoxaban plus M4 (aHR: 1.13, 95% CI, 1.03-1.24) were independently associated with clinically relevant bleeding (CRB). The concordance index for predicting CRB was 0.667 for cardiac cachexia, 0.793 for absolute concentration of edoxaban, and 0.802 for the absolute concentration of edoxaban plus M4.\n\nCONCLUSIONS: Patients with cardiac cachexia had higher active anticoagulant exposure and more bleeding events. Careful interpretation of drug levels and anticoagulant management may be required in patients with cachexia receiving edoxaban.",
       "publication_types": [
         "Journal Article"
       ],
@@ -59573,7 +59854,7 @@
       "journal": "Kidney360",
       "date": "2026-12-22",
       "year": 2026,
-      "abstract": "BACKGROUND: Thailand's peritoneal dialysis (PD)-First policy expanded access to kidney replacement therapy, but whether nephrology training kept pace is unknown. We evaluated self-perceived procedural competency among Thai nephrologists by the policy era in which they trained.\n\nMETHODS: We surveyed Thai nephrologists who completed fellowship training between 1995 and 2024. Self-perceived competency across six procedural domains was recorded on a 4-level ordinal scale. Respondents were stratified by graduation era relative to national dialysis policy: before 2008, 2008-2022 (PD-First), and after 2022. Associations were estimated using ordered logistic regression adjusted for sex, training region, and hospital type.\n\nRESULTS: Of 746 eligible nephrologists invited individually by email, 193 completed the survey (response rate, 26%); 7 graduated before 2008, 135 during 2008-2022, and 51 after 2022. Independent-level competency was reported by 28% for non-tunneled and 40% for tunneled hemodialysis catheter insertion, 34% for kidney biopsy, 37% for point-of-care ultrasound (POCUS), 47% for acute and 58% for elective PD catheter insertion. Compared with 2008-2022 graduates, post-2022 graduates reported lower competency in POCUS (adjusted odds ratio [OR], 0.26; 95% confidence interval [CI], 0.12 to 0.54; p<0.001) and higher competency in elective PD catheter insertion (adjusted OR, 2.41; 95% CI, 1.19 to 4.91; p=0.02). Only POCUS met the Bonferroni-corrected threshold (p<0.008). Fifteen percent of respondents reported an on-site kidney pathologist.\n\nCONCLUSIONS: Procedural readiness in Thailand's nephrology workforce varied by graduation era. The study could not separate the associations with graduation era and years in practice. Competency-based national training standards are needed so that dialysis policy is matched by workforce capability.",
+      "abstract": "BACKGROUND: Thailand's peritoneal dialysis (PD)-First policy expanded access to kidney replacement therapy, but whether nephrology training kept pace is unknown. We evaluated self-perceived procedural competency among Thai nephrologists by the policy era in which they trained.\n\nMETHODS: We surveyed Thai nephrologists who completed fellowship training between 1995 and 2024. Self-perceived competency across six procedural domains was recorded on a 4-level ordinal scale. Respondents were stratified by graduation era relative to national dialysis policy: before 2008, 2008-2022 (PD-First), and after 2022. Associations were estimated using ordered logistic regression adjusted for sex, training region, and hospital type.\n\nRESULTS: Of 746 eligible nephrologists invited individually by email, 193 completed the survey (response rate, 26%); 7 graduated before 2008, 135 during 2008-2022, and 51 after 2022. Independent-level competency was reported by 28% for non-tunneled and 40% for tunneled hemodialysis catheter insertion, 34% for kidney biopsy, 37% for point-of-care ultrasound (POCUS), 47% for acute and 58% for elective PD catheter insertion. Compared with 2008-2022 graduates, post-2022 graduates reported lower competency in POCUS (adjusted odds ratio [OR], 0.26; 95% confidence interval [CI], 0.12 to 0.54; p <0.001) and higher competency in elective PD catheter insertion (adjusted OR, 2.41; 95% CI, 1.19 to 4.91; p =0.02). Only POCUS met the Bonferroni-corrected threshold ( p <0.008). Fifteen percent of respondents reported an on-site kidney pathologist.\n\nCONCLUSIONS: Procedural readiness in Thailand's nephrology workforce varied by graduation era. The study could not separate the associations with graduation era and years in practice. Competency-based national training standards are needed so that dialysis policy is matched by workforce capability.",
       "publication_types": [
         "Journal Article"
       ],
@@ -59603,7 +59884,7 @@
       "journal": "Kidney360",
       "date": "2026-12-22",
       "year": 2026,
-      "abstract": "BACKGROUND: CKD is associated with increased risks of cardiovascular disease, kidney failure, and death. However, contemporary population-level estimates of incident CKD vary widely and may depend on outcome definitions and testing practices.\n\nMETHODS: We conducted a retrospective population-based cohort study of adults in Ontario, Canada (aged ≥18 years) with an outpatient eGFR ≥60 mL/min/1.73 m2 between January 1, 2009, and December 31, 2019. Incident CKD was defined as a single outpatient eGFR <60 mL/min/1.73 m2 occurring ≥90 days after cohort entry. A secondary definition incorporated repeat eGFR measurements and/or albuminuria (albumin-to-creatinine ratio [ACR] ≥30 mg/g). Three-year cumulative incidence was estimated overall and stratified by age, sex, comorbidities (diabetes, hypertension), and geographic region.\n\nRESULTS: Among 7.9 million adults (54% women; mean age 44 years), 669,957 (8%) developed incident CKD during a median follow-up of 7.9 years. The three-year cumulative incidence of CKD defined by a single eGFR <60 mL/min/1.73 m2 was 3%. Incidence was higher among women, increased markedly with age, and was greater among individuals with diabetes (8% vs 2%), hypertension (5% vs 2%), and those residing in rural regions (4% vs 2%). Among those with repeat eGFR and ACR testing, the three-year cumulative incidence of CKD was substantially higher at 14% across all subgroups.\n\nCONCLUSIONS: In this population-based study, approximately 1 in 40 adults developed CKD within three years when defined by a single eGFR measure. Observed CKD incidence varied more than five-fold according to testing intensity and outcome definitions, illustrating the influence of healthcare utilization on population-level CKD estimates.",
+      "abstract": "BACKGROUND: CKD is associated with increased risks of cardiovascular disease, kidney failure, and death. However, contemporary population-level estimates of incident CKD vary widely and may depend on outcome definitions and testing practices.\n\nMETHODS: We conducted a retrospective population-based cohort study of adults in Ontario, Canada (aged ≥18 years) with an outpatient eGFR ≥60 mL/min/1.73 m 2 between January 1, 2009, and December 31, 2019. Incident CKD was defined as a single outpatient eGFR <60 mL/min/1.73 m 2 occurring ≥90 days after cohort entry. A secondary definition incorporated repeat eGFR measurements and/or albuminuria (albumin-to-creatinine ratio [ACR] ≥30 mg/g). Three-year cumulative incidence was estimated overall and stratified by age, sex, comorbidities (diabetes, hypertension), and geographic region.\n\nRESULTS: Among 7.9 million adults (54% women; mean age 44 years), 669,957 (8%) developed incident CKD during a median follow-up of 7.9 years. The three-year cumulative incidence of CKD defined by a single eGFR <60 mL/min/1.73 m 2 was 3%. Incidence was higher among women, increased markedly with age, and was greater among individuals with diabetes (8% vs 2%), hypertension (5% vs 2%), and those residing in rural regions (4% vs 2%). Among those with repeat eGFR and ACR testing, the three-year cumulative incidence of CKD was substantially higher at 14% across all subgroups.\n\nCONCLUSIONS: In this population-based study, approximately 1 in 40 adults developed CKD within three years when defined by a single eGFR measure. Observed CKD incidence varied more than five-fold according to testing intensity and outcome definitions, illustrating the influence of healthcare utilization on population-level CKD estimates.",
       "publication_types": [
         "Journal Article"
       ],
@@ -359522,306 +359803,6 @@
       ],
       "has_full_text": true,
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13893068/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:43225780",
-      "pmid": "43225780",
-      "doi": "10.1093/ehjcr/ytag926",
-      "title": "The silenced septum: a case report of fatal acute myocardial infarction presenting as left bundle branch pacemaker dysfunction.",
-      "authors": [
-        "Scheffold A",
-        "Tanner H",
-        "Noti F",
-        "Bär S"
-      ],
-      "journal": "European heart journal. Case reports",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "BACKGROUND: Conduction system pacing, particularly left bundle branch pacing, has become the preferred approach for patients requiring permanent pacing for atrioventricular block, due to near-physiological ventricular stimulation. Loss of ventricular capture from acute myocardial infarction at the pacing site is rare but increasingly recognized, previously reported mainly with right ventricular, atrial, and His-bundle systems.\n\nCASE SUMMARY: An 89-year-old man with a left bundle branch pacemaker implanted 3 years earlier for complete atrioventricular block was found unresponsive at home with recurrent syncopes and treated prehospital with external pacing for presumed pacemaker dysfunction. Interrogation at the referring hospital confirmed complete loss of ventricular capture and sensing, prompting referral to our centre for presumed device dysfunction. During helicopter transfer, a ventricular tachycardia restored an effective rhythm while chest pain progressed. On arrival in cardiogenic shock, coronary angiography revealed occlusion of the proximal left anterior descending artery in the pacing lead's territory. Intervention restored flow to the mid-vessel. Reinterrogation at 48 h showed capture only at a markedly increased threshold, with sensing still absent. Higher-output reprogramming improved haemodynamics, but recurrent arrhythmias ultimately proved fatal within 4 days of admission.\n\nDISCUSSION: This case illustrated how acute myocardial infarction in a patient with left bundle branch pacing can present primarily as complete loss of capture and sensing, mistaken for device malfunction. Sensing remained absent even after capture partially recovered, a combination not previously reported in left bundle branch pacing. Unexplained pacing failure should prompt immediate suspicion of ischaemia and early angiography. Survivor bias may conceal a higher true incidence.",
-      "publication_types": [
-        "Case Reports",
-        "Journal Article"
-      ],
-      "topics": [
-        "electrophysiology"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13892972/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:43225763",
-      "pmid": "43225763",
-      "doi": "10.1093/ofid/ofag759",
-      "title": "Low T-cell Responses to Phytohemagglutinin Are Associated With Increased Viral Infection Risk Early After CAR-T-cell Therapy.",
-      "authors": [
-        "Peracchi F",
-        "Xie H",
-        "Sekhon MK",
-        "Munoz J",
-        "Briggs M",
-        "Chalal C",
-        "Leisenring W",
-        "Mazyar S",
-        "Stevens-Ayers TL",
-        "Boeckh MJ",
-        "Kampouri E",
-        "Hill JA"
-      ],
-      "journal": "Open forum infectious diseases",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "BACKGROUND: Chimeric antigen receptor-T-cell therapy (CARTx) recipients are at high infection risk. T-cell responses to phytohemagglutinin (PHA), used as a positive control in Enzyme-Linked ImmunoSpot (ELISpot) assays, may serve as a pathogen-agnostic marker of T-cell function to quantify immunosuppression state and guide risk stratification.\n\nMETHODS: We prospectively enrolled CMV-seropositive patients treated with CARTx for hematologic malignancies at Fred Hutch Cancer Center. Peripheral blood mononuclear cells were collected at baseline, week-2, and week-4 post-CARTx. T-cell responses to PHA were quantified using an interferon-γ release ELISpot assay (T-SPOT®.CMV). Low PHA responses were defined as spot counts below the first quartile. Infections were prospectively captured using standardized criteria. CMV and HHV-6 PCR testing were performed weekly for up to 12 weeks post-CARTx. Low PHA responses were evaluated as a risk factor for viral infection using adjusted Cox proportional hazards models.\n\nRESULTS: Eighty-four patients, receiving 89 CARTx were enrolled. Forty-eight viral infections were reported in 38 patients within 12 weeks post-CARTx (cumulative incidence, 42.7%; 95% confidence interval [CI], 32.4%-53.0%). CMV reactivation was the most frequent viral infection (n = 22, 46%), followed by respiratory viruses (n = 15, 31%). PHA responses reached a nadir at week-2 post-CARTx. Participants with low responses at this time point had the highest incidence of viral infections (65%). In multivariable models, low PHA response at week-2 post-CARTx was the only significant risk factor for viral infection (hazard ratio, 2.8; 95% CI, 1.19-6.59; P = .002).\n\nCONCLUSIONS: Low PHA T-cell responses at week-2 post-CARTx are associated with increased risk of viral infection, offering an accessible pathogen-agnostic marker of immune competence.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "infectious"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13892988/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:43225760",
-      "pmid": "43225760",
-      "doi": "10.1093/ehjcr/ytag919",
-      "title": "Unguarded tricuspid valve orifice diagnosed in adulthood by multimodality imaging: a case report.",
-      "authors": [
-        "Espir-Sánchez MJ",
-        "Gelves-Meza J",
-        "Vanegas-Eljach J",
-        "Rondón-Carvajal J"
-      ],
-      "journal": "European heart journal. Case reports",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "BACKGROUND: Unguarded tricuspid valve orifice (UTVO) is a rare congenital anomaly characterized by partial or complete agenesis of the tricuspid valvular and subvalvular apparatus. Adult presentation is exceptional and may mimic other right-sided cardiomyopathies. This case highlighted the importance of comprehensive imaging for accurate diagnosis and management planning in rare adult presentations of UTVO.\n\nCASE SUMMARY: We report a 37-year-old man with right-sided heart failure and liver cirrhosis in whom multimodality imaging showed no identifiable tricuspid leaflets or subvalvular structures, with a patent right ventricular outflow tract. Cardiac magnetic resonance demonstrated preserved right ventricular free-wall myocardium, making Uhl anomaly less likely, while the absence of apically displaced or non-delaminated leaflet tissue was not consistent with Ebstein anomaly. Unfortunately, the patient was lost to follow-up and did not undergo definitive intervention.\n\nDISCUSSION: UTVO is an exceptionally rare congenital anomaly characterized by the absence of the tricuspid leaflets and subvalvular apparatus. A patent right ventricular outflow tract and the absence of advanced right ventricular systolic dysfunction may have contributed to survival into adulthood.",
-      "publication_types": [
-        "Case Reports",
-        "Journal Article"
-      ],
-      "topics": [
-        "congenital",
-        "gastro-hepatology",
-        "heart-failure",
-        "imaging",
-        "valvular"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13892974/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:43225751",
-      "pmid": "43225751",
-      "doi": "10.1093/ehjcr/ytag875",
-      "title": "Incidental juxtaposed left atrial appendage in a middle-aged patient with atrial septum defect: a case report.",
-      "authors": [
-        "Tan JW",
-        "Sze S",
-        "Ansari I",
-        "Khoo J",
-        "Safwan K"
-      ],
-      "journal": "European heart journal. Case reports",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "BACKGROUND: Juxtaposition of the left atrial appendage (JLAA) is a rare congenital cardiac anomaly often associated with complex congenital heart defects.\n\nCASE SUMMARY: A 54-year-old male presented in 2011 with palpitations associated with paroxysmal atrial fibrillation (AF). Echocardiography revealed a secundum atrial septal defect (ASD), which was further evaluated with transoesophageal echocardiography (TOE), confirming the presence of significant left-to-right shunt (Qp/Qs = 1.5). There was an incidental finding of a JLAA located 0.8 cm from the ASD.A combined approach of percutaneous ASD closure and AF ablation was considered in a multidisciplinary team (MDT). The anatomical proximity of the JLAA to the ASD posed technical challenges for device closure. Additionally, the patient had a history of significant alcohol consumption, which could contribute to AF recurrence; therefore, alcohol reduction was advised prior to further catheter-based interventions. Medical therapy for AF was optimized in the meantime and his symptoms resolved.The patient remained asymptomatic until 2024, when he again experienced palpitations due to recurrent AF. Cardiac magnetic resonance imaging confirmed a persistent, haemodynamically borderline (Qp/Qs ≈1.5) ASD near the JLAA. After MDT discussion, the patient was offered an AF ablation in the first instance; cardiac symptoms will be re-reviewed subsequently to determine the need for ASD closure.\n\nDISCUSSION: JLAA is typically associated with complex congenital heart disease. This case highlights an incidental finding of JLAA in a middle-aged patient with a small secundum ASD. The close anatomical proximity between the JLAA and ASD posed challenge to percutaneous closure.",
-      "publication_types": [
-        "Case Reports",
-        "Journal Article"
-      ],
-      "topics": [
-        "congenital",
-        "electrophysiology"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13892985/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:43225625",
-      "pmid": "43225625",
-      "doi": "10.2903/j.efsa.2026.12476",
-      "title": "Joint animal and public health risk assessment of Shamonda virus in the European Union.",
-      "authors": [
-        "European Food Safety Authority (EFSA), European Centre for Disease Prevention and Control (ECDC)",
-        "Asensio IA",
-        "Bakonyi T",
-        "Beer M",
-        "Bigoni F",
-        "Briet O",
-        "Cebrián-Camisón S",
-        "Garros C",
-        "Gossner CM",
-        "Guerin JL",
-        "Jourdain F",
-        "Zunzunegui EK",
-        "Lamy FX",
-        "Lorusso A",
-        "Peron E",
-        "Reusken C",
-        "Stegeman JA",
-        "Dhollander S"
-      ],
-      "journal": "EFSA journal. European Food Safety Authority",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "Shamonda virus (SHAV), an Orthobunyavirus of the Simbu serogroup, was detected for the first time in Europe in 2026. Two genetically distinct clades, SHAV-EU1 and SHAV-EU2, were identified, likely through separate introductions, and subsequently spread considerably within the EU. A qualitative risk assessment was performed based on data available in literature and collected through a questionnaire. Further spread to currently unaffected EU areas within 12 months was assessed as highly likely (high certainty). Culicoides-borne transmission was assessed as highly likely (high certainty), and bovines, sheep and goats as highly likely to act as main hosts (high certainty). On affected cattle farms, the proportion of animals showing clinical signs was assessed to exceed 10% (high certainty), although signs are predominantly acute, non-specific and short-lasting. Transient milk-production losses were assessed to occur in more than 10% of dairy cows on infected farms (high certainty), while mortality was assessed as low (high certainty). In sheep, goats and horses, evidence was insufficient to assess clinical and reproductive effects, although neurological signs were observed in four horses. The full reproductive impact of SHAV infection during the 2026 vector season remains to be determined, as outcomes may emerge later in gestation or at birth, particularly for sheep and goats, for which around 80% of births occur between January and May. Only one human SHAV infection has been reported to date. Human infection frequency, and the clinical spectrum remain unknown and evidence from related orthobunyaviruses provides indirect support only. The public health impact was assessed as low for the general population and medium for severely immunocompromised people, both with medium certainty. It was assessed as low for pregnant people, their fetuses and newborn children, with low certainty; however severe individual outcomes cannot be excluded. Continued collaboration between animal- and public health authorities using a One Health approach is recommended.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "infectious"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13891774/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:43225572",
-      "pmid": "43225572",
-      "doi": "10.1093/ofid/ofag810",
-      "title": "Clinical Characteristics and Outcomes of Patients With 16S Ribosomal RNA-Positive and Culture-Negative Infective Endocarditis.",
-      "authors": [
-        "Carriere A",
-        "Suc G",
-        "Timsit JF",
-        "Grall N",
-        "Sonneville R",
-        "Armand-Lefevre L",
-        "Deconinck L",
-        "Para M",
-        "Hobson CA",
-        "Duval X",
-        "Iung B",
-        "Peiffer-Smadja N",
-        "Bouadma L",
-        "de Montmollin E",
-        "Provenchère S",
-        "de Tymowski C",
-        "Thy M"
-      ],
-      "journal": "Open forum infectious diseases",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "BACKGROUND: 16S ribosomal RNA (rRNA) gene polymerase chain reaction (PCR) is a reliable diagnostic tool for infective endocarditis (IE) when cultures are negative, especially after antibiotic exposure. The clinical impact of PCR-based diagnosis in intensive care units is unclear. This study compared clinical characteristics, management, and outcomes according to valve culture and 16S rRNA PCR results.\n\nMETHODS: We performed a retrospective analysis of 358 patients with valve replacement (2014-2023) who had both valve culture and 16S rRNA PCR results. Patients were classified into 3 groups: valve culture positive (VC+), valve culture negative but PCR positive (VC-/PCR+), and negative for both (VC-/PCR-), irrespective of preoperative blood cultures.\n\nRESULTS: The VC+ category accounted for 55% (n = 197), VC-/PCR+ for 33% (n = 122), and VC-/PCR- for 11% (n = 38). In the VC-/PCR+ cohort, the distribution of causative organisms was different with streptococci (n = 64), Bartonella sp (n = 21), and staphylococci (n = 14). and 51 of 122 patients (42%) had negative blood cultures. PCR positivity prompted antibiotic adjustment in 57 cases (41 de-escalations and 21 class changes). Compared with VC+, related to the association with microbiological epidemiology, VC-/PCR+ had less preoperative organ failure (25% vs 31%; P < .001) and more preoperative antibiotic therapy >7 days (48% vs 24%; P = .001).\n\nCONCLUSIONS: 16S rRNA PCR detects pathogens missed by culture and enables targeted antibiotic therapy. The VC-/PCR+ exhibited a different distribution of causative pathogens, a factor likely contributing to the observed differences in outcomes following IE surgery.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "critical-care"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13890571/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:43225538",
-      "pmid": "43225538",
-      "doi": "10.1093/ofid/ofag593",
-      "title": "Correction to: Identification of Contacts With High Rates of Missed and Asymptomatic Infection Following an Outbreak of Ebola Virus Disease: A Seroepidemiological Study in Likati Health Zone, Democratic Republic of the Congo.",
-      "authors": [],
-      "journal": "Open forum infectious diseases",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "[This corrects the article DOI: 10.1093/ofid/ofag397.].",
-      "publication_types": [
-        "Published Erratum"
-      ],
-      "topics": [
-        "infectious"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13890576/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:43225465",
-      "pmid": "43225465",
-      "doi": "10.7759/cureus.121491",
-      "title": "Efficacy of Simultaneous Liver Transplantation and Sleeve Gastrectomy: A Systematic Review and Meta-Analysis.",
-      "authors": [
-        "Abu Osba YE",
-        "Alrafayia D",
-        "Abu-Shaban M",
-        "Alsaleh M",
-        "Abureesh A",
-        "Elshebli S"
-      ],
-      "journal": "Cureus",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "Obesity is increasingly common among liver transplant candidates. Simultaneous liver transplantation and sleeve gastrectomy (LTSG) have been proposed to treat end-stage liver disease and obesity during a single admission. The aim of the review is to systematically review, and where possible pool, the evidence on the effectiveness and safety of LTSG compared with liver transplantation (LT) alone. PubMed/MEDLINE (Medical Literature Analysis and Retrieval System Online), Embase, and the CENTRAL (Cochrane Central Register of Controlled Trials) databases were searched from inception to 1 January 2026, supplemented by grey literature and citation searching. Two reviewers independently screened records and extracted data. Risk of bias was assessed with ROBINS-I (Risk Of Bias In Non-randomized Studies - of Interventions) for comparative studies and the JBI checklist for case series. Change in body mass index (BMI) was pooled as a mean difference (MD) using a random-effects model; survival and other outcomes were synthesized narratively. Eight observational studies were included, describing 18,166 patients, 17,761 of whom came from one database study. Excluding that study, 405 patients were described (147 LTSG, 258 LT alone). In three studies, LTSG was associated with a greater BMI reduction than LT alone (MD -12.23 kg/m²; 95% CI -13.57 to -10.89; p < 0.001; I² = 0%). The result was similar when a study using a brief-interval staged approach was excluded (MD -13.14 kg/m²; 95% CI -17.03 to -9.25). No deaths occurred among LTSG patients in two comparative studies reporting survival, but one uncontrolled series reported 30-day and 90-day survival of 63.6% and 54.5%; survival was not pooled because of zero events in the comparative studies and differing follow-up periods. Improvements in diabetes and hypertension were reported after LTSG. Reported complications included a staple-line leak, gastroesophageal reflux disease, reoperations, and longer operative time and intensive care use. LTSG was associated with greater weight loss than LT alone, although weight loss declined over long-term follow-up. The evidence comes from a small number of observational studies at moderate to serious risk of bias, and the effects of LTSG on survival and safety remain uncertain. Prospective comparative studies with standardized reporting are needed.",
-      "publication_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "topics": [
-        "critical-care",
-        "endocrine",
-        "gastro-hepatology",
-        "prevention"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13890346/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:43225286",
-      "pmid": "43225286",
-      "doi": "10.1002/ccr3.74151",
-      "title": "Uterine Leiomyosarcoma Presenting With Cardiac Metastasis.",
-      "authors": [
-        "Moradkhani A",
-        "Ahmadi F",
-        "Parnia R",
-        "Sharif-Kashani B",
-        "Ahmadi ZH",
-        "Jamali M",
-        "Khalili A",
-        "Homaee S",
-        "Ahmadinia M",
-        "Shafaghi S",
-        "Keshmiri MS"
-      ],
-      "journal": "Clinical case reports",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "Tumors of the heart are usually secondary and asymptomatic until discovered postmortem. Echocardiography is a useful diagnostic tool for detecting cardiac tumors. Leiomyosarcomas (LMS) are highly aggressive malignant tumors that can metastasize to various organs, including the Inferior Vena Cava (IVC) and right atrium (RA), although cardiac involvement is extremely rare. Cardiac metastasis can cause obstruction, embolism, and syncope and is treated with surgical excision. Uterine LMS often shows poor response to chemotherapy and radiotherapy; however, surgical resection followed by adjuvant therapy may be beneficial in selected cases. A 41-year-old woman with no known comorbidities presented with recurrent, unexplained syncope for 3 months. An echocardiogram revealed a mass moving between the RA and right ventricle. Subsequent Computed Tomography Pulmonary Angiography (CTPA) was performed for pulmonary embolism. During surgery to remove the embolism, the surgeons realized that the existing filling defect was a tumor, originating from the infrarenal portion of the IVC to RA, RV, and both pulmonary arteries. Hypothermic total circulatory arrest with core cooling to 18°C was performed, and the tumor was completely resected. Pathologic analysis confirmed a spindle cell neoplasm. Further abdominopelvic imaging revealed a lobulated uterine mass suggestive of LMS, which was confirmed histologically following hysterectomy with bilateral salpingo-oophorectomy. The patient received six cycles of ifosfamide and doxorubicin, followed by external radiotherapy. She has remained clinically stable with no evidence of recurrence during approximately 27.5 months of follow-up from the initial cardiac surgery. When clinicians encounter a female patient presenting with new-onset or worsening cardiac symptoms, gynecologic malignancies such as uterine LMS should be considered in the differential diagnosis even without gynecological symptoms. Early detection and prompt, multidisciplinary treatment can prevent serious complications and improve survival outcomes.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "imaging"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13889958/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:43225233",
-      "pmid": "43225233",
-      "doi": "10.1002/ccr3.74160",
-      "title": "Acute Psychosis and Refractory Hypokalemia in a Patient With a Pituitary Macroadenoma: A Case Report.",
-      "authors": [
-        "Kinjo S",
-        "Lo TY"
-      ],
-      "journal": "Clinical case reports",
-      "date": "2026-12-01",
-      "year": 2026,
-      "abstract": "We present an unusual case of a pituitary tumor that was initially overlooked. A 29-year-old man with diabetes and hypertension presented with acute psychosis in an emergency department. Following evaluation with laboratory testing, urinalysis and magnetic resonance imaging, the patient was diagnosed with Cushing's disease. The patient subsequently underwent resection of an adrenocorticotropic hormone-secreting pituitary macroadenoma. Despite medical management, he exhibited severe refractory hypokalemia, which complicated perioperative management. After surgery, his psychiatric symptoms, diabetes, hypertension, and hypokalemia were significantly improved. He was discharged home 3 days after surgery. Three months after surgery, he underwent Gamma Knife radiosurgery for the residual tumor. The patient will continue to undergo hormonal monitoring and interval imaging. In this report, we discuss the course of his disease, the challenges encountered in reaching an accurate diagnosis and the considerations for treatment.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "prevention"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13889970/",
       "source": "PubMed"
     }
   ]
