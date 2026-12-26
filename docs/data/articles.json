@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-12-26T11:01:57.322048+00:00",
+  "generated_at": "2026-12-26T20:10:22.048553+00:00",
   "articles": [
+    {
+      "id": "pmid:43242607",
+      "pmid": "43242607",
+      "doi": "10.1080/0167482X.2026.2784584",
+      "title": "Dietary patterns, diet quality and premenstrual syndrome: a systematic review.",
+      "authors": [
+        "Amini H",
+        "Abavi F",
+        "İslamoğlu AH"
+      ],
+      "journal": "Journal of psychosomatic obstetrics and gynaecology",
+      "date": "2027-12-31",
+      "year": 2027,
+      "abstract": "BACKGROUND: Dietary patterns and diet quality have been examined in relation to premenstrual syndrome (PMS).\n\nOBJECTIVE: To synthesise observational evidence on whole-diet exposures and PMS, focusing on adjustment for physical activity.\n\nMETHODS: PubMed, Scopus and Web of Science Core Collection were searched through September 2026, with supplementary reference checking in October 2026. English-language observational studies were eligible. Two reviewers assessed methodological quality using Joanna Briggs Institute checklists and evidence certainty using the Grading of Recommendations Assessment, Development and Evaluation approach. The review received no specific funding and was not prospectively registered.\n\nRESULTS: Of 960 records retrieved, 13 reports from seven countries contributed PMS-specific findings, including two from an apparently shared population. Four additional reports provided contextual evidence. Some Western-type and snack-rich patterns were associated with greater PMS odds or severity. The Korean bread-and-snack pattern was associated with PMS (odds ratio 2.59, 95% confidence interval 1.32-5.06). Associations with healthy, traditional and Mediterranean patterns were inconsistent. Six reports accounted for physical activity, but none provided interpretable evidence of effect modification. Evidence certainty was very low across assessed comparisons.\n\nCONCLUSIONS: The findings suggest possible dietary associations with PMS but do not establish causality. Prospective studies with consistent PMS assessments and stronger confounder control are needed.",
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Review"
+      ],
+      "topics": [
+        "systematic-reviews"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
     {
       "id": "pmid:43238220",
       "pmid": "43238220",
@@ -219,6 +245,36 @@
       ],
       "has_full_text": true,
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13893214/",
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43242623",
+      "pmid": "43242623",
+      "doi": "10.1080/02813432.2026.2772956",
+      "title": "Working after violence: do victims of violence and revictimization have more sickness absence? A population-based survey and registry study.",
+      "authors": [
+        "Skauge AD",
+        "Aakvaag HF",
+        "Nissen A",
+        "Kjærvik SL",
+        "Strøm IF",
+        "Gjessing HK",
+        "Nielsen MB",
+        "Parveen S",
+        "Dale MTG"
+      ],
+      "journal": "Scandinavian journal of primary health care",
+      "date": "2027-12-01",
+      "year": 2027,
+      "abstract": "INTRODUCTION: Exposure to violence is associated with work-related sickness absence. Yet many studies lack comprehensive measures of lifetime violence or objective sickness absence data. This study examines how childhood and adulthood violence, particularly 'revictimization' (experiencing violence in childhood and adulthood), relates to doctor-certified sickness absence.\n\nMETHODS: A random sample of 2,695 participants (50.5% women), aged 18-68, selected from the Norwegian Population Registry completed a telephone survey regarding violence in childhood (parental violence, peer violence, childhood sexual abuse, and rape) and adulthood (physical assault and rape). Survey responses were merged with registry data (15 months post-survey) from Statistics Norway on doctor-certified sickness absence (number of sick days), planned workdays, after-tax income, and disability benefits.\n\nRESULTS: Hurdle regression models showed that violence-exposed individuals had approximately 40% higher odds of sickness absence in the 15 months after the survey compared to unexposed individuals (adjusted OR [aOR] = 1.39, 95% CI: 1.17-1.65, p < .001). Revictimized individuals had approximately 70% higher odds of sickness absence than those unexposed (aOR = 1.73, 95% CI: 1.39-2.16, p < .001). Among those with any absence, total sick days did not differ depending on violence exposure, though sensitivity analyses indicated more sick days among revictimized participants.\n\nCONCLUSIONS: Victims of physical and sexual violence have a greater risk of sickness absence, emphasizing the need for violence prevention and proper treatment to counteract adverse work outcomes and long-term reduced health.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "research-methods"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
       "source": "PubMed"
     },
     {
@@ -31819,6 +31875,591 @@
       "source": "PubMed"
     },
     {
+      "id": "pmid:43242606",
+      "pmid": "43242606",
+      "doi": "10.1080/09205063.2026.2782834",
+      "title": "Anti-inflammatory and antibacterial chitosan-human extracellular matrix composite gel to treat burn wounds.",
+      "authors": [
+        "Regi SA",
+        "Jayaprakash V",
+        "Chandramouli A",
+        "Vinod V",
+        "C R R",
+        "Rangasamy J"
+      ],
+      "journal": "Journal of biomaterials science. Polymer edition",
+      "date": "2026-12-26",
+      "year": 2026,
+      "abstract": "Burn wound management remains a significant clinical challenge due to the high risk of infection, delayed healing, and associated morbidity and mortality. Conventional topical antimicrobial and antibiotic ointments are often inadequate, as they provide limited support for tissue regeneration and contribute to the emergence of antimicrobial resistance. In this study, a multifunctional chitosan (CS)-human skin extracellular matrix (ECM) gel loaded with silver sulfadiazine (SSD) and silymarin (SLM) (CS-ECM-SSD-SLM gel) was developed for enhanced burn wound therapy. The ECM component offers a biomimetic microenvironment that facilitates cell adhesion, migration, and proliferation, thereby supporting tissue regeneration. SSD provides broad-spectrum antibacterial activity against common wound pathogens such as Pseudomonas aeruginosa and Staphylococcus aureus, while SLM acts as a natural antioxidant that promotes re-epithelialization and attenuates inflammation by reducing oxidative stress. Biological evaluations demonstrated that the developed gel significantly downregulated COX-2 expression, enhanced antioxidant activity, and exhibited excellent biocompatibility. Furthermore, it promoted cell adhesion and migration in L929 fibroblasts and showed strong antibacterial and anti-biofilm efficacy. Collectively, these findings highlight the therapeutic potential of the CS-ECM-SSD-SLM gel as a promising strategy for the treatment of infected burn wounds.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "infectious"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43242605",
+      "pmid": "43242605",
+      "doi": "10.1080/13813455.2026.2781958",
+      "title": "Analysis of empirical derived clinical characteristics of nutritional and metabolic disease testing and FIB-4 elevation in adults: heterogeneity of mortality due to metabolic and nutritional fragility.",
+      "authors": [
+        "Zhang Z",
+        "Hong J",
+        "Wang P",
+        "Zheng D",
+        "Huang F",
+        "Hu Y",
+        "Shi Y",
+        "Lv B"
+      ],
+      "journal": "Archives of physiology and biochemistry",
+      "date": "2026-12-26",
+      "year": 2026,
+      "abstract": "BACKGROUND: The Fibrosis-4 (FIB-4) index, as a screening tool based on age and three routine test indicators, can indicate the early signals of metabolic stress and liver fibrosis activity at a very low cost in daily diagnosis and treatment, providing an entry point for secondary prevention.\n\nPURPOSE AND METHOD: This study constructed a cohort of adults based on ten consecutive NHANES cycles, and used latent profile analysis in the FIB-4 elevated population, based on the association structure of conventional accessible markers such as liver enzymes, platelets, inflammatory indicators, and blood lipids.\n\nCONCLUSION: Discrimination and internal-external validation indicated that the phenotype was a tool for risk stratification and prevention intensity stratification rather than an independent prediction model, and showed transgenerational portability in NHANES III.\n\nRESULT: The study proved that combining routine tests with empirically derived phenotypes can transform metabolic disease prevention from uniform recommendations or late diagnosis to a stratified, physiology-oriented, human-centered, and sustainable prevention system.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "endocrine",
+        "research-methods"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43242592",
+      "pmid": "43242592",
+      "doi": "10.1021/acs.analchem.6c03860",
+      "title": "An Integrated Cu2O-Based Electrochemical Platform for Single-Use Creatinine Analysis in Blood and Urine.",
+      "authors": [
+        "Li Y",
+        "Kong Y",
+        "Zhu Y",
+        "Sharma A",
+        "Er SG",
+        "Dou S",
+        "Muhammad Mustafa AN",
+        "Jiang Y",
+        "Wang Q",
+        "Li X",
+        "Davenport A",
+        "Li D",
+        "Xu L",
+        "Lee TC",
+        "Boruah BD",
+        "Ramadan S",
+        "Li B"
+      ],
+      "journal": "Analytical chemistry",
+      "date": "2026-12-26",
+      "year": 2026,
+      "abstract": "Chronic kidney disease (CKD) imposes a significant global health challenge, while conventional creatinine assays remain dependent on centralized laboratory infrastructure. Here, we report a disposable, non-enzymatic electrochemical platform for creatinine analysis in microliter volumes of blood and urine. The sensing interface uses {111}-dominant Cu2O octahedra decorated with gold nanoparticles (AuNPs@Cu2O) to improve interfacial charge transfer. A Nafion overlayer is intended to limit responses from anionic electroactive interferents, while a superabsorbent-polymer (SAP) passive valve integrated in a capillary-driven microchannel supports passive fluid handling and sample confinement. Differential pulse voltammetry (DPV) in phosphate-buffered saline using a commercial electrochemical workstation yielded limits of detection (LoDs) of 32.3 μM and 0.85 mM for the blood- and urine-oriented sensors, respectively. The corresponding LoD-based working ranges were 32.3-300 μM and 0.85-40 mM, with sensitivities of 0.52 μA μM-1 cm-2 and 11.32 μA mM-1 cm-2, respectively. Flexible zinc-ion microbatteries (ZIMBs) and a wireless potentiostat were further developed as portable power and readout modules. The custom circuit was used for proof-of-concept measurements in clinical blood and urine samples, demonstrating signal acquisition in complex biological matrices. The clinical dataset was not designed as a formal method-comparison study. This work combines an AuNPs@Cu2O sensing interface with microfluidic, power, and wireless modules for future point-of-care creatinine testing.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "nephrology"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43242585",
+      "pmid": "43242585",
+      "doi": "10.1021/acs.molpharmaceut.6c01068",
+      "title": "Characterization of Semaglutide-Preservative Interactions by Small-Angle X-ray Scattering, NMR Spectroscopy, and Molecular Simulations.",
+      "authors": [
+        "Shamaprasad P",
+        "Thompson BR",
+        "Arbogast L",
+        "Xie D",
+        "Wagner NJ",
+        "Qian KK"
+      ],
+      "journal": "Molecular pharmaceutics",
+      "date": "2026-12-26",
+      "year": 2026,
+      "abstract": "Lipidated incretin peptide therapeutics, which have recently revolutionized diabetes, weight loss, and cardiovascular medicine, are often packaged in multidose pens. These pens make storage and delivery facile but require the formulation to include antimicrobial preservatives that enable hygienic use. Some antimicrobial preservatives, such as phenol, have been found to promote reversible aggregation of lipidated peptides, while others like benzyl alcohol do not. This paper compares how the common antimicrobial preservatives, phenol and benzyl alcohol, interact with semaglutide using small-angle X-ray scattering, nuclear magnetic resonance (NMR), and molecular dynamics (MD) simulations. More phenol than benzyl alcohol was found to aggregate around semaglutide oligomers based on all three techniques. Consistent with previous experiments on other lipidated incretin peptides, NMR and MD simulation indicate that more hydrogen bonding and pi-stacking interactions between the preservatives and specific residues of the peptideparticularly Trp25were observed with phenol than with benzyl alcohol. Using Hansen solubility parameters (HSP) calculated using group contribution, the differences in semaglutide-phenol and semaglutide-benzyl alcohol interactions are primarily driven by differences in the polar component of the HSP. This work highlights the similarities in the specific preservative interactions with semaglutide compared to other lipidated incretin peptides studied in previous work and provides a generalizable framework for characterizing peptide-preservative interactions.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "endocrine"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43242582",
+      "pmid": "43242582",
+      "doi": "10.1093/jpids/piag143",
+      "title": "Prospective evaluation of a predictive score for detecting vesicoureteral reflux in children with the first Escherichia coli-induced febrile urinary tract infection.",
+      "authors": [
+        "Saimiya M",
+        "Kurokawa M",
+        "Yoshino M",
+        "Takeichi M",
+        "Kanno S",
+        "Tabakotani H",
+        "Hirakawa J",
+        "Taku K",
+        "Ogawa M",
+        "Nishimura M",
+        "Kawamura M",
+        "Kuroki R",
+        "Hoshina T"
+      ],
+      "journal": "Journal of the Pediatric Infectious Diseases Society",
+      "date": "2026-12-26",
+      "year": 2026,
+      "abstract": "BACKGROUND: The aim of this study was to prospectively evaluate a previously established predictive score for detecting vesicoureteral reflux (VUR) in children aged 2 to <24 months with the first Escherichia coli-induced febrile urinary tract infection (fUTI).\n\nMETHODS: We conducted a prospective multicenter study at eight institutions in Japan between December 2022 and December 2025. The study included 61 children with their first Escherichia coli-induced fUTI. VUR was diagnosed by voiding cystourethrography. The accuracies of the VUR predictive score and renal and bladder ultrasound (RBUS) were evaluated for detecting overall VUR and high-grade VUR (≥grade III).\n\nRESULTS: Among the 61 patients, 20 (32.8%) and 14 (23.0%) had VUR and high-grade VUR, respectively. The VUR predictive score showed a sensitivity of 75.0% and specificity of 31.7% for detecting VUR, while RBUS showed a sensitivity of 85.0% and specificity of 24.4%. Regarding the prediction of high-grade VUR, the sensitivity and specificity of the VUR predictive score were 85.7% and 34.0%, respectively, and those of RBUS were 92.9% and 25.5%, respectively. For detecting high-grade VUR, the sensitivity and specificity of the combination of these indicators were 100% and 8.5%, respectively.\n\nCONCLUSIONS: The sensitivity of the VUR predictive score in children with E. coli-induced fUTI was also favorable in this prospective multicenter study, whereas its specificity was lower than that in the previous study. Current scores are not sufficient to accurately predict whether children with E. coli-induced fUTI have VUR. To improve specificity, it may be necessary to combine these indicators with other markers.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "infectious"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43242574",
+      "pmid": "43242574",
+      "doi": "10.1002/prot.70205",
+      "title": "Crystal Structure of the Essential Escherichia coli Protein YdcD and Assessment of AI-Based Prediction Models.",
+      "authors": [
+        "Kamata K",
+        "Takahashi K",
+        "Kawamura Y",
+        "Mizutani K",
+        "Ishimoto N",
+        "Park SY",
+        "Tame JRH"
+      ],
+      "journal": "Proteins",
+      "date": "2026-12-26",
+      "year": 2026,
+      "abstract": "The essential Escherichia coli protein YdcD has remained structurally and functionally uncharacterized despite being conserved across enterobacteria. Here, we determined the crystal structure of YdcD at 2.0 Å resolution, revealing a compact β-sandwich architecture consistent with the double-wing fold family. The experimentally determined structure was then used to compare five recent AI-based protein structure prediction methods-AlphaFold2, AlphaFold3, ESMFold, OmegaFold, and RoseTTAFold2. All predictors reproduced the overall β-sandwich framework of YdcD, although differences were observed in loop conformations and terminal regions. Among the models examined, AlphaFold3 showed the closest agreement with the experimental structure, as indicated by its high confidence scores and smaller per-residue Cα deviations across much of the sequence. In molecular-replacement calculations using the untrimmed models, AlphaFold2 and AlphaFold3 yielded correct rank-1 solutions, whereas no correct placement was identified among the solutions retained for ESMFold, OmegaFold, or RoseTTAFold2. Confidence-based trimming improved the molecular-replacement statistics of the AlphaFold2 and AlphaFold3 models and recovered correct rank-1 placements for selected ESMFold, OmegaFold, and RoseTTAFold2 variants, although the effective trimming threshold differed among the predictors. These results indicate that molecular-replacement performance depends not only on overall structural similarity but also on local model accuracy and search-model preparation. Structural comparison with the DNA-binding protein MotA indicated that, despite sharing the double-wing fold framework, YdcD does not display the extended basic surface typical of nucleic-acid-binding double-wing proteins. The biological role of YdcD therefore remains to be clarified. Taken together, this study provides the first experimental structure of YdcD and offers a comparative assessment of contemporary AI-based prediction tools using an experimentally validated model. These results contribute to ongoing evaluation of the applicability of AI-generated models in crystallographic workflows and provide a structural basis for future functional studies of YdcD.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "research-methods"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43242571",
+      "pmid": "43242571",
+      "doi": "10.1080/09205063.2026.2783435",
+      "title": "Insights into chemical modifications of modified alginate for cardiovascular disease and tissue engineering.",
+      "authors": [
+        "Masoumi-Shahrbabak S",
+        "Shahgordi S",
+        "Fadaei MR",
+        "Safaei R",
+        "Askari VR"
+      ],
+      "journal": "Journal of biomaterials science. Polymer edition",
+      "date": "2026-12-26",
+      "year": 2026,
+      "abstract": "Cardiovascular diseases, as unsolvable problems, lead to a large number of morbidity and mortality worldwide. Hence, cutting-edge approaches for prevention and treatment are necessary. Alginate, a naturally abundant polysaccharide, has shown great potential for clinical applications due to its host compatibility, biodegradability, and versatility for modification. In this review article, various modifications of alginate and their benefits are exemplified, demonstrating that tailoring its chemical structure enhances cellular adhesion and increases stiffness. Followed by novel drug delivery systems composed of alginate in different cardiac disorders, which are discussed with a focus on their pharmaceutical aspects. Additionally, the role of these systems, particularly chemically modified ones, in heart problems, from the most common, such as myocardial infarction, heart failure, and atherosclerosis, to the scarce ones, like cardiac aging, is clarified. One significant breakthrough in preventing cardiac fibrosis and heart failure after myocardial infarction is tissue engineering, in which alginate has shown remarkable results in cardiac repair and angiogenesis. Finally, POC devices, by monitoring physiological conditions in both healthy and diseased states, provide a significant understanding of the biomarkers produced and the altered signaling pathways in CVD.",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "topics": [
+        "heart-failure"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43242565",
+      "pmid": "43242565",
+      "doi": "10.1080/02652048.2026.2779607",
+      "title": "Development and evaluation of sodium taurocholate-lipid-polymer hybrid nanoparticles for enhanced naringenin delivery and therapeutic efficacy.",
+      "authors": [
+        "Alamri A",
+        "Tyagi G",
+        "Alsunbul M",
+        "Akhter MH",
+        "Almutairy BK",
+        "Yasmin Begum M",
+        "Aljuied NK",
+        "Bamagous GA",
+        "Alanazi IMM",
+        "Shahzad N"
+      ],
+      "journal": "Journal of microencapsulation",
+      "date": "2026-12-26",
+      "year": 2026,
+      "abstract": "This study developed sodium taurocholate-modified lipid-polymer hybrid nanoparticles (LPHNPs) encapsulating naringenin (NARG) to evaluate their hepatoprotective potential in metabolic dysfunction-associated steatotic liver disease (MASLD). Chol-NARG-LPHNP was prepared by a single-step nanoprecipitation method with lipid-modified polymeric surface engineering. The optimised formulations were characterised for particle size, ζ-potential, entrapment efficiency, drug loading, and permeation flux, while hepatoprotective efficacy was assessed in vivo using biochemical, antioxidant, lipid peroxidation, and histopathological parameters. The optimised NARG-LPHNP and Chol-NARG-LPHNP formulations exhibited particle sizes of 221 and 234 nm, ζ-potentials of -17 and -22.8 mV, EE of 82-85%, and DL of 17.8-19.2%. Chol-NARG-LPHNP exhibited enhanced permeation and significantly reduced serum ALT, AST level (p < 0.01), and hepatic lipid accumulation compared to NARG-LPHNP. It restored antioxidant enzyme activities (SOD, catalase, and GPx), and GSH levles, reduced MDA levels, and markedly alleviated hepatic steatosis and inflammation. Chol-NARG-LPHNP showed promising therapeutic potential against MASLD by reducing hepatic steatosis and oxidative stress.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "gastro-hepatology"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43242559",
+      "pmid": "43242559",
+      "doi": "10.1111/jdv.70926",
+      "title": "Biologic versus conventional therapy and severe complications in bullous pemphigoid: A cohort study.",
+      "authors": [
+        "Maglie R",
+        "Olbrich H",
+        "Calabrese L",
+        "Solimani F",
+        "Antiga E",
+        "Ludwig RJ",
+        "Curman P"
+      ],
+      "journal": "Journal of the European Academy of Dermatology and Venereology : JEADV",
+      "date": "2026-12-26",
+      "year": 2026,
+      "abstract": "BACKGROUND: Bullous pemphigoid (BP) is associated with increased mortality, and systemic corticosteroids contribute considerably to its morbidity. Biologic therapies are increasingly used, yet their impact on long-term outcomes compared with conventional steroid-sparing agents remains unclear.\n\nOBJECTIVES: To compare mortality, hospitalization, cardiovascular events, sepsis/pneumonia and new prednisone prescription between patients with BP initiating biologics, including dupilumab and rituximab or conventional steroid-sparing agents.\n\nMETHODS: Retrospective cohort study using electronic health records from the TriNetX US Collaborative Network. Adults with BP initiating biologics (n = 1708) or conventional agents (n = 8972), with a ≥ 3-month washout of the alternative class, were matched 1:1 by propensity score, including prednisone use in the preceding year. Hazard ratios (HRs) with 95% confidence intervals (CIs) were estimated over up to 5 years (significance threshold p < 0.01). Subcohort, time-restricted, sensitivity, subgroup and replication analyses were performed.\n\nRESULTS: Each matched cohort comprised 1706 patients (mean age 72 years; 47% female). Biologics were associated with a lower risk of new prednisone prescription (HR 0.73, 95% CI 0.59-0.91, p = 0.005) and of mortality (0.81, 0.68-0.97, p = 0.022), the latter not reaching the corrected threshold and attenuated in sensitivity analyses. Hospitalization (1.17, 0.92-1.50), cardiovascular events (0.92, 0.71-1.18) and sepsis/pneumonia (0.90, 0.71-1.15) did not differ. Dupilumab showed a similar pattern (mortality 0.83, 0.67-1.03; new prednisone prescription 0.71, 0.55-0.93) and was associated with lower mortality in the replication analysis (0.73, 0.59-0.90). Rituximab was not associated with any outcome. The negative control outcome showed no association.\n\nCONCLUSIONS: Compared with conventional systemic agents, biologic therapies, predominantly dupilumab, were not associated with more severe complications in patients with BP and were associated with less frequent new prednisone prescription. A possible association with lower mortality was not robust across analyses. Prospective comparative studies are needed to confirm these findings.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "critical-care"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43242547",
+      "pmid": "43242547",
+      "doi": "10.1080/09638288.2026.2783405",
+      "title": "Effects of rigid ankle-foot orthosis on basic mobility and functional phases of the timed up and go test in patients with stroke.",
+      "authors": [
+        "Tekne M",
+        "Dağcı BN",
+        "Şirin Ahısha B",
+        "Paker N",
+        "Buğdaycı D"
+      ],
+      "journal": "Disability and rehabilitation",
+      "date": "2026-12-26",
+      "year": 2026,
+      "abstract": "PURPOSE: To evaluate the effects of a rigid, non-articulated ankle-foot orthosis (AFO) on basic mobility, walking performance and functional phases of the Timed Up and Go Test (TUGT) in patients with stroke.\n\nMATERIALS AND METHODS: This cross-sectional study included 30 patients with stroke who regularly used a rigid, non-articulated AFO. Patients were assessed without and with AFO during the same session using the Stroke Rehabilitation Assessment of Movement (STREAM) Basic Mobility subscale, 10-Meter Walk Test, and TUGT, analyzed in five functional phases.\n\nRESULTS: With AFO, 10-meter walking speed was higher and total TUGT time was shorter (both p < 0.001). Sit-to-stand, forward walking, turning, and return walking phases were shorter with AFO, whereas stand-to-sit did not differ (p = 0.688). Individual walking speed gain (median 0.02 m/s) remained below clinically meaningful thresholds in most patients. Total STREAM Basic Mobility scores were significantly higher with AFO (p < 0.001), with significant differences in rolling, stepping, stair descent, and walking items (p < 0.001). Sitting-to-standing showed a small but significant difference (p = 0.046). Bridging, supine-to-sitting, and standing for 20 counts did not differ.\n\nCONCLUSION: Rigid AFO use was associated with better walking performance and basic mobility in patients with stroke, particularly during dynamic tasks, although walking speed gains were clinically small.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "neurology"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43242537",
+      "pmid": "43242537",
+      "doi": "10.1177/08850666261516435",
+      "title": "Effect of Adjunctive Acetylcholinesterase Inhibitor Therapy on Mortality in Sepsis and Septic Shock: A Systematic Review and Meta-Analysis of Randomized Controlled Trials.",
+      "authors": [
+        "Hirao Y",
+        "Tsujimoto Y",
+        "Matsuda B",
+        "Kondo S"
+      ],
+      "journal": "Journal of intensive care medicine",
+      "date": "2026-12-26",
+      "year": 2026,
+      "abstract": "BackgroundThe clinical effect of adjunctive acetylcholinesterase inhibitor therapy in sepsis remains uncertain. This systematic review and meta-analysis evaluated whether acetylcholinesterase inhibitors improve mortality or other clinical outcomes in adults with sepsis or septic shock.MethodsWe searched MEDLINE, Embase, and CENTRAL through February 23, 2026. Randomized controlled trials (RCTs) comparing adjunctive acetylcholinesterase inhibitors with standard care in adults with sepsis or septic shock (including severe COVID-19) were included. We assessed risk of bias via RoB 2, performed random-effects meta-analyses, and evaluated evidence certainty using the GRADE approach.ResultsFour RCTs (n = 335) were included. Adjunctive acetylcholinesterase inhibitor therapy may reduce 28-30-day mortality (RR 0.60, 95% CI 0.43-0.84; I2=0%; low certainty). Adverse events could not be quantitatively synthesized because safety definitions and reporting formats differed substantially across trials. Study-level data did not establish a consistent pattern of increased or decreased adverse events, but the small sample sizes, sparse events, and incomplete participant-level reporting preclude reliable conclusions regarding comparative safety. For secondary outcomes, acetylcholinesterase inhibitors may reduce SOFA scores at follow-up (MD -3.05, 95% CI -4.19 to -1.92; I2=0%; low certainty) and ICU length of stay (MD -11.18 days, 95% CI -16.40 to -5.95; I2=0%; low certainty). Evidence for procalcitonin at day 5 was very uncertain (MD -0.59, 95% CI -2.94 to 1.76; I2=0%; very low certainty).ConclusionsThis meta-analysis suggests that adjunctive acetylcholinesterase inhibitor therapy may reduce 28-30-day mortality and improve organ dysfunction in patients with sepsis or septic shock, though evidence certainty is low. Given uncertainty regarding safety and limited trial data, routine clinical use is not yet warranted.Registration: OSF (DOI: 10.17605/OSF.IO/GZHXD).",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "critical-care"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43242532",
+      "pmid": "43242532",
+      "doi": "10.1111/jdv.70952",
+      "title": "Expert consensus and the role of primary care in delusional infestation: A reply.",
+      "authors": [
+        "Kemperman PMHJ",
+        "Lepping P"
+      ],
+      "journal": "Journal of the European Academy of Dermatology and Venereology : JEADV",
+      "date": "2026-12-26",
+      "year": 2026,
+      "abstract": "",
+      "publication_types": [
+        "Letter"
+      ],
+      "topics": [
+        "guidelines"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43242521",
+      "pmid": "43242521",
+      "doi": "10.1177/08862605261517271",
+      "title": "Reducing Depression and Anxiety in Iranian Women Experiencing Intimate Partner Violence: Effects of a Brief ACT Intervention Focused on Repetitive Negative Thinking.",
+      "authors": [
+        "Moodi S",
+        "Soleimanian AA",
+        "Mohammadzadeh Ebrahimi A"
+      ],
+      "journal": "Journal of interpersonal violence",
+      "date": "2026-12-26",
+      "year": 2026,
+      "abstract": "Intimate partner violence (IPV) profoundly affects Iranian women's mental health, yet cultural stigma, legal barriers, and structural obstacles often limit access to effective treatment for related depression and anxiety. This study provides initial evidence for a culturally sensitive, brief acceptance and commitment therapy (ACT) protocol targeting repetitive negative thinking (RNT) as a key cognitive process maintaining these disorders. A single-subject, multiple-baseline design across participants was implemented with eight adult Iranian women recruited through legal and welfare referral pathways. All participants met inclusion criteria for severe depression and anxiety on the Depression Anxiety and Stress Scale-21 and reported IPV severity above threshold on the Haj-Yahia Violence Against Women Questionnaire. Following a stable 4-week baseline phase, participants received three individually delivered ACT sessions targeting cognitive defusion, values clarification, and committed action, supplemented by daily audio-guided practice exercises and a 4-week follow-up period. Depression and anxiety were assessed weekly throughout all phases. Visual analysis, percentage of nonoverlapping data, and Tau-U statistics showed robust and sustained reductions in symptoms, with mean improvements of over 40% for depression and 35% for anxiety from baseline to postintervention, largely maintained at follow-up. These preliminary findings suggest that a brief, three-session RNT-focused ACT protocol could provide an accessible, scalable, and culturally adaptable option for improving mental health outcomes among IPV survivors in low-resource settings. Given the small, culturally specific sample and absence of a control group, replication in larger randomized controlled trials and diverse real-world community contexts is recommended to confirm effectiveness, generalizability, and cultural adaptability across different populations of IPV survivors.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "research-methods"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43242513",
+      "pmid": "43242513",
+      "doi": "10.1177/10781552261520186",
+      "title": "Abatacept and ruxolitinib for immune checkpoint inhibitor-associated myocarditis: A systematic review and single-arm proportional meta-analysis.",
+      "authors": [
+        "Francelino HS",
+        "Miranda Fliess de Castro R",
+        "Murray Lefevre I",
+        "Lucas Vicentini Pereira E",
+        "Carleial Feijó de Sá F"
+      ],
+      "journal": "Journal of oncology pharmacy practice : official publication of the International Society of Oncology Pharmacy Practitioners",
+      "date": "2026-12-26",
+      "year": 2026,
+      "abstract": "ObjectiveTo characterize the published clinical experience with abatacept and/or ruxolitinib for immune checkpoint inhibitor (ICI)-associated myocarditis, quantify reported mortality and cardiac recovery, and describe major cardiac and neuromuscular manifestations.Data SourcesPubMed/MEDLINE, Embase, CENTRAL, and LILACS were searched from inception through May 4, 2026, for reports of adults with cancer and source-diagnosed ICI-associated myocarditis treated with abatacept, ruxolitinib, or both. Reference lists of included reports and relevant reviews were also screened.Data SummaryTwenty-eight reports comprising 29 target-exposed patients were included. The strict quantitative analysis excluded concomitant exposure to another Janus kinase inhibitor and included 27 reports and 28 patients. Proportions were pooled using a random-intercept generalized linear mixed model. All-cause mortality at the longest reported follow-up was 42.9% (12/28; 95% confidence interval [CI], 26.2%-61.3%), while 30-day mortality among patients with explicitly recorded vital status was 21.4% (3/14; 95% CI, 7.1%-49.4%). Review-defined durable cardiac recovery occurred in 63.0% (17/27; 95% CI, 43.8%-78.8%). Neuromuscular overlap was reported in 64.3% of patients, and arrhythmias, conduction abnormalities, or other major adverse cardiac events occurred in 96.0% of patients with extractable data. Findings were similar after exclusion of abstract-only reports.ConclusionsPublished experience with abatacept and/or ruxolitinib is limited to a small, highly selected population with predominantly severe and multisystem ICI-associated myocarditis. Substantial mortality coexisted with frequent reported cardiac recovery. Because the evidence is uncontrolled, heterogeneous, and vulnerable to confounding by indication and publication bias, these findings describe reported clinical experience but do not establish treatment effectiveness or comparative benefit.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "cardio-oncology"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43242493",
+      "pmid": "43242493",
+      "doi": "10.1177/26350106261508510",
+      "title": "Early and Frequent Medical Nutrition Therapy Is Associated With Improved Glycemic and Perinatal Outcomes in Women With Diabetes During Pregnancy: A Prospective Cohort Study.",
+      "authors": [
+        "Perichart-Perera O",
+        "Ibarra-González L",
+        "Hernández-Hernández L",
+        "Medina-Avilés C",
+        "Chávez-Méndez C",
+        "Terrazas-Macedo S",
+        "Sawaya-Casanova MG",
+        "Rodríguez-Bosch M",
+        "Rodríguez-Cano AM"
+      ],
+      "journal": "The science of diabetes self-management and care",
+      "date": "2026-12-26",
+      "year": 2026,
+      "abstract": "PURPOSE: The purpose of the study was to evaluate whether the frequency of medical nutrition therapy (MNT) was associated with glycemic measures and perinatal outcomes in women with gestational diabetes (GDM) and pregestational type 2 diabetes (T2DM).\n\nMETHODS: A clinical cohort study (243 pregnant women with GDM or T2DM) was conducted at a nutrition clinic, Mexico City, 2023. The number of MNT visits was considered, and outcomes included A1C, capillary glucose and perinatal outcomes (preterm birth, gestational age at delivery, birthweight, and neonatal intensive care unit [NICU] admission). Adjusted regression models were performed.\n\nRESULTS: Most women had GDM (62.6%); the median number of visits was 3.0 (range 1.0-10.0). Women with more MNT visits (≥5) had lower A1C (5.8% ± 0.52% vs 6.1% ± 0.82%; P = .01), longer gestation (38.15 ± 1.42 vs 37.2 ± 2.67 weeks; P = .026) and fewer NICU admissions (0% vs 6.8%). Women with T2DM had higher A1C (6.2% ± 0.86% vs 5.7% ± 0.42%; P < .001), proportion of capillary values above recommended (52.2% ± 29.1% vs 35.4% ± 27.0%; P < .001) and shorter gestation (37.1 ± 2.6 vs 37.6 ± 2.2 weeks; P = .043). In adjusted models, <5 MNT visits was associated with higher A1C (B = 0.400; P = .001); stratified analyses showed that this association was significant only among women with T2DM. A higher number of MNT visits was associated with longer gestational duration (B = 0.267; P < .001), and this association remained significant in both types of diabetes. A higher number of visits was also associated with lower odds of low birthweight (OR = 0.772; P = .027) and NICU admission (OR = 0.582; P = .028).\n\nCONCLUSIONS: Higher MNT frequency was associated with longer gestation, lower low birthweight, and NICU admission in all women and with improved glycemic values in T2DM.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "critical-care",
+        "endocrine"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43242480",
+      "pmid": "43242480",
+      "doi": "10.1177/10872914261517962",
+      "title": "Breastfeeding Attitudes and Infant-Feeding Decisions Among Mothers with HIV-1 Infection in Italy: A Mixed-Methods Study.",
+      "authors": [
+        "Patti E",
+        "Borchi B",
+        "Trotta M",
+        "Galli L",
+        "Chiappini E"
+      ],
+      "journal": "AIDS patient care and STDs",
+      "date": "2026-12-26",
+      "year": 2026,
+      "abstract": "Breastfeeding has historically been discouraged among women with HIV-1 infection in high-income settings, but evolving recommendations increasingly support shared decision-making in those maintaining viral suppression. We compared breastfeeding attitudes and counseling experiences of mothers with and without HIV infection in Italy, and the future feeding preferences of those with HIV. In a cross-sectional mixed-methods study at a tertiary pediatric center in Florence, participants completed an anonymous questionnaire including the Iowa Infant Feeding Attitude Scale (IIFAS), with one item adapted to HIV infection, and an open-ended question analyzed thematically. Seventeen mothers with HIV infection receiving ART and 38 controls were enrolled. Overall IIFAS scores were comparable (median 67 vs. 61.5; p = 0.15), with a nonsignificant trend toward more favorable attitudes among mothers with HIV infection on the 16 original items (p = 0.09). Nevertheless, 58.8% of mothers with HIV infection believed that women with HIV should never breastfeed, compared with 10.5% of controls (p < 0.001), and those holding this belief were less willing to breastfeed in the future (p = 0.06). More than half (52.9%) reported feeling judged because of HIV. Willingness to breastfeed decreased from 41.2% to 29.4% when monthly maternal and infant testing was required. The only mother who had breastfed did so for 12 months under monitoring, without transmission. Mothers with HIV infection expressed breastfeeding attitudes comparable to those of controls, yet many perceived HIV infection as an absolute barrier. As recommendations evolve, counseling should address mothers' beliefs, concerns, and preferences to support informed, shared decision-making.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "infectious"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43242475",
+      "pmid": "43242475",
+      "doi": "10.1177/02698811261518824",
+      "title": "Beyond benzodiazepine risk: What is the relevant counterfactual?",
+      "authors": [
+        "Le Bon O"
+      ],
+      "journal": "Journal of psychopharmacology (Oxford, England)",
+      "date": "2026-12-26",
+      "year": 2026,
+      "abstract": "BACKGROUND: Benzodiazepine risks are well documented, and most guidelines recommend limiting long-term use. Yet comparative risk-benefit assessment has rarely been translated into an explicit counterfactual framework: what happens to the patient under the realistic treatment strategy used instead?\n\nDISCUSSION: Building on the established principle of balancing benzodiazepine risks against benefits, this article takes as the counterfactual the realistic alternative strategy for the same patient over the same clinical trajectory, including its cumulative benefits and harms. Several obstacles hinder such comparison: physiological dependence, dose escalation and benzodiazepine use disorder are often conflated; alternatives differ by indication and have clinically important liabilities of their own; and much evidence linking long-term benzodiazepine exposure to adverse outcomes is observational and susceptible to confounding by indication, channelling and reverse causation. Deprescribing raises the same problem: what matters is what happens to anxiety, sleep, function and safety after the treatment strategy changes, beyond discontinuation itself.\n\nCONCLUSION: The central question is whether current evidence allows the comparative benefits and harms of benzodiazepines and their alternatives to be estimated adequately; for many clinically relevant comparisons, it does not. A more consistent standard would compare treatments within an indication, apply causal-inference principles symmetrically, account for cumulative exposure to the realistic alternative, and judge deprescribing by patient-centred outcomes rather than discontinuation alone. Four research priorities and five questions for clinical review are proposed.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "research-methods"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43242446",
+      "pmid": "43242446",
+      "doi": "10.1177/02676591261521181",
+      "title": "Pump-controlled retrograde trial-off versus conventional trial-off during venoarterial extracorporeal membrane oxygenation weaning: A single-center retrospective cohort study.",
+      "authors": [
+        "Wang T",
+        "Cai W",
+        "Lu A",
+        "Pan C",
+        "Zhao M",
+        "Zhang S",
+        "Zhao J",
+        "Bai M"
+      ],
+      "journal": "Perfusion",
+      "date": "2026-12-26",
+      "year": 2026,
+      "abstract": "IntroductionWeaning strategies for venoarterial extracorporeal membrane oxygenation (VA-ECMO) vary across centers, and the clinical value of pump-controlled retrograde trial-off (PCRTO) compared with conventional flow-reduction trial-off remains uncertain.MethodsWe conducted a retrospective cohort study of adults who met institutional criteria for a formal VA-ECMO trial-off between August 2019 and November 2022. Patients were grouped according to the era-specific institutional trial-off strategy: conventional flow-reduction trial-off before March 11, 2021 and PCRTO from March 11, 2021 onward. The primary outcome was successful weaning, defined as survival without VA-ECMO re-initiation within 24 h after decannulation. Secondary outcomes included in-hospital and follow-up survival, lengths of stay, and peri-weaning complications.ResultsAmong 130 patients, 64 underwent conventional trial-off and 66 underwent PCRTO. Acute myocardial infarction-related cardiogenic shock was the most common indication. Pre-ECMO SOFA scores and ECMO support duration were similar between groups. Successful weaning occurred in 61 (95.3%) and 63 (95.5%) patients, respectively (p = 0.548). In-hospital survival was 82.8% versus 77.3% (p = 0.430), and 30-day, 90-day, and 180-day survival did not differ significantly. One PCRTO patient developed ECMO arterial catheter thrombosis during the trial, leading to forced trial termination and ECMO removal.ConclusionsIn selected adult VA-ECMO patients who had already met pre-weaning criteria, PCRTO was not associated with higher weaning success or improved survival compared with conventional trial-off. Its role in patients with uncertain right ventricular reserve warrants prospective evaluation.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "critical-care",
+        "hematology"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43242444",
+      "pmid": "43242444",
+      "doi": "10.1002/oby.70385",
+      "title": "Old Physiology, New Predictions: Glycemic Control and the Weight Loss Gap in Type 2 Diabetes with GLP-1 Receptor Agonists.",
+      "authors": [
+        "Ravussin E",
+        "Falkenhain K"
+      ],
+      "journal": "Obesity (Silver Spring, Md.)",
+      "date": "2026-12-26",
+      "year": 2026,
+      "abstract": "",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "endocrine"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43242420",
+      "pmid": "43242420",
+      "doi": "10.1177/15266028261517218",
+      "title": "Neurological Complications in Patients Undergoing Thoracic Endovascular Versus Open Surgical Repair for Type B Aortic Dissection: A Systematic Review and Meta-Analysis.",
+      "authors": [
+        "El-Menyar A",
+        "Al-Thani H",
+        "Al-Hassani I",
+        "Naduvilekandy M",
+        "Alkahlout L",
+        "Mogassabi W",
+        "Alkhateeb SO",
+        "El Beyrouti H"
+      ],
+      "journal": "Journal of endovascular therapy : an official journal of the International Society of Endovascular Specialists",
+      "date": "2026-12-26",
+      "year": 2026,
+      "abstract": "OBJECTIVES: To explore and compare neurological outcomes after open surgical repair (OSR) versus thoracic endovascular aortic repair (TEVAR) in patients with acute or chronic thoracic type B aortic dissection (TBAD).\n\nDESIGN: Systematic review and meta-analysis.\n\nMETHODS: This review followed the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) guidelines and was registered with PROSPERO. A comprehensive literature search was performed in PubMed/MEDLINE, Embase, and Cochrane Library between January 1, 2010, and August 31, 2025. Random-effects models were used for meta-analysis. Heterogeneity was assessed using the I2 statistic, and subgroup analyses were performed. Reporting bias assessment was performed using funnel plots and Egger's test. Risk of bias and evidence of certainty were assessed. Outcomes included stroke and spinal cord ischemia (SCI), such as paraplegia/paraparesis.\n\nRESULTS: Twenty-two studies met the predefined inclusion criteria, comprising 23 223 patients with TBAD (6463 had TEVAR and 16 760 had OSR). All included studies were observational, including administrative database analyses. Patients undergoing TEVAR were older compared with those undergoing OSR. The prevalence of diabetes mellitus and chronic kidney disease was higher in the TEVAR group than in the OSR group. Overall, TEVAR was associated with a significantly lower risk of stroke compared with OSR (risk ratio [RR] ≈ 0.62, 95% CI [0.51-0.77]), with low to moderate heterogeneity (I2 = 20.4%). Pooled analysis of SCI demonstrated no statistically significant difference between TEVAR and OSR (RR ≈ 0.83, 95% CI [0.57-1.20]), with low statistical heterogeneity (I2 = 7.3%).\n\nCONCLUSIONS: In patients with TBAD, TEVAR is associated with a significantly lower risk of neurological complications compared with OSR. However, the certainty of evidence is very low, and confounding and differences in patient selection may influence the observed associations. The neurological benefit of TEVAR is primarily related to a lower risk of stroke. Spinal cord protection in both endovascular and open repair remains a major challenge. Clinical trials and further preventive strategies for SCI during aortic interventions are warranted.Clinical ImpactIn patients with acute or chronic type B aortic dissection, observational studies show that endovascular aortic repair (TEVAR) is associated with a significantly lower risk of neurological complications than open repair (OSR), mainly reflecting a lower risk of stroke. However, the certainty of the evidence in this metaanalysis is very low. Confounding and differences in patient selection may partly account for the observed associations. Protecting the spinal cord during remains a major challenge in both TEVAR and OSR. Clinical trials and further strategies to prevent spinal cord ischemia during aortic interventions are warranted.",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "topics": [
+        "endocrine",
+        "nephrology",
+        "neurology"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43242415",
+      "pmid": "43242415",
+      "doi": "10.1177/27683605261516535",
+      "title": "Mental Health and Coping Strategies Including Traditional, Complementary, and Integrative Medicine Use Among University Students: A Qualitative Study.",
+      "authors": [
+        "Tan SF",
+        "Abdul Manan Sulong H",
+        "Yong YK",
+        "Hayati A",
+        "Leong Bin Abdullah MFI",
+        "Lim V"
+      ],
+      "journal": "Journal of integrative and complementary medicine",
+      "date": "2026-12-26",
+      "year": 2026,
+      "abstract": "BACKGROUND: The number of university students with serious mental disorders has increased significantly over the past few years; however, many do not seek timely support from conventional health care professionals. This may lead students to find other ways to manage their symptoms, including the use of traditional, complementary, and integrative medicine (TCIM). Although TCIM is widely used to address various health concerns, its role as a coping choice for students' depression, anxiety, and stress-related issues remains poorly understood.\n\nOBJECTIVE: This study aimed to evaluate Malaysian students' practices related to the use of TCIM for depression, anxiety, and stress.\n\nDESIGN: A purposive sample of selected students who had participated in the Phase I face-to-face cross-sectional survey and experienced moderate-to-extremely severe symptoms of depression, anxiety, and stress, as measured by the Depression, Anxiety, and Stress Scale-21 (DASS-21) scores, was subsequently recruited to participate in Phase II Focus Group Discussion (FGD). Three online FGD sessions were conducted with 21 students aged between 20 and 42 years who studied in Penang, Malaysia. The transcripts of all the discussions were generated from an audio recorder and analyzed for prominent themes, which were independently coded using NVIVO15 software and verified by TCIM experts.\n\nRESULTS: Based on Phase I findings, all 21 students experienced moderate-to-extremely severe symptoms of anxiety, while nine and six experienced students reported moderate-to-severe symptoms of stress and depression, respectively. The Phase II FGD findings indicated that the most common coping strategies used by students to deal with their depression, anxiety, and stress-related issues include health behavior approaches such as exercising, listening to music, sleeping, enjoying with nature, having a pet, and traveling; emotion-focused approaches such as crying and talking to family and friends; and problem-solving approaches such as writing down their feelings and plan for the solutions. Some participants also reported using TCIM modalities, including psychological approaches such as religious-spiritual therapy, prayer, acupuncture, yoga, and meditation; physical approaches such as massage therapy; and nutritional approaches such as vitamin and mineral supplements containing vitamin D and Magnesium, as well as herbal supplements containing Ashwagandha, to cope with their depression, anxiety, and stress-related issues.\n\nCONCLUSION: These findings highlight the need to enhance awareness of students' mental health issues and promote safe and evidence-based TCIM practices to support their mental wellbeing and coping abilities within university settings.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "imaging"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
       "id": "pmid:43242404",
       "pmid": "43242404",
       "doi": "10.1111/tmi.70280",
@@ -32444,6 +33085,38 @@
       "source": "PubMed"
     },
     {
+      "id": "pmid:42752589",
+      "pmid": "42752589",
+      "doi": "10.1093/ced/llag384",
+      "title": "Gamification of dermatology diagnostics training: a nationwide, randomized controlled trial of 34 556 cases.",
+      "authors": [
+        "Kristensen SIP",
+        "Ternov NK",
+        "Nervil GG",
+        "Andersen SAW",
+        "Guitera P",
+        "Braun RP",
+        "Konge L",
+        "Navarrete-Dechent C",
+        "Hölmich LR",
+        "Frendø M"
+      ],
+      "journal": "Clinical and experimental dermatology",
+      "date": "2026-12-26",
+      "year": 2026,
+      "abstract": "BACKGROUND: Skin cancer incidence is rising, as is the focus on efficient, evidence-based diagnostic training. However, proficiency in skin cancer diagnosis requires years of practice, and methods to accelerate learning are therefore necessary. Gamification - integration of game-like mechanics - is a promising method.\n\nOBJECTIVES: To evaluate the effects of gamification - in the form of leaderboards showing participants' ranking - on the amount of training and skill acquisition in medical students through directed, self-regulated, virtual training.\n\nMETHODS: In a nationwide randomized controlled trial, participants were randomized to either the gamification or control group, both of which had access to a quiz-based dermatology diagnosis training platform. The gamification group received a daily leaderboard showing rank, based on points earned through training. Diagnostic skills were assessed via validated 12-case pretests and post-tests. Data were analysed using linear mixed models and t-tests.\n\nRESULTS: Seventy-one participants were included; 34 556 assessments were completed. The gamification group trained 3.3 times as many cases as the control group: 785 [95% confidence interval (CI) 437-1134] vs. 240 (95% CI 154-325); P < 0.01. There was no significant difference in diagnostic skill improvement: 0.12 points out of 12 (95% CI -0.7 to 1.3) vs. 0.65 points out of 12 (95% CI -0.2 to 1.5), respectively; P = 0.40. The changes were 2.2% and 14.3%, respectively, relative to baseline.\n\nCONCLUSIONS: Gamification led to substantially increased training volume, without improving skill acquisition. This may be explained by a shift in focus towards leaderboard placement, diminishing motivation to internalize learning content. Improved understanding of evidence-based dermatology training - namely the most efficient methods for reaching proficiency - is needed and requires further large, randomized trials.",
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "topics": [
+        "clinical-trials"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
       "id": "pmid:42750566",
       "pmid": "42750566",
       "doi": "10.1093/imammb/dqag011",
@@ -32463,6 +33136,85 @@
       ],
       "topics": [
         "electrophysiology"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:42743399",
+      "pmid": "42743399",
+      "doi": "10.1093/ced/llag401",
+      "title": "Diagnostic pitfalls of cutaneous nontuberculous mycobacterial infection: lessons from a culture-confirmed cohort.",
+      "authors": [
+        "Tsai RJ",
+        "Foo HL",
+        "Kwong HL",
+        "Pan JY"
+      ],
+      "journal": "Clinical and experimental dermatology",
+      "date": "2026-12-26",
+      "year": 2026,
+      "abstract": "",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "infectious"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:42708402",
+      "pmid": "42708402",
+      "doi": "10.1093/ced/llag363",
+      "title": "Real-world drug survival of guselkumab in patients with psoriasis stratified by weight and comorbidities: retrospective, observational data from the British Association of Dermatologists Biologics and Immunomodulators Register.",
+      "authors": [
+        "Savage LJ",
+        "Gkini MA",
+        "Wang X",
+        "Topping L",
+        "Chauhan B"
+      ],
+      "journal": "Clinical and experimental dermatology",
+      "date": "2026-12-26",
+      "year": 2026,
+      "abstract": "BACKGROUND: In the UK, 89.1% of patients with moderate-to-severe psoriasis are overweight or obese, and 53.2% have at least one comorbidity. However, real-world data on biologic-treated patients with psoriasis and comorbidities remain limited.\n\nOBJECTIVES: To compare 36-month drug survival of guselkumab in patients across weight and body mass index (BMI) categories, and in those with or without specific comorbidities.\n\nMETHODS: This retrospective cohort study used data from the British Association of Dermatologists Biologics and Immunomodulators Register (BADBIR), collected from January 2018 to July 2024. Co-primary outcomes were overall drug survival, and drug survival stratified by weight and BMI categories, over 36 months, for guselkumab-treated patients. Secondary outcomes included 36-month drug survival among guselkumab-treated patients with and without specific comorbidities, including but not limited to metabolic syndrome, hypertension, anxiety and/or depression. Kaplan-Meier methodology was used to estimate probabilities for time-to-treatment discontinuation across all patient groups analysed.\n\nRESULTS: Among the 482 participants included in this analysis who initiated guselkumab treatment, 36-month drug survival was generally high, with an overall drug survival rate of 0.75 [95% confidence interval (CI) 0.71-0.79]. Stratified by weight, drug survival rates were 0.71 (95% CI 0.59-0.86) for patients < 80 kg, 0.79 (95% CI 0.71-0.87) for those 80 to < 90 kg, 0.74 (95% CI 0.68-0.82) for those 90 to < 100 kg and 0.74 (95% CI 0.66-0.82) for those ≥ 100 kg. Drug survival by BMI category was 0.78 (95% CI 0.71-0.86) for patients < 30 kg m-2 and 0.73 (95% CI 0.69-0.79) for those ≥ 30 kg m-2. Across all comorbidities analysed, the drug survival rate at 36 months remained ≥ 0.69, with no significant differences observed in patients with comorbidities compared with those without.\n\nCONCLUSIONS: In this UK real-world analysis, drug survival rates for guselkumab over 36 months were consistent across patients with psoriasis in different weight and BMI categories, and were not adversely affected by the presence of comorbidities. This analysis has limitations due to the high proportion of missing weight and BMI data at baseline. Nonetheless, these findings support guselkumab use as a durable treatment option in routine practice for patients with obesity and other common comorbidities.",
+      "publication_types": [
+        "Journal Article",
+        "Observational Study"
+      ],
+      "topics": [
+        "prevention"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:42642042",
+      "pmid": "42642042",
+      "doi": "10.1093/ced/llag372",
+      "title": "Effectiveness, safety and tolerability of ozenoxacin 2% lotion vs. clindamycin 1% lotion in mild-to-moderate truncal acne: an open-label randomized controlled clinical trial.",
+      "authors": [
+        "Das A",
+        "Chatterjee S",
+        "Banerjee S",
+        "Sengupta S"
+      ],
+      "journal": "Clinical and experimental dermatology",
+      "date": "2026-12-26",
+      "year": 2026,
+      "abstract": "BACKGROUND: Truncal acne is a frequently encountered but relatively understudied manifestation of acne vulgaris and is often associated with significant physical discomfort and psychosocial impact. Topical clindamycin has been used extensively in mild-to-moderate acne; however, there are concerns regarding antimicrobial resistance, which has prompted interest in alternative topical agents. Ozenoxacin, a nonfluorinated quinolone, offers broad-spectrum antibacterial activity with minimal systemic absorption.\n\nOBJECTIVES: To compare the effectiveness, safety and tolerability of ozenoxacin 2% lotion with clindamycin 1% lotion in patients with mild-to-moderate truncal acne.\n\nMETHODS: This institution-based, open-label, randomized controlled trial (registered with the Clinical Trials Registry of India: CTRI/2025/02/080133) included 78 patients aged 18-35 years with mild-to-moderate truncal acne. Participants were randomized to receive either ozenoxacin 2% lotion or clindamycin 1% lotion applied twice daily for 12 weeks. Both groups received adapalene 0.1% gel for once-daily application at bedtime. Clinical efficacy and quality of life were assessed using total, inflammatory and noninflammatory lesion counts, and the Investigator Global Assessment, Cardiff Acne Disability Index and Dermatology Life Quality Index scores. Safety was evaluated through adverse event monitoring.\n\nRESULTS: Thirty-five patients in the ozenoxacin group and 34 in the clindamycin group completed the study. Both groups demonstrated statistically significant improvement from baseline in all efficacy parameters at 12 weeks (P < 0.05). Intergroup comparisons showed no statistically significant differences across clinical or quality-of-life outcomes. Both treatments were well tolerated, with only mild and transient adverse effects reported.\n\nCONCLUSIONS: Ozenoxacin demonstrated comparable efficacy and tolerability to clindamycin when used in combination with adapalene in truncal acne.",
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Comparative Study"
+      ],
+      "topics": [
+        "clinical-trials"
       ],
       "has_full_text": false,
       "full_text_url": null,
@@ -32492,6 +33244,57 @@
       ],
       "topics": [
         "congenital"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:41608870",
+      "pmid": "41608870",
+      "doi": "10.1093/ced/llag046",
+      "title": "A painful, enlarging plaque on the thigh of a patient with type 1 diabetes.",
+      "authors": [
+        "Sun L",
+        "Ge H"
+      ],
+      "journal": "Clinical and experimental dermatology",
+      "date": "2026-12-26",
+      "year": 2026,
+      "abstract": "",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "endocrine"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43242647",
+      "pmid": "43242647",
+      "doi": "10.1016/j.apmr.2026.10.015",
+      "title": "Designing and Enhancing Home Environments for Aging Well With Vision Loss: A Guide for Older Adults and Care Partners.",
+      "authors": [
+        "Denson MG",
+        "Jaiswal A",
+        "Heyn PC",
+        "Terhune E",
+        "Xu Z",
+        "Castellanos J"
+      ],
+      "journal": "Archives of physical medicine and rehabilitation",
+      "date": "2026-12-25",
+      "year": 2026,
+      "abstract": "",
+      "publication_types": [
+        "Journal Article",
+        "Practice Guideline"
+      ],
+      "topics": [
+        "guidelines"
       ],
       "has_full_text": false,
       "full_text_url": null,
@@ -46363,6 +47166,178 @@
       ],
       "topics": [
         "research-methods"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43242661",
+      "pmid": "43242661",
+      "doi": "10.1097/CRD.0000000000001577",
+      "title": "Recent Advances in Plasma Biomarkers for Atrial Fibrillation and Clinical Significance.",
+      "authors": [
+        "Zhang LL",
+        "Yang Q",
+        "He GW"
+      ],
+      "journal": "Cardiology in review",
+      "date": "2026-12-23",
+      "year": 2026,
+      "abstract": "Atrial fibrillation (AF) is the most common type of arrhythmia, and its complications include systemic embolism, stroke, hospitalization, and heart failure, etc. AF has become a serious global public health problem, but its precise pathogenesis remains poorly understood. Investigations in recent years have shown that the study of biomarkers is of great significance for the discovery of the pathophysiological mechanisms of AF. The biomarkers in plasma have particular significance for diagnosis and disease progress monitoring, with potentially high sensitivity and specificity. Identifying plasma biomarkers associated with AF can not only reflect the current disease status or prognosis of patients but also provide critical information for effective treatment. In this review, we evaluated the evidence for the role and pathophysiological significance of plasma biomarkers in AF. We first summarized the evidence for a role of plasma metabolite biomarkers, protein biomarkers, RNA biomarkers, and biomarkers in the extracellular vesicles (exosomes) in AF. For each type of biomarker, we described the details of the available information on its significance in AF and the conditions that predispose individuals to develop AF. Subsequently, we discussed the potential clinical significance of these biomarkers in the diagnosis and assessment of therapeutic effects in AF and perspectives, highlighting the crucial questions to be addressed in future research.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "electrophysiology",
+        "heart-failure",
+        "neurology"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43242653",
+      "pmid": "43242653",
+      "doi": "10.1097/CRD.0000000000001604",
+      "title": "Readmission Burden Beyond the First Readmission After Hospitalization for Acute Myocardial Infarction, Heart Failure, Coronary Artery Bypass Grafting, or Acute Myocarditis in the United States.",
+      "authors": [
+        "Sah R",
+        "Sorescu GP",
+        "Doddareddy NP",
+        "Tripath A",
+        "Gautam K",
+        "Sah S",
+        "Shah S",
+        "Thapa S",
+        "Chand S",
+        "Frishman WH",
+        "Aronow WS"
+      ],
+      "journal": "Cardiology in review",
+      "date": "2026-12-23",
+      "year": 2026,
+      "abstract": "We measured cumulative readmission bed-days and hospital costs within 30, 90, and 180 days of hospitalization for acute myocardial infarction (AMI), heart failure (HF), coronary artery bypass grafting (CABG), or acute myocarditis and separated the first readmission from subsequent readmissions. The annual weighted index cohorts included 570,262 AMI, 927,624 HF, 171,138 CABG, and 1927 myocarditis hospitalizations. Within 180 days, 26.9% of AMI, 48.7% of HF, 20.8% of CABG, and 14.0% of myocarditis patients were readmitted; readmission bed-days per index patient were 2.42, 5.88, 1.71, and 1.51; and readmissions after the first accounted for 43% (95% CI, 42%-43%), 48% (95% CI, 48%-48%), 34% (95% CI, 34%-35%), and 41% (95% CI, 34%-49%) of those bed-days (compared with 10%-14% at 30 days) and 37%, 46%, 31%, and 41% of readmission costs. Between 58% (CABG) and 73% (HF) of the 180-day readmission bed-days accrued after day 30. Readmissions within 180 days cost approximately $3.7 billion (AMI), $15.2 billion (HF), and $0.7 billion (CABG) a year, of which $1.4, $6.9, and $0.2 billion followed the first readmission. The sensitivity analyses were consistent with the main results.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "heart-failure"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43242651",
+      "pmid": "43242651",
+      "doi": "10.1097/CRD.0000000000001598",
+      "title": "Chagas Disease and Heart Transplantation: Challenges and Management in the Era of Mandated Testing.",
+      "authors": [
+        "Tatem LL",
+        "Taimur S",
+        "Okumura K",
+        "Dhand A"
+      ],
+      "journal": "Cardiology in review",
+      "date": "2026-12-23",
+      "year": 2026,
+      "abstract": "Chagas disease, caused by the parasitic protozoan Trypanosoma cruzi, has 2 distinct implications for solid organ transplantation: transmission from an infected donor to a previously uninfected recipient and reactivation of chronic infection in a seropositive recipient after immunosuppression. These pathways converge in heart transplantation, where risk is amplified by myocardial tropism, intensive immunosuppression, and the potential for Chagas myocarditis to mimic acute cellular rejection. Historical US data demonstrated donor-derived transmission in 3 of 4 (75%) recipients of hearts from seropositive donors, a risk substantially higher than that observed after kidney or liver transplantation. Consequently, heart allografts from T. cruzi seropositive donors are generally avoided, whereas selected noncardiac organs may be used with informed consent and structured posttransplant surveillance. In contrast, heart transplantation is an established treatment for end-stage Chagas cardiomyopathy. Reactivation is frequent after heart transplantation but is increasingly detected before symptoms through serial quantitative polymerase chain reaction. Rising parasite burden across sequential samples, rather than an isolated positive result, is the most informative molecular signal. Endomyocardial biopsy, tissue polymerase chain reaction, immunohistochemistry, and cerebrospinal fluid testing remain important when organ-invasive disease is suspected. Benznidazole remains the preferred treatment for acute donor-derived infection and reactivation, and nifurtimox is an alternative. Universal posttransplant prophylaxis is not routine, and most contemporary practice favors intensive surveillance with preemptive treatment. This review summarizes evolving US epidemiology, diagnostics, and organ-specific risk to guide prevention and management in heart transplantation.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "heart-failure"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43242640",
+      "pmid": "43242640",
+      "doi": "10.1097/CRD.0000000000001580",
+      "title": "The Endocrine Heart Reimagined: Endocrine Crosstalk in Heart Failure and the Emergence of Precision Cardio-Endocrinology.",
+      "authors": [
+        "Imtiaz MFB",
+        "Fatima A",
+        "Akram MB",
+        "Ashraf S",
+        "Zubair MA",
+        "Ishfaq R"
+      ],
+      "journal": "Cardiology in review",
+      "date": "2026-12-23",
+      "year": 2026,
+      "abstract": "Heart failure (HF) has traditionally been defined as a hemodynamic disorder resulting from structural and functional cardiac impairment. However, contemporary evidence increasingly supports a broader systemic perspective, recognizing HF as a complex cardiovascular syndrome involving bidirectional communication between the heart and multiple endocrine organs. The concept of the \"endocrine heart\" highlights interactions with the thyroid, adrenal glands, pancreas, adipose tissue, pituitary gland, gonads, kidneys, and bone. Dysregulation across these interconnected axes contributes to myocardial remodeling, inflammation, fibrosis, metabolic dysfunction, and progressive cardiac impairment. Thyroid hormone abnormalities influence myocardial contractility and energy metabolism, whereas adrenal pathways demonstrate distinct responses to cardiovascular stress. Acute hypothalamic-pituitary-adrenal axis and sympathetic activation initially support circulatory adaptation; however, persistent sympathetic stimulation and chronic renin-angiotensin-aldosterone system activation promote adverse remodeling. Similarly, pituitary and thyroid alterations may represent adaptive responses to acute illness but become maladaptive during prolonged disease. Insulin resistance and diabetes contribute to cardiomyocyte dysfunction through glucotoxicity, lipotoxicity, and mitochondrial impairment. Epicardial adipose tissue releases adipokines and inflammatory mediators that amplify myocardial inflammation and fibrosis. Growth hormone and sex hormone deficiencies, alongside disturbances in mineral metabolism, may further aggravate cardiovascular dysfunction. Conversely, the failing heart acts as an endocrine organ by secreting natriuretic peptides and cardiokines that influence systemic physiology. Therapeutic advances, including sodium-glucose cotransporter-2 inhibitors and glucagon-like peptide-1 receptor agonists, further emphasize endocrine-metabolic pathways in HF management. This narrative review presents HF as a multiglandular network disorder rather than an isolated cardiac condition, highlighting opportunities for precision phenotyping, biomarker development, and individualized therapeutic strategies through an integrated cardio-endocrinology framework.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "endocrine",
+        "heart-failure"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43242639",
+      "pmid": "43242639",
+      "doi": "10.1097/CRD.0000000000001601",
+      "title": "Health Equity in ST-Segment Elevation Myocardial Infarction: A Review of Socioeconomic Disparities Across the Care Continuum.",
+      "authors": [
+        "Padda I",
+        "Almakadma AH",
+        "Atwal H",
+        "Enriquez F",
+        "Fulton M",
+        "Malhi A",
+        "Adedayo A",
+        "Saith SE",
+        "Frishman WH",
+        "Aronow WS"
+      ],
+      "journal": "Cardiology in review",
+      "date": "2026-12-23",
+      "year": 2026,
+      "abstract": "Socioeconomic status (SES) is a major determinant of cardiovascular health and significantly influences the presentation, management, and outcomes of ST-segment elevation myocardial infarction (STEMI). Although advances in regional STEMI systems have improved survival, substantial socioeconomic disparities persist throughout the continuum of care. Individuals with low SES have been found to be less likely to engage with public health promotions, resulting in delayed recognition of their symptoms. These disparities are further compounded by a higher prevalence of cardiovascular risk factors, including hypertension, diabetes mellitus, smoking, and preexisting coronary artery disease, resulting in worse short- and long-term clinical outcomes. Beyond financial challenges, barriers in health literacy, transportation, language, social support, geographic access to percutaneous coronary intervention-capable centers, and other social determinants of health contribute to inequities in STEMI care across both universal and mixed healthcare systems. This review summarizes the current evidence describing the relationship between SES and STEMI outcomes, explores the biological, behavioral, and healthcare system mechanisms underlying these disparities, and discusses opportunities to improve equity through targeted public health initiatives, optimized STEMI systems of care, enhanced secondary prevention, and policies addressing the broader social determinants of cardiovascular disease.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "coronary",
+        "endocrine",
+        "prevention"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43242637",
+      "pmid": "43242637",
+      "doi": "10.1097/CRD.0000000000001583",
+      "title": "Catestatin and Cardiovascular Diseases.",
+      "authors": [
+        "Manolis AA",
+        "Manolis TA",
+        "Vouliotis A",
+        "Manolis AS"
+      ],
+      "journal": "Cardiology in review",
+      "date": "2026-12-23",
+      "year": 2026,
+      "abstract": "Catestatin, a 21-amino acid neuropeptide derived from chromogranin A, is a potent endogenous inhibitor of catecholamine release and an important controller of sympathovagal balance which is essential for cardiovascular (CV) homeostasis. This peptide acts as an indicator of autonomic and structural deterioration, and may become a tool for CV risk assessment. We herein present data which point to the possibility of using catestatin as a treatment for many CV diseases (CVDs) as this molecule increases the production of nitric oxide in cardiomyocytes and endothelial cells. Catestatin's role in the development of CVDs and its potential as a therapeutic target are interesting topics in cardiology. Several studies suggest the importance of this peptide for the development of common diseases, such as CVDs, which remain a serious and expensive problem for healthcare systems worldwide. Moreover, catestatin can be a biochemical marker for patients with heart failure. There are diseases in which the role of catestatin is still not fully understood, for example, atherosclerosis, as studies about the influence of catestatin on the remodeling of the vessel walls are inconsistent. Some of the reported studies are just preliminary to the subsequent phases of research on catestatin's involvement in CVDs. However, it is too soon to generalize catestatin's importance for CVDs such as coronary artery disease, heart failure, and arterial hypertension.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "coronary",
+        "endocrine",
+        "heart-failure",
+        "prevention"
       ],
       "has_full_text": false,
       "full_text_url": null,
@@ -358802,1003 +359777,6 @@
       ],
       "has_full_text": false,
       "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42968627",
-      "pmid": "42968627",
-      "doi": "10.1093/europace/euag312",
-      "title": "Role of reverse remodelling in recurrence of atrial fibrillation after patient-tailored catheter ablation.",
-      "authors": [
-        "Obada GT",
-        "Ogbomo-Harmitt S",
-        "Deprez M",
-        "Vandersickel N",
-        "Aslanidi O"
-      ],
-      "journal": "Europace : European pacing, arrhythmias, and cardiac electrophysiology : journal of the working groups on cardiac pacing, arrhythmias, and cardiac cellular electrophysiology of the European Society of Cardiology",
-      "date": "2026-12-02",
-      "year": 2026,
-      "abstract": "AIMS: Catheter ablation (CA) is a curative treatment for atrial fibrillation (AF), yet success rates remain sub-optimal, with ∼50% of patients with persistent AF experiencing recurrence after 1 year. This may be due to the self-perpetuating nature of AF, which remodels atrial structure and cellular properties, while successful treatment can induce reverse remodelling (RR). This study develops a patient-specific CA strategy to directly target re-entrant drivers (RDs) and investigates the role of RR in AF recurrence.\n\nMETHODS AND RESULTS: Left atrial (LA) models were reconstructed from LGE-MRI scans of AF patients (n = 15) and coupled with the Courtemanche-Ramirez-Nattel (CRN) electrophysiology model. RDs were induced via pacing, identified using DGM analysis, and targeted ablation was performed in silico. Pulmonary vein isolation (PVI) was applied as a reference. Following termination, AF recurrence was tested under three levels of electrical reverse remodelling (ERR: 0%, 50%, and 100%), with and without structural reverse remodelling (SRR). Targeted ablation acutely terminated AF in all patient-specific models. After the first procedure, AF recurrence decreased progressively from 55% at 0% ERR to 36.7% at 50% ERR and 5% at 100% ERR; with additional SRR, recurrence was further reduced to 46.7%, 26.7%, and 0%, respectively. After the second CA procedure, AF recurrence rates were 42.9%, 17.9%, and 0% without SRR and 25%, 14.3%, and 0% with SRR.\n\nCONCLUSION: This study highlights the importance of RR for therapy success, with a novel targeted CA technique ensuring <5% AF recurrence in patient-specific simulations. After clinical validation, this approach can help improve long-term patient outcomes.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "electrophysiology"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13826017/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42955042",
-      "pmid": "42955042",
-      "doi": "10.1016/j.jaccas.2026.110900",
-      "title": "Severe Hypercoagulability With Nonbacterial Thrombotic Endocarditis After KRAS Inhibitor Exposure: A Perfect Storm.",
-      "authors": [
-        "Villa-Etchegoyen C",
-        "Fohtung RB",
-        "Lee KS",
-        "Ayoub C",
-        "Arsanjani R"
-      ],
-      "journal": "JACC. Case reports",
-      "date": "2026-12-02",
-      "year": 2026,
-      "abstract": "BACKGROUND: Nonbacterial thrombotic endocarditis (NBTE) is a rare malignancy-associated condition causing systemic embolization and valvular dysfunction. Its presentation as new severe mitral regurgitation (MR) may be difficult to recognize.\n\nCASE SUMMARY: A 76-year-old man with metastatic pancreatic adenocarcinoma developed progressive dyspnea after treatment with the KRAS inhibitor daraxonrasib. Echocardiography demonstrated new severe MR with leaflet thickening and broad-based echodensities. His course was complicated by pulmonary embolism, recurrent coronary thrombosis, and persistently negative blood cultures. Transesophageal echocardiography confirmed bilateral leaflet involvement with a central coaptation defect. Anticoagulation was changed to low-molecular-weight heparin.\n\nDISCUSSION: NBTE should be considered in patients with malignancy presenting with new MR and thrombotic events without evidence of infection. The temporal association with KRAS inhibition is noteworthy but does not establish causality.\n\nTAKE-HOME MESSAGE: NBTE may present as subacute MR. Echocardiography and clinical context are essential for timely diagnosis and management.",
-      "publication_types": [
-        "Case Reports",
-        "Journal Article"
-      ],
-      "topics": [
-        "hematology",
-        "valvular"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42954804",
-      "pmid": "42954804",
-      "doi": "10.1128/aac.01121-26",
-      "title": "Pharmacokinetic interactions of azithromycin and ethambutol with or without SPR720 in healthy participants.",
-      "authors": [
-        "Wong SL",
-        "Ussery XT",
-        "Bhatt N",
-        "Hamed KA"
-      ],
-      "journal": "Antimicrobial agents and chemotherapy",
-      "date": "2026-12-02",
-      "year": 2026,
-      "abstract": "SPR720 is an aminobenzimidazole prodrug that is rapidly converted in vivo to SPR719, an inhibitor of the DNA gyrase B ATPase subunit in mycobacteria. SPR719 demonstrates potent in vitro activity against clinically relevant Mycobacterium avium complex (MAC) species. This study evaluated the pharmacokinetics (PK), safety, and tolerability of SPR720, azithromycin, and ethambutol administered alone and in combination in healthy adults. Participants were assigned to one of five groups and received the following oral regimens daily for 7 days: (1) SPR720 1,000 mg, (2) azithromycin 500 mg, (3) ethambutol 800 mg, (4) SPR720 plus azithromycin and ethambutol, or (5) azithromycin plus ethambutol. PK and safety analyses included 39 participants. Between-group PK comparisons were descriptive, and no formal statistical hypothesis testing was performed. On Day 7, mean SPR719 AUC0-τ was 15% higher with SPR720 plus azithromycin and ethambutol than with SPR720 alone, indicating a modest difference in SPR719 exposure. Azithromycin exposure increased from Day 1 to Day 7, consistent with its long half-life. On Day 7, mean azithromycin AUC0-τ was 56% higher with azithromycin plus ethambutol than with azithromycin alone but was 47% lower with the three-drug regimen than with azithromycin plus ethambutol. Mean ethambutol AUC0-τ was 19% lower with azithromycin plus ethambutol and 48% lower with the three-drug regimen than with ethambutol alone. Macrolides remain the cornerstone of MAC pulmonary disease (MAC-PD) therapy. These descriptive findings highlight the importance of evaluating PK within multidrug regimens for MAC-PD rather than extrapolating from single- or dual-agent studies.CLINICAL TRIALSThis study is registered with ClinicalTrials.gov as NCT05966688.",
-      "publication_types": [
-        "Clinical Trial, Phase I",
-        "Controlled Clinical Trial",
-        "Journal Article"
-      ],
-      "topics": [
-        "clinical-trials",
-        "respiratory"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13825966/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42949629",
-      "pmid": "42949629",
-      "doi": "10.1128/aac.00227-26",
-      "title": "An open-label, Phase 1 study to evaluate the drug-drug interaction between ulonivirine and the combined oral contraceptive levonorgestrel/ethinyl estradiol in female participants without HIV.",
-      "authors": [
-        "Robinson M",
-        "Gillespie G",
-        "Kandala B",
-        "Ankrom W",
-        "Iwamoto M",
-        "Pajkovic N",
-        "Liu Y",
-        "Garrett GC",
-        "Hernandez-Illas M",
-        "Nussbaum JC"
-      ],
-      "journal": "Antimicrobial agents and chemotherapy",
-      "date": "2026-12-02",
-      "year": 2026,
-      "abstract": "Ulonivirine is a non-nucleoside reverse transcriptase inhibitor in development as an oral, once-weekly treatment for HIV-1 in combination with investigational islatravir. The effect of ulonivirine on the pharmacokinetics of an oral contraceptive, levonorgestrel (LNG)/ethinyl estradiol (EE) was evaluated in females without HIV. In this Phase 1 study (MK-8507-009), postmenopausal or oophorectomized females received a single dose of LNG/EE (0.1 mg/0.02 mg), followed by a 5-day washout period. Participants then received ulonivirine 400 mg once-weekly for 3 weeks, and LNG/EE was co-administered with the third dose. Blood samples were collected for pharmacokinetics analysis. Safety and tolerability were monitored by clinical and laboratory assessments. Twenty adults (90% White; 100% Hispanic or Latina) were enrolled (median age, 56 years; range, 47-66 years). Two participants discontinued for reasons considered unrelated to ulonivirine. The geometric mean ratios ([LNG/EE + ulonivirine]/[LNG/EE]; 90% CI) for plasma AUC0-inf of LNG and EE were 0.88 (0.84-0.93) and 0.85 (0.82-0.89). Maximum plasma concentration of LNG and EE decreased (26% and 20%, respectively) with LNG/EE + ulonivirine versus LNG/EE alone. Ulonivirine pharmacokinetics were similar for LNG/EE + ulonivirine and LNG/EE alone. Four participants (20%) experienced ≥1 adverse event: 2 (10%) after administration of LNG/EE alone and 2 (10.5%) after co-administration of LNG/EE + ulonivirine. All adverse events were mild and considered unrelated to study intervention. Co-administration of ulonivirine 400 mg once-weekly with a single dose of LNG/EE had no clinically meaningful effect on the pharmacokinetics of LNG or EE in females without HIV and was generally well tolerated.",
-      "publication_types": [
-        "Journal Article",
-        "Clinical Trial, Phase I"
-      ],
-      "topics": [
-        "clinical-trials"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13826000/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42944662",
-      "pmid": "42944662",
-      "doi": "10.1016/j.jaccas.2026.110866",
-      "title": "Fabry Disease, Valvular Disease and Infective Endocarditis: A Rare Intersection.",
-      "authors": [
-        "Awada H",
-        "Chawla R",
-        "Shepherd Y",
-        "Kumar R",
-        "Oganesian B",
-        "Yetenikyan D"
-      ],
-      "journal": "JACC. Case reports",
-      "date": "2026-12-02",
-      "year": 2026,
-      "abstract": "BACKGROUND: Infective endocarditis may present with nonspecific systemic symptoms that mimic other conditions, creating diagnostic challenges in high-risk patients.\n\nCASE SUMMARY: A 44-year-old man with advanced Fabry disease, bioprosthetic aortic valve replacement, and a chronic Port-A-Cath presented with fever, chills, and malaise shortly after pegunigalsidase alfa infusion, initially raising concern for an infusion reaction. Persistent methicillin-sensitive Staphylococcus aureus bacteremia prompted further evaluation, revealing right-sided native tricuspid valve infective endocarditis with septal leaflet perforation and severe tricuspid regurgitation. Prosthetic aortic valve involvement remained clinically suspected despite nondiagnostic imaging. Brain magnetic resonance imaging demonstrated multifocal septic embolic infarctions. He received targeted intravenous antibiotics, catheter removal, multidisciplinary care, and cardiothoracic surgical evaluation, with continued medical management recommended.\n\nCONCLUSION: This case emphasizes maintaining suspicion for infective endocarditis despite a plausible alternative diagnosis and highlights the role of multimodality imaging in guiding management.\n\nTAKE-HOME MESSAGES: Persistent S aureus bacteremia should prompt evaluation for infective endocarditis in high-risk patients even when symptoms initially suggest a plausible alternative diagnosis. Multimodality imaging and multidisciplinary assessment are essential when initial imaging is nondiagnostic or clinical findings suggest embolic complications.",
-      "publication_types": [
-        "Case Reports",
-        "Journal Article"
-      ],
-      "topics": [
-        "valvular"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42944661",
-      "pmid": "42944661",
-      "doi": "10.1016/j.jaccas.2026.110857",
-      "title": "Sinus Bradycardia Limiting Beta-Blockade in Catecholaminergic Polymorphic Ventricular Tachycardia: Atrial Leadless Pacing.",
-      "authors": [
-        "Timilsina S",
-        "Ali R",
-        "Tejeda AP",
-        "Cogan J",
-        "Castillo D",
-        "Lanes DB",
-        "Losiniecki FJ"
-      ],
-      "journal": "JACC. Case reports",
-      "date": "2026-12-02",
-      "year": 2026,
-      "abstract": "BACKGROUND: Beta-blockade is the cornerstone of therapy in catecholaminergic polymorphic ventricular tachycardia (CPVT), but coexisting sinus node dysfunction can prevent adequate dosing.\n\nCASE SUMMARY: A woman aged in her late 20s presented with exertional syncope. She had profound sinus bradycardia and reproducible exercise-induced multiform ventricular ectopy in a structurally normal heart, supporting a diagnosis of CPVT, later confirmed with genetic testing (pathogenic RYR2 variant). Resting heart rates in the low 30s precluded beta-blocker initiation. After shared decision-making in which she declined transvenous leads, an atrial leadless pacemaker was implanted, permitting up-titration of nadolol with flecainide and deferral of an implantable cardioverter-defibrillator.\n\nDISCUSSION: Sinus node dysfunction is recognized in CPVT but is seldom framed as a modifiable obstacle to guideline-directed therapy. Treating the bradycardia allowed medical therapy to be maximized before device therapy, consistent with consensus recommendations.\n\nTAKE-HOME MESSAGE: Bradycardia that limits beta-blockade in CPVT is a pacing problem rather than drug intolerance.",
-      "publication_types": [
-        "Case Reports",
-        "Journal Article"
-      ],
-      "topics": [
-        "electrophysiology"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42944657",
-      "pmid": "42944657",
-      "doi": "10.1016/j.jaccas.2026.110873",
-      "title": "Contrast-Induced Encephalopathy Mimicking Stroke During Vein of Marshall Ethanol Infusion.",
-      "authors": [
-        "Nie C",
-        "Liu X",
-        "Zhu S"
-      ],
-      "journal": "JACC. Case reports",
-      "date": "2026-12-02",
-      "year": 2026,
-      "abstract": "BACKGROUND: Contrast-induced encephalopathy (CIE) is a rare, reversible neurologic complication of iodinated contrast exposure that may mimic acute stroke.\n\nCASE SUMMARY: A 68-year-old man undergoing atrial fibrillation ablation with vein of Marshall ethanol infusion received 40 mL of ioversol. Approximately 4 hours after the procedure, he developed agitation, myoclonic movements, urinary incontinence, and left-sided weakness. Brain computed tomography, magnetic resonance imaging, magnetic resonance angiography, and diffusion-weighted imaging showed no hemorrhage, acute infarction, or major vascular abnormality. Similar neurologic symptoms recurred approximately 10 hours after the procedure. After neurologic consultation, CIE was considered the most likely diagnosis. Supportive treatment was provided, with complete neurologic recovery within 48 hours.\n\nDISCUSSION: CIE should be considered when acute neurologic manifestations occur after contrast exposure, particularly when initial evaluation does not demonstrate an acute cerebrovascular cause.\n\nTAKE-HOME MESSAGE: Recognition of CIE as a stroke mimic may facilitate appropriate evaluation and management while avoiding unnecessary intervention.",
-      "publication_types": [
-        "Case Reports",
-        "Journal Article"
-      ],
-      "topics": [
-        "electrophysiology"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42931721",
-      "pmid": "42931721",
-      "doi": "10.1016/j.jaccas.2026.110885",
-      "title": "AAOLCA in a Child Presenting With Fever and Cardiac Arrest: Diagnostic Overlap With Acute Myocarditis.",
-      "authors": [
-        "Bui TD",
-        "Nguyen YTK",
-        "Le TVP",
-        "Nguyen BK",
-        "Phan LT"
-      ],
-      "journal": "JACC. Case reports",
-      "date": "2026-12-02",
-      "year": 2026,
-      "abstract": "BACKGROUND: Anomalous aortic origin of the left coronary artery (AAOLCA) is a rare congenital coronary anomaly causing myocardial ischemia and sudden cardiac death. Despite differing in pathophysiology from acute myocarditis, AAOLCA can present with a clinically indistinguishable acute picture.\n\nCASE SUMMARY: We report an 11-year-old child with no prior cardiac history presenting with fever (40 °C), syncope, cardiac arrest, and cardiogenic shock. Elevated troponin and reduced ejection fraction initially suggested acute myocarditis, which could not be excluded. Atypical features-absent arrhythmia, rapid biomarker normalization, and fluctuating ventricular function-prompted further evaluation. Echocardiography and coronary angiography identified AAOLCA with a hemodynamically significant intramural segment; dynamic ischemia was confirmed during angiography. Surgical unroofing resulted in clinical recovery.\n\nCONCLUSIONS: AAOLCA should be considered when pediatric myocarditis presents atypically. Echocardiography is essential. When concurrent myocarditis cannot be excluded, surgical timing should be individualized; here, a period of stabilization preceded definitive repair.",
-      "publication_types": [
-        "Case Reports",
-        "Journal Article"
-      ],
-      "topics": [
-        "electrophysiology"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42925296",
-      "pmid": "42925296",
-      "doi": "10.1016/j.jaccas.2026.110420",
-      "title": "Right Ventricular Hydatid Cyst: A Rare Cause of Right Heart Failure in Pregnancy.",
-      "authors": [
-        "Goel V",
-        "Kumar D",
-        "Aggarwal A",
-        "Gupta A",
-        "Isser HS",
-        "Gupta P"
-      ],
-      "journal": "JACC. Case reports",
-      "date": "2026-12-02",
-      "year": 2026,
-      "abstract": "BACKGROUND: Cardiac hydatid cyst is a rare manifestation of Echinococcus granulosus infection, comprising fewer than 2% of all echinococcosis cases. Right ventricular (RV) involvement causing right heart failure is exceptionally uncommon.\n\nCASE SUMMARY: A 32-year-old woman at 29 weeks of gestation with a history of pulmonary tuberculosis presented with exertional dyspnea and bilateral pedal edema for 3 months. Investigations revealed peripheral eosinophilia and elevated N-terminal pro-brain natriuretic peptide. Transthoracic echocardiography demonstrated right atrial and ventricular dilatation with a large cystic mass arising from the RV free wall. Cardiac Magnetic resonance imaging confirmed a multiloculated cystic mass with peripheral daughter cysts, with concomitant pericardial, pulmonary, and hepatic cysts, establishing the diagnosis of disseminated echinococcosis.\n\nDISCUSSION: RV hydatid cyst is a rare but treatable etiology of right heart failure that poses unique diagnostic and therapeutic challenges during pregnancy. This case underscores the importance of considering parasitic etiologies in endemic regions and demonstrates the feasibility of medical management as a temporary strategy during gestation.\n\nTAKE-HOME MESSAGES: Cardiac hydatid cyst should be considered in the differential diagnosis of unexplained right heart failure in patients from endemic regions. Peripheral eosinophilia and characteristic multiloculated cystic morphology on imaging are key diagnostic clues.",
-      "publication_types": [
-        "Case Reports",
-        "Journal Article"
-      ],
-      "topics": [
-        "heart-failure"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42925295",
-      "pmid": "42925295",
-      "doi": "10.1016/j.jaccas.2026.110844",
-      "title": "Silent Cardiac Progression in a Woman With Fabry Disease Despite Normal Baseline CMR.",
-      "authors": [
-        "Szczepara S",
-        "Pacia K",
-        "Szachowicz-Jaworska J",
-        "Podolec P",
-        "Kopeć G",
-        "Komar M"
-      ],
-      "journal": "JACC. Case reports",
-      "date": "2026-12-02",
-      "year": 2026,
-      "abstract": "BACKGROUND: Fabry disease in women may progress silently, and normal baseline cardiac magnetic resonance (CMR) does not exclude subsequent cardiac involvement.\n\nCASE SUMMARY: A 39-year-old woman with genetically confirmed Fabry disease and no prior disease-specific therapy had normal biomarkers, renal function, echocardiography, and CMR in 2022. In 2025, she developed acroparesthesias, reduced sweating, tinnitus, and constipation. Echocardiography showed increased left ventricular wall thickness. Follow-up CMR demonstrated preserved left ventricular ejection fraction, basal septal thickening to 14 mm, low native T1 (874 ms), extracellular volume of 26.9%, and new midwall late gadolinium enhancement. Enzyme replacement therapy was initiated.\n\nDISCUSSION: Women with Fabry disease may develop structural cardiac involvement despite preserved systolic function and normal cardiac biomarkers, supporting individualized serial multimodality surveillance.\n\nTAKE-HOME MESSAGE: Preserved left ventricular ejection fraction and normal cardiac biomarkers do not exclude Fabry cardiomyopathy; interval echocardiographic changes or symptoms should prompt repeat CMR and reassessment for disease-specific therapy.",
-      "publication_types": [
-        "Case Reports",
-        "Journal Article"
-      ],
-      "topics": [
-        "heart-failure"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42918708",
-      "pmid": "42918708",
-      "doi": "10.1016/j.freeradbiomed.2026.10.025",
-      "title": "Corrigendum to \"Peroxynitrite activates NLRP3 inflammasome and contributes to hemorrhagic transformation and poor outcome in ischemic stroke with hyperglycemia\" [Free Radic. Biol. Med. 165, (2021), 171-183].",
-      "authors": [
-        "Chen H",
-        "Guan B",
-        "Chen S",
-        "Yang D",
-        "Shen J"
-      ],
-      "journal": "Free radical biology & medicine",
-      "date": "2026-12-02",
-      "year": 2026,
-      "abstract": "",
-      "publication_types": [
-        "Published Erratum"
-      ],
-      "topics": [
-        "neurology"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42911168",
-      "pmid": "42911168",
-      "doi": "10.1016/j.jaccas.2026.110839",
-      "title": "Genetic Pulmonary Hypertension Combined With Biventricular Heart Failure: Role of AQP1 Gene Mutation.",
-      "authors": [
-        "Danh VD",
-        "Nguyen QQ",
-        "Nguyen HT"
-      ],
-      "journal": "JACC. Case reports",
-      "date": "2026-12-02",
-      "year": 2026,
-      "abstract": "BACKGROUND: Aquaporin-1 (AQP1) mutations are a rare cause of heritable pulmonary artery hypertension. The clinical manifestation remains poorly defined, and coexisting left ventricular dysfunction has not been reported.\n\nCASE SUMMARY: A 34-year-old man presented with severe pulmonary arterial hypertension and biventricular dysfunction. Genetic testing revealed a heterozygous AQP1 mutation, c.551T >C (p.Ile184Thr), not previously reported; family screening confirmed the same variant in his mother and daughter. After 6 months of guideline-directed medical therapy and endothelin receptor antagonist therapy, pulmonary artery pressure decreased significantly, and functional capacity improved.\n\nDISCUSSION: Biventricular impairment raises 2 hypotheses: septal dyskinesia secondary to right ventricular overload, or myocardial impairment because of altered AQP1 channel function. The favorable response suggests targeted pulmonary vasodilator therapy may benefit in this rare genetic subset.\n\nTAKE-HOME MESSAGE: AQP1 mutations should be considered in genetic workup of pulmonary arterial hypertension and may coexist with left ventricular dysfunction responsive to endothelin receptor antagonist therapy.",
-      "publication_types": [
-        "Case Reports",
-        "Journal Article"
-      ],
-      "topics": [
-        "heart-failure",
-        "pulmonary-vascular"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42909441",
-      "pmid": "42909441",
-      "doi": "10.1016/j.jaccas.2026.110740",
-      "title": "Pacing Rate Acceleration in Right-Sided Heart Failure: Insight From an On-Off-On Clinical Course.",
-      "authors": [
-        "Mai J",
-        "Fang Y",
-        "Bai Y",
-        "Pan W"
-      ],
-      "journal": "JACC. Case reports",
-      "date": "2026-12-02",
-      "year": 2026,
-      "abstract": "BACKGROUND: Treatment options remain limited for patients with right-sided heart failure (RHF) and severe tricuspid regurgitation (TR). Whether higher heart rate is beneficial in patients with RHF remains unclear.\n\nCASE SUMMARY: A 74-year-old woman with RHF and severe TR experienced marked hemodynamic and symptomatic improvement after increasing her permanent pacing rate from 60 to 90 beats/min. At 3 months, rate reduction to 60 beats/min provoked symptom recurrence within 3 days; restoring the rate to 90 beats/min promptly relieved symptoms. At 6 months, left ventricular ejection fraction remained preserved and right ventricular size remained reduced, although TR remained severe.\n\nDISCUSSION: This case suggests that increasing the pacing rate may optimize right-sided heart hemodynamics and improve symptoms in selected patients with RHF, although further validation is needed.\n\nTAKE-HOME MESSAGE: An on-off-on response to pacing-rate adjustment-symptoms improving with higher rates and worsening at lower rates-supports a potential beneficial effect of heart rate elevation in selected patients with refractory RHF.",
-      "publication_types": [
-        "Case Reports",
-        "Journal Article"
-      ],
-      "topics": [
-        "heart-failure",
-        "valvular"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42909438",
-      "pmid": "42909438",
-      "doi": "10.1016/j.jaccas.2026.110524",
-      "title": "Femoral-to-Carotid Shunting During Carotid-Access TAVR in Moyamoya-Pattern Vasculopathy.",
-      "authors": [
-        "Mourad N",
-        "Chan AW",
-        "Tauh K"
-      ],
-      "journal": "JACC. Case reports",
-      "date": "2026-12-02",
-      "year": 2026,
-      "abstract": "BACKGROUND: Carotid access is an alternative for transcatheter aortic valve replacement (TAVR) in patients with prohibitive transfemoral anatomy, but it may cause cerebral hypoperfusion with impaired intracranial collateral circulation.\n\nCASE SUMMARY: A 67-year-old woman with symptomatic severe aortic stenosis, extensive comorbidities, and unsuitable transfemoral access underwent TAVR. Neuroimaging demonstrated moyamoya-pattern intracranial vasculopathy with limited collateral reserve. During left carotid exposure, test occlusion caused a >50% decline in cerebral near-infrared spectroscopy despite blood pressure augmentation. A femoral-to-carotid arterial shunt was established to maintain cerebral perfusion. A 26-mm self-expanding Evolut FX+ valve was successfully implanted via left carotid access, with excellent hemodynamics and no neurologic complications.\n\nDISCUSSION: This approach demonstrates a novel cerebral protection strategy for selected patients with compromised cerebrovascular reserve.\n\nTAKE-HOME MESSAGES: Carotid-access TAVR in moyamoya-pattern vasculopathy carries hypoperfusion risk. Real-time near-infrared spectroscopy may detect intolerance to carotid clamping, while femoral-to-carotid shunting may offer cerebral protection.",
-      "publication_types": [
-        "Case Reports",
-        "Journal Article"
-      ],
-      "topics": [
-        "valvular"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42909437",
-      "pmid": "42909437",
-      "doi": "10.1016/j.jaccas.2026.110677",
-      "title": "Congenital Long QT Syndrome Type 2: Delayed Diagnosis After a Decade of Seizure-Like Episodes.",
-      "authors": [
-        "Yamamoto H",
-        "Nakamura F",
-        "Uemura K",
-        "Kitahashi R",
-        "Tsutano Y",
-        "Kobuke K",
-        "Aoyama T",
-        "Kanamori N"
-      ],
-      "journal": "JACC. Case reports",
-      "date": "2026-12-02",
-      "year": 2026,
-      "abstract": "BACKGROUND: Congenital long QT syndrome (LQTS) is typically diagnosed in youth. Recognition in advanced age is rare and may be delayed when arrhythmic syncope mimics epilepsy.\n\nCASE SUMMARY: A 93-year-old man with recurrent convulsive syncope presented with marked QT prolongation, notched T waves, and pause-dependent torsades de pointes/pulseless ventricular tachycardia initiated by premature ventricular contractions. Four years earlier, torsades de pointes had been attributed to mild hypokalemia and famotidine, although QTc interval remained prolonged after correction. Genetic testing identified a pathogenic KCNH2 frameshift variant, confirming congenital LQTS type 2. Advanced age, chronic kidney disease, and bradyarrhythmia likely reduced repolarization reserve. An implantable cardioverter-defibrillator was discussed but not pursued after a goals-of-care discussion; leadless pacing was used to reduce pauses, and beta-blocker therapy continued.\n\nDISCUSSION: Congenital LQTS may remain occult into advanced age when acquired factors reduce repolarization reserve.\n\nTAKE-HOME MESSAGE: Persistent QT prolongation after reversible factors are corrected should prompt consideration of congenital LQTS regardless of age.",
-      "publication_types": [
-        "Case Reports",
-        "Journal Article"
-      ],
-      "topics": [
-        "electrophysiology",
-        "nephrology"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42909435",
-      "pmid": "42909435",
-      "doi": "10.1016/j.jaccas.2026.110846",
-      "title": "High-Grade Atrioventricular Block and Recurrent Cardiac Arrest in Suspected Isolated Cardiac Sarcoidosis.",
-      "authors": [
-        "Talib AM",
-        "Alalawi S",
-        "Abozinadah YM",
-        "Boudal AM",
-        "Saklou RM",
-        "Mandoorah BM",
-        "Alfakih A",
-        "Elsheikh AH",
-        "Ibrahim OM",
-        "Bezerra MA",
-        "Ouriques BF",
-        "Alyousef HA",
-        "Gharbi MA",
-        "Azhari A"
-      ],
-      "journal": "JACC. Case reports",
-      "date": "2026-12-02",
-      "year": 2026,
-      "abstract": "BACKGROUND: Cardiac sarcoidosis may cause advanced atrioventricular block, ventricular dysfunction, and sudden cardiac death. Isolated cardiac presentations are diagnostically challenging when histologic confirmation and fluorodeoxyglucose positron emission tomography are unavailable.\n\nCASE SUMMARY: An 18-year-old woman with recurrent syncope developed high-grade atrioventricular block and recurrent brady-asystolic cardiac arrest requiring temporary transvenous pacing. Echocardiography showed severe left ventricular dysfunction. Cardiac magnetic resonance demonstrated regional septal thickening, basal to midseptal midmyocardial late gadolinium enhancement and a left ventricular ejection fraction of 38.9%. No extracardiac sarcoid pattern or biopsy target was identified. Giant cell myocarditis and inherited cardiomyopathy remained important alternative diagnoses. She received corticosteroid therapy and subsequently underwent cardiac resynchronization therapy-defibrillator implantation.\n\nCONCLUSION: Cardiac sarcoidosis should remain a diagnostic consideration in young patients with malignant conduction disease and inflammatory cardiomyopathy, while important mimics must be actively considered.",
-      "publication_types": [
-        "Case Reports",
-        "Journal Article"
-      ],
-      "topics": [
-        "heart-failure"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42905037",
-      "pmid": "42905037",
-      "doi": "10.1016/j.jaccas.2026.110838",
-      "title": "Multimodal Left Ventricular Rehabilitation Enabling Double-Switch Repair in Congenitally Corrected Transposition of the Great Arteries.",
-      "authors": [
-        "Martens AM",
-        "Thatte N",
-        "Breitbart RE",
-        "Kuriakose EM",
-        "O'Leary E",
-        "Emani SM",
-        "Kobayashi RL"
-      ],
-      "journal": "JACC. Case reports",
-      "date": "2026-12-02",
-      "year": 2026,
-      "abstract": "BACKGROUND: In congenitally corrected transposition of the great arteries, pulmonary artery banding (PAB) may prepare the morphologic left ventricle (LV) for systemic work before double-switch repair; however, development of ventricular dysfunction threatens candidacy.\n\nCASE SUMMARY: 2-year-old boy with corrected transposition of the great arteries and Ebstein-like tricuspid valve malformation developed biventricular dysfunction after PAB tightening, atrial septal stenting, and single-site epicardial pacing for heart block. Biventricular resynchronization therapy, heart failure therapy, and PAB loosening restored ventricular function. Pressure-volume analysis demonstrated comparable ventricular contractility, preserved LV diastolic function, and loading tolerance before uncomplicated double-switch repair.\n\nDISCUSSION: Multimodal rehabilitation and serial reassessment may preserve anatomic repair candidacy when reversible dysfunction complicates LV training.\n\nTAKE-HOME MESSAGES: Ventricular dysfunction during LV preparation warrants evaluation for reversible contributors, including pacing-associated dyssynchrony and excessive pressure loading, before abandonment of anatomic repair. Following multimodal rehabilitation, serial imaging and pressure-volume analysis can assess LV systolic recovery, diastolic reserve, and loading tolerance for systemic work.",
-      "publication_types": [
-        "Case Reports",
-        "Journal Article"
-      ],
-      "topics": [
-        "heart-failure"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42901284",
-      "pmid": "42901284",
-      "doi": "10.1016/j.freeradbiomed.2026.10.047",
-      "title": "Lycorine ameliorates MASH by targeting ACSL4 to regulate lipid metabolism and inhibit ferroptosis.",
-      "authors": [
-        "Yu F",
-        "Zhang L",
-        "Zhang Y",
-        "Cheng Y",
-        "Leng Y",
-        "Ye S",
-        "Zheng Y",
-        "Zhang H",
-        "Kong L"
-      ],
-      "journal": "Free radical biology & medicine",
-      "date": "2026-12-02",
-      "year": 2026,
-      "abstract": "Metabolic dysfunction-associated steatohepatitis (MASH), a progressive stage of metabolic dysfunction-associated steatotic liver disease (MASLD), has emerged as one of the most prevalent chronic liver diseases worldwide, yet therapeutic options remain limited. In this study, we found that lycorine effectively alleviated MASH both in vitro and in vivo. RNA-seq analysis revealed that lycorine suppressed lipid uptake and mitigated ferroptosis in MASH models. Using drug affinity responsive target stability coupled with mass spectrometry (DARTS-MS), we identified acyl-CoA synthetase long-chain family member 4 (ACSL4) as a direct binding target of lycorine. Mechanistically, lycorine targeted ACSL4 to regulate lipid metabolism and ferroptosis pathways, thereby reducing lipid uptake and accumulation, attenuating lipid peroxidation and ferroptosis, and ultimately ameliorating MASH progression. Collectively, our findings elucidate the precise mechanism and direct target through which lycorine alleviates MASH, strongly suggesting that natural compounds such as lycorine hold promise as candidate therapeutics for MASH.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "gastro-hepatology"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42901282",
-      "pmid": "42901282",
-      "doi": "10.1016/j.freeradbiomed.2026.10.040",
-      "title": "Systemic oxidative stress in patients with Alzheimer's disease.",
-      "authors": [
-        "Verwey NA",
-        "Kloppenburg-Lagendijk M",
-        "Bulthuis MLC",
-        "Ferket W",
-        "Koning AM",
-        "van Goor H",
-        "Bourgonje AR"
-      ],
-      "journal": "Free radical biology & medicine",
-      "date": "2026-12-02",
-      "year": 2026,
-      "abstract": "BACKGROUND: Alzheimer's disease (AD) is a neurodegenerative disorder and oxidative stress (OS) is believed to play a role in disease pathogenesis. However, reliable OS markers are lacking. In this study we aim to assess OS in AD by evaluating free thiols, which serve as key indicators of the systemic redox status.\n\nMETHODS: SCD (subjective cognitive decline), MCI (mild cognitive impairment), AD, and other dementias (Non-AD) were recruited. Comorbidity data were collected and free thiols were measured in plasma. Additionally, phosphorylated-Tau (pTau217), amyloid-beta ratio (Aβ42/40), Glial Fibrillary Acidic Protein (GFAP), and neurofilament light (NfL) levels were used to investigate correlation with free thiols. Further, associations between free thiols and disease severity in AD were calculated.\n\nRESULTS: Three hundred and ten patients were included (SCD 109, MCI 51, AD 125, Non-AD 25). Free thiols were significantly lower in AD compared to SCD and MCI (p < 0.01). Free thiols correlated negatively with pTau217, NfL and GFAP, also within AD (p < 0.01 for all). Additionally, free thiols significantly negatively correlated with Montreal Cognitive Assessment (MOCA) scores (N = 210, p < 0.001). Multiple linear regression showed that type 2 diabetes and age were significant predictors for free thiols (B = 1.01, β = 0.266, p < 0.001; B = -0.040, β = -0.273, p < 0.001, respectively). After adjusting for these covariates, free thiols remained significantly lower in AD compared to SCD (p < 0.05).\n\nCONCLUSION: Increased systemic OS, reflected by lower free thiols, is observed in plasma of AD patients, supporting a key role for OS in AD-pathophysiology and highlighting free thiols as potential therapeutic targets and possibly complementary biomarkers for clinical diagnostics.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "endocrine"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42901279",
-      "pmid": "42901279",
-      "doi": "10.1016/j.freeradbiomed.2026.10.038",
-      "title": "Selective NRF2 target induction despite falling NFE2L2 transcription across the MASLD spectrum: implications for marginal donor grafts and KEAP1-targeted therapy.",
-      "authors": [
-        "Campbell S",
-        "O'Reilly R",
-        "Ahmed O",
-        "McElheron M",
-        "Chapman WC",
-        "O'Farrelly C"
-      ],
-      "journal": "Free radical biology & medicine",
-      "date": "2026-12-02",
-      "year": 2026,
-      "abstract": "BACKGROUND AND AIMS: Metabolic dysfunction-associated steatotic liver disease (MASLD) affects one-third of adults, and one in five progresses to metabolic dysfunction-associated steatohepatitis (MASH), which can cause liver failure, burdening hepatology clinics and transplant waiting lists. NRF2-KEAP1 axis is the principal regulator of hepatic antioxidant defence, yet its status across the disease spectrum is unclear. We mapped NRF2-KEAP1 transcriptional signatures across control, steatosis and MASH livers.\n\nMETHODS: Eight GEO datasets (590 biopsies: 154 control, 134 steatosis, 302 MASH) were harmonised by log2 transformation, within-dataset Z-scoring and ComBat correction. The pre-specified panel comprised NFE2L2, KEAP1 and six NRF2 targets (GCLC, GCLM, HMOX1, NQO1, SRXN1, TXNRD1). Groups were compared by ANOVA with Tukey post-hoc tests.\n\nRESULTS: NFE2L2 was highest in control and reduced in steatotic and MASH livers (both p < 0.001), with KEAP1 reciprocally elevated. Targets were induced selectively where NQO1 and TXNRD1 peaked in MASH while HMOX1 was highest in control. NFE2L2-to-target co-expression was preserved across stages. Across fibrosis stages, NFE2L2 and KEAP1 were unchanged while NQO1 and TXNRD1 rose. Thus NQO1 and TXNRD1 rise in MASH even as NFE2L2 transcription falls.\n\nCONCLUSIONS: NFE2L2 transcription decreases once MASLD is established, yet its targets are induced selectively and co-expression is preserved, so the pathway stays coherent while its output shifts. These are mRNA findings. We propose control of NRF2 at the protein level as a hypothesis consistent with our data and the pattern supports assessing NRF2 protein status in marginal donor livers and therapies targeting KEAP1.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "gastro-hepatology"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42901157",
-      "pmid": "42901157",
-      "doi": "10.4269/ajtmh.26-0044",
-      "title": "Refractory Acute Respiratory Distress Syndrome Supported by Extracorporeal Membrane Oxygenation due to Leptospirosis at Réunion Island and a Literature Review.",
-      "authors": [
-        "Bordier E",
-        "Vidal C",
-        "Delmas B",
-        "Jabot J",
-        "Traversier N",
-        "Miltgen G",
-        "Belmonte O",
-        "Allyn J",
-        "Allou N"
-      ],
-      "journal": "The American journal of tropical medicine and hygiene",
-      "date": "2026-12-02",
-      "year": 2026,
-      "abstract": "Leptospirosis is a zoonosis prevalent on Réunion Island. Severe forms with acute respiratory failure can lead to refractory hypoxemia, requiring the use of extracorporeal membrane oxygenation (ECMO). The aim for the present study was to describe all cases of leptospirosis complicated by refractory acute respiratory distress syndrome (ARDS) requiring veno-venous ECMO on Réunion Island and to conduct a literature review. This retrospective observational study was conducted in a multidisciplinary intensive care unit of the University Hospital of Réunion Island. The aim was to describe the clinical, biological, and prognostic characteristics of patients who developed leptospirosis complicated by refractory ARDS requiring ECMO between January 2011 and December 2024. A total of 14 patients with a median age of 38 years and few comorbidities were included. The organ failure most commonly associated with respiratory involvement was acute kidney injury (93%). The median delay between mechanical ventilation and ECMO support was 0 (0-1) days. The median duration of ECMO support was short (7 [4-12] days). The mortality rate in this population was 29%. A systematic literature review revealed 50 cases of patients with leptospirosis requiring ECMO, with a median age of 34 years and a mortality rate of 20%. The favorable prognosis of patients with refractory ARDS due to leptospirosis justifies the use of ECMO. Early referral to a center equipped with ECMO is essential, given the rapid decline in respiratory function.",
-      "publication_types": [
-        "Journal Article",
-        "Observational Study"
-      ],
-      "topics": [
-        "critical-care",
-        "nephrology",
-        "respiratory",
-        "systematic-reviews"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13694912/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42901155",
-      "pmid": "42901155",
-      "doi": "10.4269/ajtmh.26-0232",
-      "title": "Validation of a Rapid Loop-Mediated Isothermal Amplification-Based Test for the Detection of Shigella from Rectal Swab.",
-      "authors": [
-        "Naz F",
-        "Dash S",
-        "Sultana E",
-        "Ali M",
-        "Das S",
-        "Rahman MR",
-        "Ahmed T",
-        "Faruque A",
-        "Chakraborty S"
-      ],
-      "journal": "The American journal of tropical medicine and hygiene",
-      "date": "2026-12-02",
-      "year": 2026,
-      "abstract": "The rapid loop-mediated isothermal amplification-based diagnostic test (RLDT) has been validated as a simple, sensitive, and rapid tool for detecting Shigella spp. from fresh or frozen stool. When stool is unavailable or difficult to transport, rectal swabs (RSs) in Cary-Blair medium, stool collected in buffered glycerol saline (BGS), or stool-dipped swabs (SDSs) in Cary-Blair medium offer alternatives that can be easily collected and transported without maintaining a cold chain. This study evaluated the performance of RLDTs for detecting Shigella spp. from RSs, stool collected in BGS, and SDSs compared with fresh stool (FS). Paired RSs and FS were collected from 105 children younger than 5 years old at two hospitals in Bangladesh. Sensitivity, specificity, positive predictive value (PPV), negative predictive value (NPV), and accuracy were determined along with the agreement between assays using kappa statistics. The RLDTs detected Shigella in approximately 38-40% of samples across all sample types. Rectal swabs in Cary-Blair medium and SDS each showed 97.6% sensitivity and 100% specificity, with PPVs of 100% and NPVs of 98.5% (RSs) and 98.4% (SDSs) compared with FS; stool collected in BGS samples demonstrated the highest sensitivity (100%) and NPV (100%), with 98.4% specificity and 97.6% PPV. All alternative specimen types showed almost perfect agreement with FS. The RLDT performed well using RSs, indicating a practical alternative to stool for detecting Shigella. The assay was also reliable with stool collected in BGS and SDSs. Broader adoption of RLDTs could improve diagnostic capacity and strengthen surveillance and control efforts.",
-      "publication_types": [
-        "Journal Article",
-        "Validation Study"
-      ],
-      "topics": [
-        "research-methods"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13694908/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42901153",
-      "pmid": "42901153",
-      "doi": "10.4269/ajtmh.26-0316",
-      "title": "Latent Melioidosis Reactivation Following Immunosuppression in Malaysia: A Report of Two Cases.",
-      "authors": [
-        "Sia T",
-        "Gan TY",
-        "Lim GY",
-        "Chong WK"
-      ],
-      "journal": "The American journal of tropical medicine and hygiene",
-      "date": "2026-12-02",
-      "year": 2026,
-      "abstract": "Melioidosis, caused by Burkholderia pseudomallei, is endemic in Southeast Asia. Over 90% of cases present acutely. The reactivation of latent melioidosis in endemic regions is difficult to diagnose, and the incidence is unknown. We report two previously healthy middle-age women from Limbang, Malaysian Borneo, who were newly diagnosed with systemic lupus erythematosus. They developed fulminant sepsis due to culture-confirmed melioidosis 4 to 8 weeks after starting immunosuppressive therapy. They had pneumonia and multiorgan microabscesses. One patient survived, whereas the other succumbed to illness. Diagnosing the reactivation of latent melioidosis in endemic regions is impeded by substantial gaps in clinical evaluation and laboratory diagnostic capacity, particularly within resource-limited health care systems. Maintaining high clinical vigilance for reactivation, promptly identifying disseminated disease, and initiating targeted therapy early are critical during the initiation and administration of immunosuppressive treatment. Pre-immunosuppression risk assessment and potential prophylactic strategies in high-risk individuals may help reduce the associated morbidity and mortality.",
-      "publication_types": [
-        "Case Reports",
-        "Journal Article"
-      ],
-      "topics": [
-        "critical-care"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13675690/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42880513",
-      "pmid": "42880513",
-      "doi": "10.1016/j.freeradbiomed.2026.10.022",
-      "title": "Sdhd hypermethylation promotes succinate accumulation and NLRP3-related pyroptosis in septic lung injury.",
-      "authors": [
-        "Fan Y",
-        "Zhang H",
-        "Meng S",
-        "Li S",
-        "Lou L",
-        "Xie K",
-        "Xie J"
-      ],
-      "journal": "Free radical biology & medicine",
-      "date": "2026-12-02",
-      "year": 2026,
-      "abstract": "Sepsis-induced acute lung injury (Si-ALI) involves metabolic and inflammatory dysregulation; however, its underlying mechanisms remain unclear. Here, we investigated the role of succinate accumulation and epigenetic silencing of succinate dehydrogenase subunit D (SDHD) in Si-ALI using septic mice, macrophages, and a publicly available transcriptomic dataset from patients with sepsis. Succinate supplementation increased lung inflammation, macrophage pyroptosis, and mortality in septic mice. Analysis of the GSE54514 dataset showed reduced SDHD expression in patients with sepsis. In septic mice, Sdhd overexpression reduced succinate accumulation, pyroptosis, lung injury, and mortality. In macrophages, Sdhd overexpression reduced oxidative mitochondrial DNA (ox-mtDNA) release and NLRP3-related pyroptosis. Mechanistically, sepsis-induced upregulation of DNA methyltransferases (DNMT1, DNMT3a, and DNMT3b) was associated with Sdhd promoter hypermethylation and reduced Sdhd expression. Pharmacological DNMT inhibition with SGI-1027 reversed Sdhd promoter hypermethylation, restored Sdhd expression, reduced succinate accumulation and pyroptosis, and ameliorated lung injury. These findings support a DNMT-SDHD-succinate axis in sepsis-induced lung injury and suggest that targeting this pathway may represent a potential therapeutic target for Si-ALI.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "critical-care"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42880238",
-      "pmid": "42880238",
-      "doi": "10.4269/ajtmh.26-0427",
-      "title": "Persistent Brain Tuberculomas after Standard Antituberculous Therapy: A Systematic Review of Radiological Persistence, Treatment Duration, and Clinical Outcomes.",
-      "authors": [
-        "Garg RK",
-        "Kumar N",
-        "Rizvi I",
-        "Singhal S"
-      ],
-      "journal": "The American journal of tropical medicine and hygiene",
-      "date": "2026-12-02",
-      "year": 2026,
-      "abstract": "Persistent magnetic resonance imaging (MRI) abnormalities after treatment of intracranial tuberculomas create uncertainty regarding the optimal duration of antituberculous therapy (ATT). We systematically reviewed evidence on treatment duration, persistent residual lesions, and factors leading to treatment prolongation from case reports, case series, and cohort studies reporting intracranial tuberculomas treated with ATT. The review included 124 reports describing 201 patients with intracranial tuberculomas, 39 reports of miliary brain tuberculomas, and 24 cohort studies. Complete radiological resolution at the completion of ATT occurred in 71 of 201 patients, whereas persistent residual lesions remained in 83 of 201, and there was progressive disease in 11 of 201. Paradoxical reactions developed in 94 of 201 patients and were the most common indication for treatment extension. Although 39 of 201 patients completed 12 months of ATT, 31 received 13 to 18 months, 28 received 19 to 24 months, and 24 received >24 months. Complete clinical and radiological recovery was achieved in 99 of 201, whereas 75 of 201 improved despite residual sequelae; recurrence occurred in only 7 of 201. Among the 24 cohort studies, 20 reported radiological outcomes. Of these, persistent residual lesions were reported in 16 studies, whereas 4 reported complete radiological resolution. Planned ATT ranged from 6 to 18 months, paradoxical reactions ranged from 3.4% to 51%, and mortality varied up to 23.1%. Persistent intracranial tuberculomas are common after standard ATT and frequently result in prolonged treatment. Our review indicates that persistent MRI abnormalities alone should not be used to determine treatment duration.",
-      "publication_types": [
-        "Journal Article",
-        "Systematic Review"
-      ],
-      "topics": [
-        "systematic-reviews"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13675669/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42880235",
-      "pmid": "42880235",
-      "doi": "10.4269/ajtmh.25-0419",
-      "title": "Bacteria Pathogen Distribution in Late-Onset Neonatal Sepsis: Trends from a South African Neonatal Intensive Care Unit.",
-      "authors": [
-        "Ajayi O",
-        "Ramdin T",
-        "Chirwa T",
-        "Ballot D"
-      ],
-      "journal": "The American journal of tropical medicine and hygiene",
-      "date": "2026-12-02",
-      "year": 2026,
-      "abstract": "Late-onset sepsis (LOS) in neonates is defined as a bloodstream infection occurring after 72 hours of life and is primarily caused by bacterial pathogens, often associated with catheter use and prolonged hospitalization. Despite its clinical and policy relevance, limited data exist on the etiology of neonatal infections in sub-Saharan Africa. This 8-year retrospective study investigated microbial patterns and antibiotic trends of LOS in a South African neonatal unit to inform infection control and antibiotic stewardship strategies. Data from neonates weighing 500 to 2,500 g admitted to the neonatal unit of a public tertiary hospital in Johannesburg (2013-2020) were analyzed for culture-confirmed LOS. Microbial prevalence was stratified by birth weight and year, and temporal shifts were assessed using Joinpoint regression. Among 7,468 neonates, 1,454 LOS episodes occurred (194 per 1,000 live births), with males accounting for 51.1%. Gram-positive bacteria predominated (55.4%), mainly coagulase-negative staphylococci (CoNS; 37%), followed by Gram-negative bacteria (44.4%), notably extended-spectrum beta lactamase-producing Klebsiella (13.2%) and Acinetobacter baumannii (12.8%). A marked decline in CoNS incidence was observed in 2016 (annual percentage change: -17.6%). Meropenem (35%) and vancomycin (30.5%) were most frequently used, with extreme-low-birth-weight (ELBW) neonates disproportionately affected. Late-onset sepsis remains a persistent challenge, with CoNS as the leading pathogen and increasing multidrug-resistant Gram-negative infections, particularly in ELBW and very-low-birth-weight infants. The observed decline in CoNS may signal improved infection control, whereas reliance on last-line antibiotics underscores an urgent need for enhanced surveillance, prevention, and antimicrobial stewardship.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "critical-care"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13675692/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42874122",
-      "pmid": "42874122",
-      "doi": "10.1158/1940-6207.CAPR-26-0170",
-      "title": "SGLT2-Mediated Glucose Uptake Defines Early Metabolic Reprogramming in Lung Adenocarcinoma.",
-      "authors": [
-        "Ortmeyer KA",
-        "McGovern KA",
-        "Chen L",
-        "Guo K",
-        "Huang J",
-        "Brown M",
-        "Krouse R",
-        "Mlakar J",
-        "Zhang P",
-        "Singhal S"
-      ],
-      "journal": "Cancer prevention research (Philadelphia, Pa.)",
-      "date": "2026-12-02",
-      "year": 2026,
-      "abstract": "UNLABELLED: The metabolic reprogramming taking place during early lung adenocarcinoma progression remains poorly understood. Although early-stage lung adenocarcinoma frequently demonstrates low 2[18F]fluoro-2-deoxy-D-glucose (18FDG) uptake on positron emission tomography (PET), it is unclear whether this reflects metabolic quiescence or alternative glucose utilization pathways. We hypothesized that early lesions are metabolically active but preferentially utilize sodium-glucose cotransporter 2 (SGLT2), a noncanonical glucose transporter with low 18FDG affinity. This study investigates metabolic activity in early-stage lung adenocarcinoma and glucose transporter expression patterns across the adenocarcinoma spectrum. Lactate dehydrogenase (LDH), SGLT2, and glucose transporter-1 (GLUT1) expression was evaluated by immunohistochemistry in human lung cancers and compared with normal lung (NL) and benign inflammation. Expression levels were correlated with structural and radiologic features, including tumor size, invasion, histology, radiographic features, and PET avidity. Glycolysis was elevated in premalignant and early lung adenocarcinoma, as indicated by LDH expression. SGLT2 was highly expressed in preinvasive and minimally invasive lung adenocarcinoma compared with NL and invasive tumors. Conversely, GLUT1 was upregulated in invasive, high-grade tumors. Radiographically, SGLT2 expression was associated with subsolid nodules and low PET avidity, whereas GLUT1 expression was higher in nodules with a solid component and high 18FDG avidity. Notably, SGLT2 was not elevated in inflammatory lesions compared with NL, unlike GLUT1, which was frequently upregulated in inflammation. Early lung adenocarcinoma lesions exhibit aerobic glycolysis despite low 18FDG avidity and preferentially utilize SGLT2-mediated glucose uptake. These findings highlight a distinct metabolic profile in early lung adenocarcinoma and underscore the need for alternative imaging modalities to enhance the detection of early lesions.\n\nPREVENTION RELEVANCE: This study identifies a distinct metabolic phenotype in premalignant and early-stage lung adenocarcinoma characterized by preferential SGLT2 expression and low PET avidity. These findings support the investigation of SGLT2-targeted imaging strategies to improve the detection of early lung adenocarcinoma when curative intervention is most effective.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "imaging"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42872788",
-      "pmid": "42872788",
-      "doi": "10.1093/g3journal/jkag283",
-      "title": "IDEAL-GENOM: integrated downstream analytical toolkit for genomic analysis.",
-      "authors": [
-        "González Ricardo LG",
-        "Tenghe AMM",
-        "Kumar-Sreelatha AA",
-        "Sharma M"
-      ],
-      "journal": "G3 (Bethesda, Md.)",
-      "date": "2026-12-02",
-      "year": 2026,
-      "abstract": "There has been an exponential increase in the development of technologies that have offered unprecedented opportunities to unravel the genetic underpinnings of complex traits. However, despite the progress and availability of tools, there are still several challenges to overcome, such as the development of a unified framework that facilitates downstream analysis. To address this challenge, we present IDEAL-GENOM (Integrated Downstream Evaluation And anaLysis toolkit for GENOMic data), a Python-based wrapper designed to streamline the analytical workflow commonly implemented in binary (case-control) genome-wide association studies (GWAS). IDEAL-GENOM integrates widely used tools such as PLINK, GCTA, and bcftools along with custom-developed functionalities, enabling reproducible results through parameter sharing. IDEAL-GENOM provides a simplified framework for quality control (QC), GWAS, and downstream analysis that will enable beginners and advanced users to leverage the built-in functionalities to perform GWAS analysis for complex traits with binary outcomes. IDEAL-GENOM is a customizable tool that enables users to efficiently analyze genotyping data with reproducible QC, post-imputation, and GWAS pipelines.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "research-methods"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13824816/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42869307",
-      "pmid": "42869307",
-      "doi": "10.1016/j.freeradbiomed.2026.10.030",
-      "title": "CaMKIIδ/ZO-2-mediated phosphorylation of AQP9 at Ser292 drives hepatic steatosis and oxidative stress in MASLD.",
-      "authors": [
-        "Cheng Q",
-        "Fang X",
-        "Li M",
-        "Wang C",
-        "Ding H",
-        "Yao M",
-        "Liu S",
-        "Wang Z",
-        "Li R",
-        "Bai Y",
-        "Zhang J",
-        "Xu Y",
-        "Chen C",
-        "Zhang W"
-      ],
-      "journal": "Free radical biology & medicine",
-      "date": "2026-12-02",
-      "year": 2026,
-      "abstract": "Metabolic dysfunction-associated steatotic liver disease (MASLD) is a prevalent chronic liver disorder with limited treatment options. Aquaporin 9 (AQP9) is the main glycerol channel in hepatocytes, but its regulatory mechanisms in MASLD remain unclear. Here, we identified Ser292 as a key phosphorylation site on AQP9. We demonstrate that CaMKIIδ, scaffolded by ZO-2, phosphorylates AQP9 at Ser292. This modification increases the plasma-membrane localization of AQP9 and thereby enhances glycerol uptake, leading to increased hepatic lipid accumulation and, notably, exacerbates oxidative stress. Both pharmacological inhibition of CaMKIIδ and genetic disruption of this pathway (via TJP2 knockdown or an AQP9-S292A mutant) effectively reduced lipid deposition and oxidative damage in vitro and in mouse models of MASLD. Our findings reveal the CaMKIIδ/ZO-2/AQP9-Ser292 axis as a critical driver that integrates metabolic and oxidative stress pathways in MASLD. Targeting this axis, particularly via hepatocyte-specific CaMKIIδ inhibition, represents a promising therapeutic strategy to simultaneously ameliorate steatosis and oxidative injury.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "gastro-hepatology"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42869305",
-      "pmid": "42869305",
-      "doi": "10.1016/j.freeradbiomed.2026.10.019",
-      "title": "MenSC-EV-derived HSPA5 activates the AKT/mTOR axis to suppress ferroptosis in type 1 diabetes mellitus-associated ovarian dysfunction.",
-      "authors": [
-        "Zhang S",
-        "Liu Q",
-        "Chen B",
-        "Chang H",
-        "Pan Y",
-        "Liu Y",
-        "Zhao X",
-        "Lin J"
-      ],
-      "journal": "Free radical biology & medicine",
-      "date": "2026-12-02",
-      "year": 2026,
-      "abstract": "Type 1 diabetes mellitus (T1DM) is associated with ovarian dysfunction, including menstrual irregularities, impaired ovarian reserve, and premature reproductive aging, yet effective therapeutic strategies to safeguard ovarian function against metabolic stress remain limited. Mesenchymal stem cells (MSCs) have emerged as pivotal regulators of tissue homeostasis, with their paracrine effects largely mediated by extracellular vesicles (EVs). Here, we demonstrate that menstrual blood-derived endometrial stem cell-EVs (MenSC-EVs) alleviate streptozotocin (STZ)-induced ovarian dysfunction and inhibit granulosa cells (GCs) ferroptosis by delivering HSPA5. Mechanistically, EV-associated HSPA5 restored AKT/mTOR signaling and was accompanied by reduced BECN1 phosphorylation, thereby preserving the SLC7A11/GPX4-associated antioxidant pathway. We further show that BECN1 directly interacts with SLC7A11, linking BECN1 signaling to regulation of the system Xc-/GPX4 antioxidant axis. MenSC-EVs preserved this antioxidant pathway and reduced lipid peroxidation in injured GCs. Collectively, these findings identify an HSPA5-dependent anti-ferroptotic mechanism through which MenSC-EVs ameliorate T1DM-associated ovarian dysfunction, supporting their potential as an ovarian-protective strategy under diabetic conditions.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "endocrine"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42869001",
-      "pmid": "42869001",
-      "doi": "10.4269/ajtmh.26-0160",
-      "title": "Disseminated Histoplasmosis Presenting as Mucocutaneous Lesions in an Immunocompetent Patient.",
-      "authors": [
-        "Nukala PK",
-        "Basu A",
-        "Ray Y",
-        "Banerjee K"
-      ],
-      "journal": "The American journal of tropical medicine and hygiene",
-      "date": "2026-12-02",
-      "year": 2026,
-      "abstract": "A case of an immunocompetent male patient in his 50s, an oil field worker from the northeastern part of India who presented with fever, weight loss over 4 months, and multiple umbilicated papulonodular lesions on his face and nodular lesions over the hard palate, is reported. The initial suspicion was talaromycosis, which is endemic in that part of the country. Periodic acid-Schiff and Grocott-Gomori's methenamine silver staining of the skin biopsy specimen from the forehead revealed numerous yeast-like bodies morphologically resembling Histoplasma within the histiocytes. A culture of the skin biopsy grew Histoplasma capsulatum. The patient received liposomal amphotericin B (3 mg/kg/day) but later was shifted to oral itraconazole because of acute kidney injury. The patient exhibited improvement, with flattening of skin lesions and no development of new lesions during treatment. This case highlights histoplasmosis mimicking talaromycosis and the importance of tissue diagnosis for accurate identification.",
-      "publication_types": [
-        "Case Reports",
-        "Journal Article"
-      ],
-      "topics": [
-        "nephrology"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13675686/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42862127",
-      "pmid": "42862127",
-      "doi": "10.1016/j.jaccas.2026.110642",
-      "title": "Renal Cell Carcinoma Isolated to the Left Ventricle 10 Years After Initial Resection.",
-      "authors": [
-        "Zhou S",
-        "Bloom M",
-        "Wise DR",
-        "Goldberg CT",
-        "Economides M",
-        "Skolnick AH"
-      ],
-      "journal": "JACC. Case reports",
-      "date": "2026-12-02",
-      "year": 2026,
-      "abstract": "BACKGROUND: Renal cell carcinoma (RCC) accounts for 3% of solid malignancies, with clear cell RCC (ccRCC) comprising 80% of cases. Although 20%-30% of RCC cases are metastatic at diagnosis, cardiac metastases are rare.\n\nCASE SUMMARY: A 65-year-old man with a remote history of ccRCC developed progressive dyspnea. Evaluation showed pulmonary nodules and a fluorodeoxyglucose-avid left ventricular mass. Surgical resection confirmed ccRCC. He received dual immune checkpoint inhibitor therapy and achieved a complete response. His treatment was complicated by pneumonitis, which resolved with corticosteroids. He remains in remission off therapy.\n\nDISCUSSION: This is a rare case of oligorecurrent RCC with cardiac metastasis without inferior vena cava involvement after prolonged remission. It emphasizes the complexity of decision-making because of extracardiac metastasis and treatment complications.\n\nTAKE-HOME MESSAGES: Cardiac metastasis is rare in oligorecurrent RCC, but relapse may occur even after prolonged latency periods. Appropriate treatment requires identification of other metastatic sites and a multidisciplinary approach.",
-      "publication_types": [
-        "Case Reports",
-        "Journal Article"
-      ],
-      "topics": [
-        "heart-failure"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42862126",
-      "pmid": "42862126",
-      "doi": "10.1016/j.jaccas.2026.110655",
-      "title": "Adaptive Sealing in Protruding LVOT Calcification During TAVR: A 4-Patient Case Series.",
-      "authors": [
-        "Salem AM",
-        "Rao K",
-        "Norman S",
-        "Ali N",
-        "Cunnington MS",
-        "Blackman D",
-        "Malkin CJ"
-      ],
-      "journal": "JACC. Case reports",
-      "date": "2026-12-02",
-      "year": 2026,
-      "abstract": "BACKGROUND: Protruding left ventricular outflow tract calcification represents a high-risk anatomical feature for transcatheter aortic valve replacement, predisposing to paravalvular regurgitation (PVR), annular injury, and conduction disturbance.\n\nCASE SUMMARY: We present 4 patients with severe symptomatic aortic stenosis and protruding left ventricular outflow tract calcific nodules treated with the Navitor self-expanding valve system. Despite uniformly hostile landing-zone anatomy, procedural success was achieved in all cases. Residual PVR ranged from trivial to mild-to-moderate, with no patient developing moderate-or-greater PVR. All patients demonstrated hemodynamic improvement and early symptomatic benefit.\n\nCONCLUSIONS: Calcific morphology and nodule orientation, rather than calcium burden alone, may be key determinants of PVR following Navitor implantation in hostile landing-zone anatomy. These findings are hypothesis-generating; the observed pattern of adaptive cuff sealing requires verification in larger, preferably comparative studies before conclusions regarding device-specific sealing mechanisms can be drawn.",
-      "publication_types": [
-        "Case Reports",
-        "Journal Article"
-      ],
-      "topics": [
-        "valvular"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42861929",
-      "pmid": "42861929",
-      "doi": "10.1042/BCJ20260367",
-      "title": "Targeting CLK1 by CRISPR tools and pharmacological inhibition modulates the innate immune response and dengue virus replication.",
-      "authors": [
-        "Pozzi B",
-        "Lucero AM",
-        "Buggiano V",
-        "Pelaez MA",
-        "García CC",
-        "Srebrow A"
-      ],
-      "journal": "The Biochemical journal",
-      "date": "2026-12-02",
-      "year": 2026,
-      "abstract": "Alternative splicing is a key regulatory mechanism known to be altered upon viral infection. These alterations can arise both from direct viral interference with the splicing machinery and from cellular responses such as activation of innate immunity. Here, we investigated splicing changes shared between dengue virus (DENV) infection and interferon (IFN) treatment in cultured cells, the latter serving as a model for virus-independent innate immune activation. Among the common events, we identified an increased production of non-coding mRNA isoforms from the CLK1 gene, which gives rise to a kinase that phosphorylates splicing factors including SR proteins and spliceosomal components. Consistent with this finding, IFN treatment led to a reduction in CLK1 protein levels. Using stable cell lines with CRISPR/dCas9-mediated modulation of CLK1 expression, we found that silencing CLK1 enhanced the induction of immune response genes, while its overexpression attenuated it. Inhibition of CLK1 kinase activity with the pharmacological inhibitor TG003 further potentiated IFN-induced gene expression and reduced DENV replication. Altogether, these results identify CLK1 as a proviral negative regulator of IFN-stimulated gene expression and suggest that its inhibition could enhance antiviral defenses and become a target for therapeutic strategies.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "infectious"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42860055",
-      "pmid": "42860055",
-      "doi": "10.1093/rheumatology/keag557",
-      "title": "Bimekizumab efficacy across GRAPPA domains to 3 years in patients with psoriatic arthritis: a post hoc analysis of two phase 3 studies.",
-      "authors": [
-        "Deodhar A",
-        "Gottlieb AB",
-        "Merola JF",
-        "Soriano ER",
-        "Coates LC",
-        "Ink B",
-        "Bajracharya R",
-        "Healy P",
-        "Mease PJ"
-      ],
-      "journal": "Rheumatology (Oxford, England)",
-      "date": "2026-12-02",
-      "year": 2026,
-      "abstract": "OBJECTIVES: To evaluate the long-term efficacy of bimekizumab (BKZ) in patients with PsA across the Group for Research and Assessment of Psoriasis and Psoriatic Arthritis (GRAPPA) domains, PsA-related conditions and comorbidities.\n\nMETHODS: Post hoc analysis of pooled data from BE OPTIMAL (NCT03895203; biologic-naïve patients) and BE COMPLETE (NCT03896581; patients with prior inadequate response/intolerance to tumor necrosis factor inhibitors) phase 3 studies, and their open-label extension BE VITAL (NCT04009499), which assessed subcutaneous BKZ 160 mg every 4 weeks in patients with active PsA. Efficacy was assessed to 3 years (week 148) across GRAPPA core domains, PsA-related conditions (inflammatory bowel disease [IBD] and uveitis) and inflammatory markers of cardiovascular risk.\n\nRESULTS: Among 1,112 BKZ-treated patients with PsA, improvements were sustained across the GRAPPA core domains to 3 years. Resolution of swollen and tender joint count at 3 years was achieved by 59.2% and 34.6% of patients, respectively, while 54.8% achieved ≥50% improvement from baseline in American College of Rheumatology response criteria (modified non-responder imputation [mNRI]). Enthesitis (LEI = 0) and dactylitis (LDI = 0) resolution was also achieved by 56.6% (mNRI) and 68.6% (NRI) of patients, respectively. A high proportion of patients achieved skin and nail psoriasis clearance (PASI100: 64.6%; mNAPSI = 0: 68.0%; mNRI). IBD and uveitis events were rare, and inflammatory cardiovascular risk marker improvements were sustained.\n\nCONCLUSION: BKZ provided long-term, sustained disease control across GRAPPA domains and systemic inflammation markers in patients with PsA, with low rates of IBD and uveitis, supporting its use as a long-term treatment for the heterogeneous manifestations of PsA.\n\nCLINICAL TRIAL REGISTRATION: BE OPTIMAL: NCT03895203; BE COMPLETE: NCT03896581; BE VITAL: NCT04009499.",
-      "publication_types": [
-        "Journal Article",
-        "Clinical Trial, Phase III",
-        "Randomized Controlled Trial"
-      ],
-      "topics": [
-        "clinical-trials",
-        "rheumatology"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13827133/",
       "source": "PubMed"
     }
   ]
