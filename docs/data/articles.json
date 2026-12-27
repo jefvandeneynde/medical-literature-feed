@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T20:10:22.048553+00:00",
+  "generated_at": "2026-12-27T01:38:06.651228+00:00",
   "articles": [
     {
       "id": "pmid:43242607",
@@ -5028,6 +5028,29 @@
       "source": "PubMed"
     },
     {
+      "id": "pmid:43242697",
+      "pmid": "43242697",
+      "doi": "10.1097/MED.0000000000000995",
+      "title": "Editorial: diabetes care across different contexts and emerging therapies.",
+      "authors": [
+        "Loh WJ",
+        "Burns K"
+      ],
+      "journal": "Current opinion in endocrinology, diabetes, and obesity",
+      "date": "2027-02-01",
+      "year": 2027,
+      "abstract": "",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "endocrine"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
       "id": "pmid:43239666",
       "pmid": "43239666",
       "doi": "10.1097/FBP.0000000000000909",
@@ -7513,6 +7536,34 @@
       ],
       "topics": [
         "endocrine"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:42989688",
+      "pmid": "42989688",
+      "doi": "10.1097/MED.0000000000000988",
+      "title": "Lean metabolic dysfunction-associated steatotic liver disease.",
+      "authors": [
+        "Das S",
+        "Agarwal V",
+        "Sahoo D",
+        "Chappalagavi AS",
+        "Patro S"
+      ],
+      "journal": "Current opinion in endocrinology, diabetes, and obesity",
+      "date": "2027-02-01",
+      "year": 2027,
+      "abstract": "PURPOSE OF REVIEW: Lean metabolic dysfunction-associated steatotic liver disease (MASLD) is increasingly recognized as an important but often overlooked condition. A normal BMI does not necessarily mean a low risk of liver or metabolic disease, making early recognition particularly important.\n\nRECENT FINDINGS: Lean MASLD can develop through a combination of visceral fat, insulin resistance, loss of muscle mass, genetic factors, and changes in the gut-liver axis. Conventional BMI-based assessment can miss those at risk of liver fibrosis and cardiovascular complications. Emerging metabolic and genetic markers may improve early detection and risk assessment.\n\nSUMMARY: Lean MASLD should not be regarded as a benign form of fatty liver disease, as it can still carry significant hepatic and cardiometabolic risks. Management should focus on healthy diet, regular aerobic and resistance exercise, maintaining muscle mass, assessing liver fibrosis, and reducing cardiovascular risk. Further research is needed to develop practical tools for earlier diagnosis and personalized treatment.",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "topics": [
+        "endocrine",
+        "gastro-hepatology"
       ],
       "has_full_text": false,
       "full_text_url": null,
@@ -31875,6 +31926,285 @@
       "source": "PubMed"
     },
     {
+      "id": "pmid:43242772",
+      "pmid": "43242772",
+      "doi": "10.1002/pd.70342",
+      "title": "Data for AI in Congenital Heart Defects: Systematic Review.",
+      "authors": [
+        "Poyraz RA",
+        "Mayer PJ",
+        "Muzoora MR",
+        "Thun S",
+        "Vorisek CN"
+      ],
+      "journal": "Prenatal diagnosis",
+      "date": "2026-12-26",
+      "year": 2026,
+      "abstract": "This systematic review evaluated AI applications for the prenatal detection of CHD, focusing on data characteristics, validation and adherence to standards. Following PRISMA 2020 (PROSPERO CRD42024505918), PubMed, Web of Science and EMBASE were searched in January 2024 and October 2026 for original peer-reviewed studies applying AI to prenatal data for CHD detection, and risk of bias was assessed with QUADAS-2. Forty-three studies from 20 countries were included. Most were single-center and used fewer than 5000 samples. Imaging data dominated, mostly from the second trimester, and only six studies combined multiple data sources. Deep learning was used in 76.7% of studies, predominantly convolutional neural networks, while external validation was rare. Patient selection was at high risk of bias in 90.7% of studies, mainly due to case-control sampling, and no study was at low risk across all QUADAS-2 domains. DICOM was the most frequently reported standard (20.9%), whereas 48.8% referenced no standard or guideline. AI for prenatal CHD detection is promising but remains early in clinical translation, and large interoperable multicenter datasets, standardized annotation and prospective external validation are needed before routine use.",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "topics": [
+        "congenital"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43242771",
+      "pmid": "43242771",
+      "doi": "10.1093/ajrccm/aamag700",
+      "title": "From Regional Physiology to Clinical Benefit: Lessons from the PET Trial.",
+      "authors": [
+        "Yoshida T",
+        "Spinelli E"
+      ],
+      "journal": "American journal of respiratory and critical care medicine",
+      "date": "2026-12-26",
+      "year": 2026,
+      "abstract": "",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "imaging"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43242753",
+      "pmid": "43242753",
+      "doi": "10.1021/acs.jctc.6c01983",
+      "title": "Thermodynamic Information under Model Reduction in Nonequilibrium Molecular Networks.",
+      "authors": [
+        "Caturello NAMS"
+      ],
+      "journal": "Journal of chemical theory and computation",
+      "date": "2026-12-26",
+      "year": 2026,
+      "abstract": "Reduced kinetic models are the standard description of nanoscale catalysts, molecular machines, ion channels, and gene circuits since resolving every elementary step is rarely practical. Matching conventional observables does not guarantee that a reduction preserves the thermodynamic information required for nonequilibrium predictions: a model can reproduce every conventional observable while discarding or misstating the entropy production that it carries. We answer this exactly for two common reduction operations. A two-edge pass-through motif preserves entropy production exactly for arbitrary rate constants; lumping two or more competing production channels into one pathway instead underestimates it by a gap that is never negative and vanishes only when every channel shares the same forward-to-backward flux ratio. Reliability is not the only question a reduction must answer, however: whether it is well-posed and whether its structure keeps the question testable can each fail before reliability is even relevant, and even a reliably computed quantity can still fail to be enough, on its own, to judge a machine's actual performance; we test all four questions across nine systems in catalysis, electrochemical energy storage, ion-channel electrophysiology, genetic switching, and molecular-machine transduction. These include a hard efficiency bound for F1-ATPase surviving every leak tested and a CRISPR-Cas9 case where no single observable orders specificity and search speed together, so performance traces a surface rather than a curve. Together, these results give a structural basis for deciding which thermodynamic observables a coarse-grained model of a catalyst, motor, or genome-editing enzyme can report reliably.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "electrophysiology"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43242750",
+      "pmid": "43242750",
+      "doi": "10.1093/plphys/kiag959",
+      "title": "The root-knot nematode effector Minc02097 targets the splicing factor SF7 to reprogram host RNA processing and promote susceptibility.",
+      "authors": [
+        "Zadegan SB",
+        "Abbas HMK",
+        "Li P",
+        "Coffey N",
+        "Rice JH",
+        "Hawk TE",
+        "Hewezi T"
+      ],
+      "journal": "Plant physiology",
+      "date": "2026-12-26",
+      "year": 2026,
+      "abstract": "Root-knot nematodes profoundly reprogram host cells to establish and maintain specialized feeding sites, yet the regulatory mechanisms coordinating these changes remain incompletely understood. Here, we functionally characterized the conserved Meloidogyne incognita effector Minc02097 and revealed its mode of action. Minc02097 localized to both the plasma membrane and nucleus and specifically interacted with the plant splicing factor SF7 in the nucleus. SF7 was strongly induced during giant-cell formation and progressively increased along the giant-cell developmental trajectory, linking its activity to nematode feeding-site development. Stable transgenic tomato (Solanum lycopersicum) plants overexpressing either Minc02097 or SF7 enhanced nematode susceptibility, whereas SF7 silencing reduced susceptibility. Importantly, silencing SF7 in Minc02097-overexpressing plants abolished the enhanced susceptibility associated with Minc02097 overexpression, bringing nematode infection and reproduction to levels comparable to wild-type plants. Thus, the susceptibility-promoting activity of Minc02097 is SF7-dependent, providing genetic evidence supporting the functional importance of the Minc02097-SF7 interaction in promoting M. incognita infection. Transcriptome analysis revealed extensive overlap in gene expression changes between Minc02097- and SF7-overexpressing plants, including coordinated regulation of genes involved in redox homeostasis, hormone signaling, nutrient transport, defense, and cell-wall remodeling. Strikingly, Minc02097 and SF7 also induced substantial overlap in genome-wide alternative splicing, affecting genes involved in immune signaling, hormone responses, RNA processing, vesicle trafficking, nutrient transport, and cellular remodeling. Together, our findings advance the emerging paradigm of pathogen-mediated RNA-processing manipulation by identifying SF7 as a target of root-knot nematode virulence and supporting alternative splicing as a mechanism through which nematodes reprogram host gene function to promote parasitism.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "infectious"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43242746",
+      "pmid": "43242746",
+      "doi": "10.1093/annalsats/aaoag393",
+      "title": "Neighborhood Opportunity and Asthma-Related Acute Care Utilization Among Children in New York State.",
+      "authors": [
+        "Gabbay JM",
+        "Fazzari MJ",
+        "Bajaj BVM",
+        "Levano SR",
+        "Beck AF",
+        "Tyris JN",
+        "Islamovic F",
+        "Rastogi D",
+        "Fiori KP"
+      ],
+      "journal": "Annals of the American Thoracic Society",
+      "date": "2026-12-26",
+      "year": 2026,
+      "abstract": "BACKGROUND: Precision social medicine (PSM) aims to identify which contextual conditions are most addressable to improve health equity. In pediatric asthma, lower neighborhood opportunity is associated with greater acute care utilization, but which patients and locations may benefit most from neighborhood interventions remains unclear.\n\nOBJECTIVE: To estimate risk-adjusted contrasts in asthma-related emergency department (ED) visits and hospitalizations associated with higher neighborhood opportunity, defined by the Child Opportunity Index (COI), and to characterize heterogeneity across COI subdomains, patient subgroups, and counties.\n\nMETHODS: This retrospective cohort study used encounters from January 1 through December 31, 2023, in the New York State Inpatient and ED Databases and included children aged 2-17 years identified with asthma. The overall COI and 14 subdomain scores were each dichotomized as low versus high opportunity. We used causal forests to estimate the doubly robust, risk-adjusted contrasts associated with higher neighborhood opportunity.\n\nRESULTS: Among 57,100 children, 33,877 (59.3%) lived in low-opportunity neighborhoods. Higher overall neighborhood opportunity was associated with 27.07 fewer ED visits (95% CI: -38.79, -15.35) and 6.49 fewer hospitalizations per 1,000 children (95% CI: -12.50, -0.47). Associations varied across subdomains, with the largest reductions for healthy environments, housing, educational resources, and wealth. Non-Hispanic Black or Hispanic children had greater estimated reductions than non-Hispanic White children. Counties in major urban areas showed the largest reductions.\n\nCONCLUSIONS: The association between neighborhood opportunity and asthma-related acute care utilization varied across COI subdomains, racial and ethnic subgroups, and counties. These findings suggest that disaggregating composite neighborhood indices can identify the conditions, populations, and places where targeted interventions may effectively reduce pediatric asthma morbidity, advancing a PSM framework.\n\nSTATEMENT OF IMPACT: This study advances both clinical and population-level pediatric asthma care by demonstrating that associations of neighborhood opportunity and acute care utilization are heterogeneous across specific contextual dimensions, racial and ethnic subgroups, and geographic settings. By applying causal machine learning methods to statewide administrative data, we identify which neighborhood subdomains, patient populations, and counties show the strongest associations, directly informing where targeted social and clinical interventions may most effectively reduce asthma-related morbidity.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "respiratory"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43242737",
+      "pmid": "43242737",
+      "doi": "10.1093/bjr/tqag310",
+      "title": "Region-specific neurovascular coupling alterations after myocardial infarction: a multiparametric PET/MRI study.",
+      "authors": [
+        "Zheng C",
+        "Si J",
+        "Cui Y",
+        "Qin R",
+        "Xiao K",
+        "Ma J",
+        "Sun C",
+        "PhD YY",
+        "Li J",
+        "Lu J"
+      ],
+      "journal": "The British journal of radiology",
+      "date": "2026-12-26",
+      "year": 2026,
+      "abstract": "OBJECTIVES: To characterize regional neurovascular coupling (NVC) alterations after myocardial infarction (MI) and examine their associations with cerebral glucose metabolism, cognition, and cardiac remodeling.\n\nMATERIALS & METHODS: This study included patients with MI after percutaneous coronary intervention (PCI) and age-, sex-, and education-matched healthy controls (HCs). All participants underwent hybrid 18F-FDG brain PET/MR and neuropsychological assessment; patients with MI also underwent cardiac MR. Baseline brain PET/MR was performed approximately 2 months after PCI, and a subset underwent exploratory 1-year reassessment. NVC was quantified using the amplitude of low-frequency fluctuation-based neurovascular coupling index (NCIALFF).\n\nRESULTS: Forty-six patients with MI and 35 HCs were included; 24 patients completed follow-up. At baseline, patients with MI showed reduced cortical and increased cerebellar NCIALFF (all FDR-corrected p < 0.05). Regional NCI_ALFF correlated with cerebral glucose metabolism, Montreal Cognitive Assessment scores, and cardiac remodeling indices (r = -0.423 to 0.458; all p < 0.05). In the subgroup with follow-up, cortical NCIALFF increased and cerebellar NCIALFF decreased over 1 year, with the magnitude of the baseline differences generally attenuated at follow-up. MoCA scores improved (21.0 [20.0, 26.0] to 23.0 [21.5, 26.5], p = 0.002). Baseline right medial orbitofrontal NCIALFF showed exploratory discrimination of cognitive impairment (AUC = 0.801).\n\nCONCLUSIONS: MI is associated with region-specific NVC alterations related to cerebral metabolism, cognition, and cardiac remodeling.\n\nADVANCES IN KNOWLEDGE: Multiparametric PET/MR may help detect early region-specific CBF-ALFF coupling alterations after myocardial infarction, even in the absence of overt regional cerebral perfusion abnormalities.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "coronary",
+        "imaging"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43242731",
+      "pmid": "43242731",
+      "doi": "10.1093/acamed/wvag424",
+      "title": "Translation decisions are methodological choices: a call for transparent reporting in health professions education research.",
+      "authors": [
+        "Schumann M",
+        "Sethi A",
+        "Peters H"
+      ],
+      "journal": "Academic medicine : journal of the Association of American Medical Colleges",
+      "date": "2026-12-26",
+      "year": 2026,
+      "abstract": "",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "research-methods"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43242727",
+      "pmid": "43242727",
+      "doi": "10.1016/j.celrep.2026.118463",
+      "title": "Convergent evolution of potently neutralizing and protective human antibodies to a quaternary epitope on enterovirus D68.",
+      "authors": [
+        "Vogt MR",
+        "Fu J",
+        "Williamson LE",
+        "Klose T",
+        "Myers L",
+        "Ponek RM",
+        "Johnson AK",
+        "Yoon J",
+        "Carette JE",
+        "Hurst BL",
+        "Tarbet EB",
+        "Haines CF",
+        "Kuhn RJ",
+        "Crowe JE"
+      ],
+      "journal": "Cell reports",
+      "date": "2026-12-26",
+      "year": 2026,
+      "abstract": "Enterovirus D68 (EV-D68) has caused outbreaks of childhood paralysis following respiratory illness. Here, we present a structural comparison of two human monoclonal antibodies (mAbs) isolated from different individuals that bind similarly to EV-D68 virions. Both mAbs potently neutralize all EV-D68 clades tested in vitro and protect from infection in vivo. Cryogenic electron microscopy of antibody Fab fragments in complex with virions showed that both mAbs engage overlapping epitopes through a dominant interaction involving an extended, disulfide-bond-stabilized antibody heavy chain complementarity determining region (CDR)-3 loop. The mAbs contact all three viral surface proteins, interacting with an epitope that lies adjacent to the receptor binding site, and can block receptor binding. These studies provide detailed insights into the structural basis of neutralization by human mAbs against EV-D68 and provide an example of antibody recognition of a complex quaternary viral epitope by possible convergent evolution of two distinct antibody lineages using somatic mutations.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "infectious"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43242708",
+      "pmid": "43242708",
+      "doi": "10.1021/acsinfecdis.6c01042",
+      "title": "Evidence for ZrmA-Dependent Activity of a Simplified Pseudopaline-Aztreonam Conjugate in Pseudomonas aeruginosa.",
+      "authors": [
+        "Messore A",
+        "Michetti E",
+        "Scipione L",
+        "Costi R",
+        "Patacchini E",
+        "Secli V",
+        "Pacello F",
+        "Ammendola S",
+        "Di Santo R",
+        "Battistoni A"
+      ],
+      "journal": "ACS infectious diseases",
+      "date": "2026-12-26",
+      "year": 2026,
+      "abstract": "Zinc acquisition is critical for the fitness and virulence of Pseudomonas aeruginosa during infection. Under zinc limitation, P. aeruginosa secretes the zincophore pseudopaline, which is recognized by the TonB-dependent outer membrane receptor ZrmA. Here, we designed a simplified pseudopaline-inspired scaffold based on structural features conserved in opine-type zincophores and conjugated it to aztreonam, generating IDT59X4. Despite substantial simplification of the native pseudopaline scaffold, the resulting conjugate retained ZrmA-dependent antibacterial activity. IDT59X4 inhibited P. aeruginosa under zinc-limited conditions, whereas its activity was markedly reduced in a zrmA mutant and under zinc-replete conditions. These findings provide proof-of-principle that the pseudopaline-ZrmA system can be exploited to confer ZrmA-dependent antibacterial activity to a conjugated antibiotic. They also reveal a notable degree of functional tolerance to substantial structural simplification of the pseudopaline scaffold, indicating that extensive chemical modification can be compatible with ZrmA-dependent activity. This work expands the chemical space accessible for metallophore-based antimicrobial delivery and supports further investigation of the pseudopaline-ZrmA system as a potential entry pathway for targeted antibiotic development against P. aeruginosa.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "infectious"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43242706",
+      "pmid": "43242706",
+      "doi": "10.1080/03007995.2026.2783913",
+      "title": "24-hour holter-derived heart rate parameters and their associations with ischemic stroke and mortality in atrial fibrillation.",
+      "authors": [
+        "Polat F",
+        "Özoğuz E",
+        "Gökalp ÖÇ",
+        "Özer M",
+        "Onuk T"
+      ],
+      "journal": "Current medical research and opinion",
+      "date": "2026-12-26",
+      "year": 2026,
+      "abstract": "BACKGROUND: The prognostic value of 24-hour Holter-derived ventricular rate parameters in patients with atrial fibrillation (AF) remains unclear.\n\nMETHODS: We retrospectively analyzed 945 patients with AF undergoing 24-hour Holter monitoring. Patients were categorized by mean heart rate (HR): <80, 80-110, and >110 bpm. Co-primary outcomes were ischemic stroke/transient ischemic attack (TIA) and all-cause mortality. Restricted cubic splines assessed nonlinear associations. Stroke was evaluated using multivariable logistic regression and mortality using Cox regression. Sensitivity analyses included extreme-case bounds and E-values.\n\nRESULTS: Stroke/TIA occurred in 70 patients (7.4%), with a U-shaped distribution and the lowest incidence in the 80-110 bpm group (3.6% vs. 11.4% for HR <80 bpm; p<0.001). Restricted cubic splines demonstrated a nonlinear association (p=0.012), with minimum estimated risk at approximately 93 bpm. HR <80 bpm independently predicted stroke/TIA (adjusted OR 3.1, 95% CI 1.6-6.0; p=0.001), along with prior stroke/TIA, prolonged longest RR interval, and lower left ventricular ejection fraction. HR >110 bpm was not independently associated with stroke. The E-value was 5.7. Among 847 patients with known vital status, 84 (9.9%) died. Although crude mortality showed a U-shaped pattern (p=0.002), HR categories were not independently associated with mortality. The mortality contrast persisted under extreme-case assumptions despite unavailable vital status in 98 patients.\n\nCONCLUSIONS: Mean HR <80 bpm was independently associated with stroke/TIA in AF, whereas mortality was primarily associated with comorbidity burden. These findings require cautious interpretation and prospective time-to-event validation.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "electrophysiology",
+        "neurology"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
       "id": "pmid:43242606",
       "pmid": "43242606",
       "doi": "10.1080/09205063.2026.2782834",
@@ -45662,7 +45992,7 @@
       "journal": "JBI evidence implementation",
       "date": "2026-12-24",
       "year": 2026,
-      "abstract": "BACKGROUND: Tracheostomy is widely used in critically ill patients but is associated with a high prevalence of oropharyngeal dysphagia. Impaired swallowing in tracheostomized patients increases the risk of aspiration, malnutrition, and prolonged hospitalization, underscoring the need for accurate, early screening in critical care.\n\nAIM: This study aimed to improve nurses' competence in and compliance with evidence-based swallowing screening practices for patients with tracheostomies and to support safe clinical decision-making regarding oral intake.\n\nMETHODS: This project followed the seven-phase JBI Evidence Implementation Framework. The participants included 26 nurses and 11 patients with tracheostomies in the critical care unit. Baseline and follow-up audits evaluated nurses' knowledge and Objective Structured Clinical Examination (OSCE) performance in swallowing screening, as well as patient outcomes, including screening pass rates and transition from nasogastric tube feeding to oral intake.\n\nRESULTS: Post-implementation, the nursing staff's knowledge significantly improved. The median score increased from 65.6 to 97.5, and OSCE screening accuracy improved from 60.6 to 100 (p = 0.001). Of the 11 patients assessed, 64% (7) passed the screening, while 36% (4) had positive methylene blue dye test results. Five patients (45%) successfully resumed oral feeding without complications.\n\nCONCLUSIONS: The JBI implementation process identified key barriers to nurse-led swallowing assessment, including inconsistent practices, knowledge gaps, and workflow challenges. Leadership support was critical to overcoming these barriers by strengthening multidisciplinary collaboration and enabling the implementation of multifaceted evidence-based strategies. Standardized swallowing screening improves assessment accuracy and may enhance patient safety and clinical outcomes across critical care settings.\n\nSPANISH ABSTRACT: https://links.lww.com/IJEBH/A767.",
+      "abstract": "BACKGROUND: Tracheostomy is widely used in critically ill patients but is associated with a high prevalence of oropharyngeal dysphagia. Impaired swallowing in tracheostomized patients increases the risk of aspiration, malnutrition, and prolonged hospitalization, underscoring the need for accurate, early screening in critical care.\n\nAIM: This study aimed to improve nurses' competence in and compliance with evidence-based swallowing screening practices for patients with tracheostomies and to support safe clinical decision-making regarding oral intake.\n\nMETHODS: This project followed the seven-phase JBI Evidence Implementation Framework. The participants included 26 nurses and 11 patients with tracheostomies in the critical care unit. Baseline and follow-up audits evaluated nurses' knowledge and Objective Structured Clinical Examination (OSCE) performance in swallowing screening, as well as patient outcomes, including screening pass rates and transition from nasogastric tube feeding to oral intake.\n\nRESULTS: Post-implementation, the nursing staff's knowledge significantly improved. The median score increased from 65.6 to 97.5, and OSCE screening accuracy improved from 60.6 to 100 (p  = 0.001). Of the 11 patients assessed, 64% (7) passed the screening, while 36% (4) had positive methylene blue dye test results. Five patients (45%) successfully resumed oral feeding without complications.\n\nCONCLUSIONS: The JBI implementation process identified key barriers to nurse-led swallowing assessment, including inconsistent practices, knowledge gaps, and workflow challenges. Leadership support was critical to overcoming these barriers by strengthening multidisciplinary collaboration and enabling the implementation of multifaceted evidence-based strategies. Standardized swallowing screening improves assessment accuracy and may enhance patient safety and clinical outcomes across critical care settings.\n\nSPANISH ABSTRACT: https://links.lww.com/IJEBH/A767.",
       "publication_types": [
         "Journal Article"
       ],
@@ -47166,6 +47496,72 @@
       ],
       "topics": [
         "research-methods"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43242693",
+      "pmid": "43242693",
+      "doi": "10.1097/CRD.0000000000001603",
+      "title": "Conduction System Pacing Versus Right Ventricular Pacing After Transcatheter Aortic Valve Replacement: An Updated Meta-Analysis.",
+      "authors": [
+        "Emara A",
+        "Mohammed HE",
+        "Mansour A",
+        "Nasser M",
+        "Darwish MK",
+        "Haseeb ME",
+        "Shokr M",
+        "Frishman WH",
+        "Aronow WS"
+      ],
+      "journal": "Cardiology in review",
+      "date": "2026-12-23",
+      "year": 2026,
+      "abstract": "Permanent pacemaker implantation is common after transcatheter aortic valve replacement (TAVR). Conventional right ventricular pacing (RVP) causes ventricular dyssynchrony, whereas conduction system pacing (CSP) preserves physiological activation, but evidence after TAVR remains limited. We aim to compare CSP with RVP in patients requiring permanent pacing after TAVR. PubMed, Scopus, Web of Science, and Cochrane CENTRAL were searched up to November 2026. Primary outcomes were all-cause mortality, cardiovascular mortality, and heart failure hospitalization. Data were pooled using random-effects models [risk ratios (RR) or mean differences (MD)], both with 95% confidence intervals (95% CIs). Eight studies (one randomized trial, seven nonrandomized) including 1645 patients (830 CSP and 815 RVP) were analyzed. CSP significantly reduced heart failure hospitalization (RR 0.54, 95% CI, 0.42-0.71; P < 0.0001), with no significant difference in all-cause mortality (RR 0.84, 95% CI, 0.66-1.07) or cardiovascular mortality (RR 0.68, 95% CI, 0.41-1.13). CSP improved LVEF (MD 3.08%, 95% CI, 1.14-5.02), lowered NT-proBNP (MD -461.50 pg/mL), reduced the New York Heart Association class III-IV (RR 0.41, 95% CI, 0.27-0.64), and shortened paced QRS duration (MD -30.42 ms at implantation). However, CSP had lower implant success (RR 0.92, 95% CI, 0.88-0.96) and longer procedure time (MD 11.08 minutes). Complication rates were similar.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "heart-failure"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43242683",
+      "pmid": "43242683",
+      "doi": "10.1097/CRD.0000000000001602",
+      "title": "Eplerenone Versus Spironolactone in Heart Failure: A Systematic Review and Meta-Analysis of Reconstructed Individual Participant Data.",
+      "authors": [
+        "Sulaiman JB",
+        "Habibi P",
+        "AlDhawi RD",
+        "Jradi A",
+        "Fakhrou A",
+        "AlDeffaie A",
+        "Alsibaie A",
+        "Alsakkaf MS",
+        "Alzubaidi MAA",
+        "Altahous SM",
+        "Omer SH",
+        "Aldosari RA",
+        "Elkasaby MH",
+        "Frishman WH",
+        "Aronow WS"
+      ],
+      "journal": "Cardiology in review",
+      "date": "2026-12-23",
+      "year": 2026,
+      "abstract": "Spironolactone and eplerenone are used interchangeably in heart failure (HF), but no adequate trial has compared them. We searched PubMed, Embase, Scopus, and Web of Science to October 2026 for randomized and comparative nonrandomized studies. Time-to-event outcomes used individual participant data reconstructed from published curves; safety outcomes were pooled as risk ratios (RRs). We included 18 studies (4 randomized trials) with 123,798 patients. Compared with spironolactone, eplerenone was associated with lower all-cause mortality [hazard ratio (HR), 0.81, 95% confidence interval (CI), 0.79-0.84), cardiovascular death (HR, 0.76, 95% CI, 0.66-0.87), and the composite outcome (HR, 0.90, 95% CI, 0.83-0.99), with no difference in heart failure hospitalization (HR, 0.97, 95% CI, 0.87-1.08). Gynecomastia occurred in 0 of 595 patients on eplerenone and 50 of 597 on spironolactone (RR, 0.07, 95% CI, 0.02-0.24). Hyperkalemia (RR, 0.60, 95% CI, 0.38-0.95) was less frequent with eplerenone, and worsening renal function (RR, 0.70, 95% CI, 0.34-1.44) did not differ. Eplerenone may be associated with lower mortality, but the evidence is mostly observational and depends largely on one large study. Eplerenone caused less gynecomastia. A randomized trial is needed.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "heart-failure"
       ],
       "has_full_text": false,
       "full_text_url": null,
@@ -63968,6 +64364,29 @@
       ],
       "topics": [
         "electrophysiology"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43242688",
+      "pmid": "43242688",
+      "doi": "10.1097/JOM.0000000000003962",
+      "title": "Estimating the Financial Impact of Burnout and Stress-Related Psychological Absence on Dutch Organizations: A Sector-Specific Modeling Study.",
+      "authors": [
+        "Unen AV",
+        "Genderen PJV"
+      ],
+      "journal": "Journal of occupational and environmental medicine",
+      "date": "2026-12-22",
+      "year": 2026,
+      "abstract": "OBJECTIVE: Burnout and stress-related psychological absence drive productivity loss, yet Dutch estimates focus on wage-continuation costs. A sector-specific model of their organizational financial impact was developed for ten Dutch sectors.\n\nMETHODS: Using public data (Statistics Netherlands, NEA, TNO Arbobalans), three components (absenteeism, presenteeism and burnout-associated turnover) were estimated from an employer perspective, valued using gross value added. Uncertainty was assessed with one-way sensitivity, scenario and friction-cost analyses.\n\nRESULTS: Estimated annual impact ranged from approximately €1,800 to €7,600 per employee. Presenteeism was the largest component in all ten sectors; absenteeism contributed relatively more in government and manufacturing/construction. Presenteeism-related productivity loss was the main driver of uncertainty, followed by complaint prevalence and recovery duration.\n\nCONCLUSIONS: The impact exceeds wage-continuation estimates but depends strongly on assumptions. It offers a transparent framework for sector-specific benchmarking, requiring organizational validation.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "research-methods"
       ],
       "has_full_text": false,
       "full_text_url": null,
@@ -359314,466 +359733,6 @@
       ],
       "topics": [
         "neurology"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:43062199",
-      "pmid": "43062199",
-      "doi": "10.1093/rheumatology/keag659",
-      "title": "Cardiac involvement in idiopathic inflammatory myopathies: from clinical and autoantibody profiles to a troponin-based predictive model.",
-      "authors": [
-        "Dong F",
-        "Zhang P",
-        "Liu L",
-        "Li T",
-        "Lian C",
-        "Sun J",
-        "Liu S",
-        "Zhang Y"
-      ],
-      "journal": "Rheumatology (Oxford, England)",
-      "date": "2026-12-02",
-      "year": 2026,
-      "abstract": "OBJECTIVES: We aimed to characterize clinical and autoantibody profiles associated with cardiac involvement and to develop a practical risk-stratification model for identifying idiopathic inflammatory myopathy (IIM) patients at increased cardiac risk.\n\nMETHODS: A total of 220 patients were enrolled, including 55 with cardiac involvement and 165 without. Clinical, serological and laboratory characteristics were compared. Three nested multivariable logistic regression models assessed the incremental value of high-sensitivity cardiac troponin T (hs-cTnT) and high-sensitivity cardiac troponin I (hs-cTnI), and the final model was developed into a nomogram and evaluated by receiver operating characteristic analysis, calibration and decision curve analysis.\n\nRESULTS: Patients with cardiac involvement showed more severe muscle manifestations and dysphagia, accompanied by greater systemic inflammation and distinct autoantibody profiles. hs-cTnT showed high sensitivity but substantial associations with skeletal muscle injury, whereas hs-cTnI was more specific with weaker correlations. An hs-cTnI-based nomogram integrating interstitial lung disease, albumin, high-density lipoprotein cholesterol and lactate dehydrogenase demonstrated excellent discrimination, good calibration, and favourable clinical utility.\n\nCONCLUSION: Cardiac involvement in IIM is characterized by a clinically heterogeneous phenotype in which severe myopathy and dysphagia may be more prominent than typical cardiac symptoms. Our hs-cTnI-based nomogram may serve as an initial risk-stratification and triage tool to identify patients who warrant closer cardiac evaluation, including targeted cardiac magnetic resonance imaging.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "imaging"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:43058989",
-      "pmid": "43058989",
-      "doi": "10.1093/rheumatology/keag654",
-      "title": "Complete response, deep response or early response in patients with LN? An observational study of the Lupus-Cruces-Bordeaux cohort.",
-      "authors": [
-        "Ruiz-Irastorza G",
-        "Marín-García B",
-        "Paredes-Ruiz D",
-        "Osorio A",
-        "Lázaro E"
-      ],
-      "journal": "Rheumatology (Oxford, England)",
-      "date": "2026-12-02",
-      "year": 2026,
-      "abstract": "OBJECTIVE: To analyse the achievement and long-term clinical impact of different types of renal response (RR) in 147 patients with lupus nephritis (LN).\n\nMETHODS: Four mutually exclusive levels of proteinuria at 12 months were defined: deep remission (DR, Pr/Cr ≤ 0.15 g/g), complete renal response (CRR 0.15-0.5, with Pr/Cr > 0.15-0.5 g/g), renal response (RR 0.5-0.7 with Pr/Cr > 0.5-0.7 g/g) and no response (NR, Pr/Cr > 0.7 g/g). Early CRR (Pr/Cr ≤ 0.5 g/g at 6 months) was also studied. The occurrence of long-term renal outcomes [chronic kidney disease (CKD) and end-stage renal disease (ESKD)], renal or glucocorticoid (GC)-related damage and relapses was analysed. Multivariate Cox analysis were adjusted by clinical clusters of LN and antiproteinuric drugs use.\n\nRESULTS: About 23% achieved DR, 34% CRR 0.15-0.5, 7.5% RR 0.5-0.7 and 35% NR. Evolution to CKD increased with growing levels of proteinuria (P = 0.002). No patients with DR or CRR 0.15-0.5 progressed towards ESKD. In the Cox models, patients in the DR and CRR 0.15-0.5, but not those in the RR 0.5-0.7 group, were less likely to evolve to CKD and to accrue damage compared with NR. Patients with early CRR were more likely to achieve DR and less likely to develop CKD (8% vs 31.5%, P = 0.001). No effects of proteinuria levels on relapses were seen.\n\nCONCLUSION: CRR with Pr/Cr ≤0.5 at 12 months is a feasible good prognostic target, whilst the extension towards Pr/Cr ≤0.7 includes patients with more adverse prognosis. DR is a more difficult but ideal objective. The achievement of early CRR at 6 months should be considered a desirable intermediate goal.",
-      "publication_types": [
-        "Journal Article",
-        "Observational Study"
-      ],
-      "topics": [
-        "nephrology"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13823261/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:43057321",
-      "pmid": "43057321",
-      "doi": "10.1055/a-3006-7350",
-      "title": "Early Childhood CASPR2 Autoimmunity with Prominent Autonomic Dysfunction: Diagnostic Challenges and Effective Immunotherapy.",
-      "authors": [
-        "Ehl CS",
-        "Berger SD",
-        "Meyer-Ruhnke L",
-        "Schlotawa L",
-        "Kettwig M",
-        "Gärtner J",
-        "Marten LM"
-      ],
-      "journal": "Neuropediatrics",
-      "date": "2026-12-02",
-      "year": 2026,
-      "abstract": "Contactin-associated protein-like 2 (CASPR2)-associated neurological diseases cover a broad clinical spectrum, with limbic encephalitis and Morvan syndrome representing the most characteristic autoimmune phenotypes. We report the case of a 2-year-old boy who presented with abdominal and generalized pain, refusal to eat or drink, weight loss, loss of mobility, and behavioral changes, including sleep disturbances. Further clinical evaluation revealed pharmacoresistant arterial hypertension and hyperhidrosis. Extensive diagnostic testing excluded infectious and toxic causes. CASPR2 antibodies were detected in both serum and cerebrospinal fluid. Initial therapy with corticosteroids and intravenous immunoglobulins resulted in only minimal clinical improvement. Significant clinical recovery was only achieved after escalation of immunotherapy with plasmapheresis and subsequent B cell-depleting therapy with rituximab. At the most recent follow-up visit, 7 months after the first rituximab infusion, the patient showed complete recovery without residual symptoms. This case underscores the diagnostic challenges of CASPR2-associated autoimmunity in early childhood and highlights the importance of early recognition of this rare but treatable disease.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "prevention"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:43055359",
-      "pmid": "43055359",
-      "doi": "10.1093/icvts/ivag251",
-      "title": "Diagnostic Yield and Biomarker Kinetics of an Institutional CK-MB Trigger for Emergency Coronary Angiography After Elective Cardiac Surgery.",
-      "authors": [
-        "König KC",
-        "Wiebe J",
-        "Günther T",
-        "Vitanova K",
-        "Maurer L",
-        "Cassese S",
-        "Schunkert H",
-        "Lange R",
-        "Kastrati A",
-        "Krane M"
-      ],
-      "journal": "Interdisciplinary cardiovascular and thoracic surgery",
-      "date": "2026-12-02",
-      "year": 2026,
-      "abstract": "OBJECTIVE: This study evaluated the diagnostic yield, biomarker kinetics, and outcomes of an unstratified institutional creatine kinase-muscle-brain isoform (CK-MB) trigger (≥120 U/L) for emergency coronary angiography after elective cardiac surgery.\n\nMETHODS: In this retrospective study (2016-2023), 225 of 7111 elective cardiac surgery patients (3.2%) with postoperative CK-MB levels ≥120 U/L underwent emergency coronary angiography regardless of symptoms. Serial CK-MB trajectories (4 h to POD3) were analyzed across surgical entities.\n\nRESULTS: New pathological coronary findings were identified in 113 patients (50.2%; catheter positive group), while 112 showed no relevant abnormalities (49.8%; catheter negative group). Diagnostic yield varied dramatically by procedure type: 88.5% in isolated coronary artery bypass grafting (CABG) (predominantly distal anastomotic lesions) vs <28% in isolated valve surgery (mainly mechanical suture or cannulation trauma). In serial analyses, coronary angiography negative valve patients exhibited a sharp early \"trauma peak\" at 12 h followed by rapid clearance, whereas true ischaemic compromise produced sustained plateaus through POD2. The CP group required significantly longer intensive care (7 vs 5 days; P < .001) and hospital stays (16.5 vs 14 days; P < .001). Thirty-day mortality did not differ significantly (17.7% vs 14.3%; P = .484).\n\nCONCLUSIONS: While an unstratified CK-MB trigger demonstrates high diagnostic yield in CABG patients, it causes a high rate of unnecessary catheterizations in valve surgery due to transient surgical trauma washout. Rigid biomarker cut-offs without kinetic tracking and procedural stratification are clinically insufficient.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "critical-care"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:43053290",
-      "pmid": "43053290",
-      "doi": "10.1093/rheumatology/keag651",
-      "title": "Cost-effectiveness of digital patient education in rheumatoid arthritis: an economic evaluation from a randomised controlled trial.",
-      "authors": [
-        "Knudsen LR",
-        "Wiben A",
-        "Skovsgaard CV",
-        "Ndosi M",
-        "Hauge EM",
-        "Lomborg K",
-        "Dreyer LW",
-        "Sørensen L",
-        "de Thurah A"
-      ],
-      "journal": "Rheumatology (Oxford, England)",
-      "date": "2026-12-02",
-      "year": 2026,
-      "abstract": "OBJECTIVE: Self-management support is essential in RA. The WebRA trial showed that digital patient education (PE) improves self-efficacy, supports self-management and reduces outpatient visits. This study assessed the 12-month cost-effectiveness from a partial societal perspective.\n\nMETHODS: Adults newly diagnosed with RA were randomized to digital or face-to-face PE. Quality-adjusted life years (QALYs) were estimated from EQ-5D-5L measurements over 12 months. Costs were obtained from national registries and incremental cost-effectiveness ratios (ICERs) were calculated. The probability of cost-effectiveness was estimated using probabilistic sensitivity analysis. Minimal important change in self-efficacy was the secondary outcome.\n\nRESULTS: Baseline characteristics of the 175 participants were balanced (intervention vs control): 60.7% vs 61.5% female, mean age 58 vs 56 years, and mean 28-joint disease activity score (DAS28) 4.4 vs 4.6. Digital PE led to lower healthcare costs (€9322 vs €9886) and minor QALY gains (mean difference 0.013). The intervention was dominant in both adjusted and crude models, with ICERs of -€43 692/QALY and -€24 056/QALY, respectively. In bootstrap analyses, 47.3% (adjusted) and 52.7% (crude) of iterations fell in the south-east quadrant (lower costs, better outcomes). Probability of cost-effectiveness reached 71.5% at a €22 665/QALY threshold. For self-efficacy, digital PE was cost-saving, but effects were small and inconsistent.\n\nCONCLUSION: Digital PE was associated with lower costs and a small QALY gain compared with face-to-face PE, with a moderate probability of cost-effectiveness. Digital PE may be a cost-effective alternative; however, the estimated effects were subject to some uncertainty and sensitivity to model specification. Further investigation in broader populations is warranted.",
-      "publication_types": [
-        "Journal Article",
-        "Randomized Controlled Trial"
-      ],
-      "topics": [
-        "clinical-trials"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13838328/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:43051266",
-      "pmid": "43051266",
-      "doi": "10.1016/j.jcjo.2026.10.005",
-      "title": "Vitreous vascular cell adhesion molecule-1 levels in vitreoretinal pathologies: a prospective analysis of 181 eyes.",
-      "authors": [
-        "Al Beiruti S",
-        "Al-Dwairi R",
-        "Aleshawi A",
-        "Lima JP",
-        "Khademioore S",
-        "Alsarahin A",
-        "Al Sharie A",
-        "El-Elimat T",
-        "Vinitha J",
-        "Ghadimi M",
-        "Al-Etr S",
-        "Ma J",
-        "Chaudhary V"
-      ],
-      "journal": "Canadian journal of ophthalmology. Journal canadien d'ophtalmologie",
-      "date": "2026-12-02",
-      "year": 2026,
-      "abstract": "OBJECTIVE: To quantify vitreous vascular cell adhesion molecule-1 (VCAM-1) across vitreoretinal pathologies and identify associated factors.\n\nDESIGN: Prospective, single-centre, cross-sectional observational study.\n\nPARTICIPANTS: A total of 181 eyes of 171 adults undergoing pars plana vitrectomy (PPV).\n\nMETHODS: Undiluted midvitreous specimens were aspirated before infusion. Eyes were formed into 5 subgroups: advanced proliferative diabetic retinopathy (n = 80), rhegmatogenous retinal detachment (n = 65), vitreomacular interface (VMI) disease (n = 17), retained lens fragments (n = 14), and endophthalmitis (n = 5). VCAM-1 was measured by sandwich enzyme-linked immunosorbent assay. VMI disease was the reference category; no disease-free controls existed. Log-transformed VCAM-1 was analysed by univariable and multivariable regression with Benjamini-Hochberg false discovery rate adjustment.\n\nRESULTS: VCAM-1 differed across subgroups (P < 0.001), greatest in endophthalmitis (45 972.61 ± SE 22 130.67 pg/mL; n = 5) and lowest in VMI disease (3669.46 ± 642.42 pg/mL). Chronic kidney disease (P = 0.031) and longer duration of diabetes (unstandardised coefficient B = 411.15 ± 173.65 pg/mL per year; P = 0.020) were associated with greater VCAM-1, although neither group survived false discovery rate adjustment (q = 0.109 and 0.093). Pre-existing glaucoma was independently associated with elevated VCAM-1 (20 126.36 ± 4784.77 vs 9946.15 ± 1147.22 pg/mL; P = 0.003; q = 0.021).\n\nCONCLUSIONS: Vitreous VCAM-1 varied across vitreoretinal diagnoses, greatest in endophthalmitis, although on only 5 eyes. Longer duration of diabetes, chronic kidney disease, and pre-existing glaucoma were each associated with greater VCAM-1. These cross-sectional associations are hypothesis-generating and do not establish a mechanistic or causal role.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "endocrine",
-        "nephrology"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:43045045",
-      "pmid": "43045045",
-      "doi": "10.1093/europace/euag325",
-      "title": "Controversy: adjunctive ablation lesions are needed beyond pulmonary vein isolation in treating persistent atrial fibrillation: pro and contra.",
-      "authors": [
-        "Natale A",
-        "Kalman JM",
-        "Mohanty S",
-        "Virk SA",
-        "La Fazia VM",
-        "Zou F",
-        "Di Biase L"
-      ],
-      "journal": "Europace : European pacing, arrhythmias, and cardiac electrophysiology : journal of the working groups on cardiac pacing, arrhythmias, and cardiac cellular electrophysiology of the European Society of Cardiology",
-      "date": "2026-12-02",
-      "year": 2026,
-      "abstract": "Catheter ablation for persistent atrial fibrillation remains less effective than for paroxysmal atrial fibrillation, despite pulmonary vein isolation (PVI) forming the foundation of both procedures. Ablating beyond the pulmonary veins, including treatment of non-pulmonary vein triggers, posterior wall isolation, linear lesions, vein of Marshall ethanol infusion, isolation of the superior vena cava, coronary sinus or left atrial appendage, and modification of regions identified by fibrosis or low voltage has grown in interest. Although observational and mechanistic studies have often been encouraging, randomized trials of empirical adjunctive ablation have produced inconsistent or neutral results. Pulsed field ablation has renewed the debate by facilitating rapid ablation of extra-pulmonary vein tissue. The PIFPAF-PFA trial did not demonstrate a significant reduction in its primary endpoint of atrial tachyarrhythmia recurrence lasting at least 30 s with adjunctive posterior wall isolation. However, separation of the recurrence curves and exploratory signals for reduced arrhythmia burden and fewer prolonged episodes raise questions about lesion strategy and the clinical relevance of conventional recurrence definitions. These findings do not establish routine posterior wall isolation, but they illustrate why a neutral binary endpoint may not fully characterize treatment effects on recurrent AF. The controversy now extends beyond whether additional ablation is beneficial to which mechanisms should be targeted, which patients should receive adjunctive lesions, how energy source affects lesion durability and safety, and whether success should be defined by any brief recurrence or by clinically meaningful arrhythmia burden. This article examines the evidence supporting and opposing ablation beyond PVI in persistent AF.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "electrophysiology"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13838135/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:43037118",
-      "pmid": "43037118",
-      "doi": "10.1039/d6tb01781a",
-      "title": "Synergistic electro-mechanical stimulation promotes neural stem cell differentiation in a 3D conductive and stretchable hydrogel.",
-      "authors": [
-        "Mei Q",
-        "Zhou X",
-        "Zhao S",
-        "Yang Y",
-        "Zhao X"
-      ],
-      "journal": "Journal of materials chemistry. B",
-      "date": "2026-12-02",
-      "year": 2026,
-      "abstract": "The limited understanding of how to physically manipulate neural stem cell (NSC) differentiation into mature neurons and functional glial cells in a three-dimensional (3D) environment has constrained the potential of NSC-based therapies for neurodegenerative diseases. In this study, we develop gelatin-methacryloyl (GelMA) and polyethylene glycol diacrylate (PEGDA)-based conductive hydrogels to investigate the effects of electrical stimulation (ES) and mechanical stretching on neuronal differentiation in a 3D matrix. GelMA and PEGDA provide extracellular matrix (ECM)-like biological and physical characteristics, enabling the study of neural differentiation, development, and electrophysiology. Poly(3,4-ethylenedioxythiophene):polystyrene sulfonate (PEDOT:PSS) was incorporated into the GelMA/PEGDA matrix as a conductive additive to enhance hydrogel conductivity. Compared with non-conductive hydrogels, conductive hydrogels alone promoted neuronal differentiation, while conductive hydrogels combined with ES further enhanced neural differentiation, neurite extension, and neural gene expression. Mechanical stretching similarly induced neuronal differentiation and directional neurite alignment. Notably, co-stimulation with stretching and ES exerted synergistic effects, significantly promoting neurite outgrowth (2.5-fold compared to the unstimulated hydrogel control (GelMA-PEGDA)), increasing filopodia density by 15%, and enhancing neurite branching by 3%. Co-stimulation also upregulated neuronal differentiation marker expression, including for glial fibrillary acidic protein (GFAP), neuron-specific class III β-tubulin (Tuj-1), and microtubule-associated protein 2 (MAP2), and increased the neuronal electrical activity of encapsulated cells. Overall, this study advances the understanding of directed NSC differentiation within a 3D microenvironment using defined physical cues and provides a theoretical basis for improving the effectiveness and feasibility of NSC-based therapies.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "electrophysiology"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:43002077",
-      "pmid": "43002077",
-      "doi": "10.1128/aac.00961-26",
-      "title": "SCY-247, a second-generation triterpenoid antifungal, shows low risk for clinically meaningful interactions with CYP3A4 substrates: results from a phase 1 midazolam drug-drug interaction study.",
-      "authors": [
-        "Wring S",
-        "Argent C",
-        "Murphy G",
-        "Angulo D",
-        "Middle M"
-      ],
-      "journal": "Antimicrobial agents and chemotherapy",
-      "date": "2026-12-02",
-      "year": 2026,
-      "abstract": "SCY-247, an oral and intravenous second-generation triterpenoid antifungal, is being developed for treatment and prevention of invasive fungal infections caused by Candida, Aspergillus, and Pneumocystis species. In vitro studies indicated that SCY-247 is metabolized by cytochrome P450 (CYP) 3A4 and 3A5 and that SCY-247 has a lowered potential for CYP450-mediated drug-drug interactions compared with azoles. This phase 1 study in 12 healthy adult participants evaluated the effect of supra-therapeutic repeated doses of SCY-247 on the pharmacokinetics of midazolam, a sensitive substrate of CYP3A4. Participants received midazolam 2 mg oral solution once daily on Day 1 and Day 8. A loading dose of oral SCY-247 300 mg twice daily was administered on Day 3, followed by maintenance dosing of oral SCY-247 300 mg once daily on Days 4 to 9 (for a total of 7 days of SCY-247 dosing). When co-administered with midazolam, SCY-247 was well tolerated in healthy participants, and there were no serious or severe treatment-emergent adverse events. Geometric mean ratios (with and without SCY-247) for the maximum plasma concentration (Cmax) and area under the plasma concentration-time curve from 0 to infinity (AUC0-inf) were 1.26 and 1.44, respectively, classifying SCY-247 as a weak CYP3A4 inhibitor using regulatory criteria. Therefore, SCY-247 displayed weak inhibition of CYP3A4 at supra-therapeutic doses of 300 mg daily, in contrast to posaconazole and voriconazole, which are strong CYP3A4 inhibitors, and isavuconazole, a moderate CYP3A4 inhibitor. These data are supportive of improved clinical management for CYP3A4 drug-drug interactions with SCY-247 when compared to azoles, particularly relevant in the prophylaxis setting.",
-      "publication_types": [
-        "Journal Article",
-        "Clinical Trial, Phase I"
-      ],
-      "topics": [
-        "clinical-trials"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13825962/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42995413",
-      "pmid": "42995413",
-      "doi": "10.1093/europace/euag315",
-      "title": "Mapping and outcome implications of left atrial low-voltage regions as determined by a novel 122-electrode spherical mapping and ablation catheter.",
-      "authors": [
-        "Verma A",
-        "Kottkamp H",
-        "Calkins H",
-        "Nair DG",
-        "Sommer P",
-        "Hussein AA",
-        "Schumacher B",
-        "Dukkipati S",
-        "Neuzil P",
-        "Oza S",
-        "Woods C",
-        "Deyell MW",
-        "Osorio J",
-        "Reddy VY"
-      ],
-      "journal": "Europace : European pacing, arrhythmias, and cardiac electrophysiology : journal of the working groups on cardiac pacing, arrhythmias, and cardiac cellular electrophysiology of the European Society of Cardiology",
-      "date": "2026-12-02",
-      "year": 2026,
-      "abstract": "AIMS: A novel 122-electrode spherical mapping/pulsed field ablation (PFA) device is known to effectively ablate atrial fibrillation (AF). The aim of this study was to optimize the low-voltage area (LVA) threshold for the unique geometry of the Globe electrodes and the prognostic association and to evaluate if the extent of LVAs could predict recurrence.\n\nMETHODS AND RESULTS: The PULSAR study was an (investigational device evaluation) IDE trial of 183 patients undergoing first-time paroxysmal AF ablation with 1-year outcomes of any atrial arrhythmia. During this study, a subset of patients (n = 82) had detailed pre-ablation voltage maps performed with the catheter. Pulmonary vein isolation (PVI) was then performed with PFA. Patients were followed with weekly transtelephonic monitoring, electrocardiogram, and Holters at 3, 6, and 12 months. Recurrence was defined as any atrial arrhythmia (AA) > 30 s.Receiver operator characteristic curve analysis revealed that a low voltage threshold of 1.0 mV had the highest value (0.735). The percentage LVA surface area resulting from a threshold of 1.0 mV that predicted AA recurrence was 11.6%. Univariate and multivariate analysis revealed the percentage LVA was the strongest predictor of AA recurrence. The 12-month freedom from AA was 84.6% and 52.9% for subjects under and over the LVA threshold respectively.\n\nCONCLUSION: A voltage threshold of 1.0 mV is proposed as a threshold for defining LVA using the spherical catheter, but a range of approximately 0.5-1.5 mV yielded similar performance. Increased LVA in the pre-ablation atrial map was associated with a higher risk of AA recurrence.",
-      "publication_types": [
-        "Journal Article",
-        "Clinical Trial"
-      ],
-      "topics": [
-        "clinical-trials",
-        "electrophysiology"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13826260/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42994994",
-      "pmid": "42994994",
-      "doi": "10.1523/JNEUROSCI.1041-26.2026",
-      "title": "Cell-Type- and Subregion-Specific Basolateral Amygdala Inputs to Ventral CA1-Subiculum.",
-      "authors": [
-        "Li 李明华 M",
-        "Guo 郭婉宜 W",
-        "Jiang 姜玉秋 YQ",
-        "Sun 孙钱 Q"
-      ],
-      "journal": "The Journal of neuroscience : the official journal of the Society for Neuroscience",
-      "date": "2026-12-02",
-      "year": 2026,
-      "abstract": "The hippocampus is essential for learning and memory and interacts extensively with cortical and subcortical regions. Although the heterogeneity of intrinsic connectivity of hippocampal neurons is well established, the diversity of its extrahippocampal connectivity remains less understood. Such differential connectivity may contribute to functional diversity of hippocampal neurons in specific positions. Ventral CA1 (vCA1) and ventral subiculum (vSub) form strong reciprocal connections with the basolateral amygdala (BLA), a region critical for emotional and social regulation. Consequently, BLA-vCA1-vSub circuits have been implicated in anxiety-related and social behaviors. However, the functional connectivity from BLA to vCA1-vSub at the cellular and circuit levels is underexplored. To address this, we combined viral tracing with Channelrhodopsin-2-assisted slice electrophysiology to examine BLA projections to vCA1-vSub in mice of either sex. We found that BLA inputs are not uniformly distributed along the transverse axis in vCA1-vSub. Instead, BLA selectively excites pyramidal neurons in distal vCA1-vSub while largely avoiding proximal vCA1 near CA2. BLA terminals strongly excited parvalbumin-expressing interneurons but only weakly recruited a small subset of somatostatin-expressing interneurons, generating robust disynaptic inhibitory synaptic currents in pyramidal neurons. Additionally, the same distal pyramidal neurons that receive BLA excitation also project back to the BLA. These findings reveal that BLA establishes cell-type- and subregion-specific excitatory connections within vCA1-vSub, highlighting a circuit architecture that may underlie functional heterogeneity in ventral hippocampal processing.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "electrophysiology"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13831542/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42982613",
-      "pmid": "42982613",
-      "doi": "10.1093/europace/euag313",
-      "title": "Controversy: atrial fibrillation ablation should be performed in patients with HFpEF- pro and contra.",
-      "authors": [
-        "Di Biase L",
-        "Lam CSP",
-        "Zou F",
-        "Lee MMY",
-        "Lambiase PD"
-      ],
-      "journal": "Europace : European pacing, arrhythmias, and cardiac electrophysiology : journal of the working groups on cardiac pacing, arrhythmias, and cardiac cellular electrophysiology of the European Society of Cardiology",
-      "date": "2026-12-02",
-      "year": 2026,
-      "abstract": "The role of atrial fibrillation (AF) ablation in the management of heart failure with preserved ejection fraction (HFpEF) remains an under investigated issue with no robust clinical trials data. This controversy reviews the evidence for and against AF ablation in this complex condition from two different perspectives examiningmechanistic and observational evidence as well as proposing future directions for research in the field.",
-      "publication_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "topics": [
-        "electrophysiology",
-        "heart-failure"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13826921/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42982609",
-      "pmid": "42982609",
-      "doi": "10.1093/europace/euag309",
-      "title": "Pacing performance of a modular communicative leadless pacing-defibrillator system.",
-      "authors": [
-        "Mont L",
-        "Lloyd MS",
-        "Roberts PR",
-        "Doshi R",
-        "Wright DJ",
-        "Friedman PA",
-        "Neuzil P",
-        "Blomstrom-Lundqvist C",
-        "Bongiorni MG",
-        "Burke M",
-        "Gras D",
-        "Kutalek SP",
-        "Plourde B",
-        "Merchant FM",
-        "Manyam H",
-        "Su W",
-        "Nigro G",
-        "Dunmire SK",
-        "Appl U",
-        "Carter N",
-        "Swackhamer B",
-        "Bachman T",
-        "Knops RE",
-        "Reddy VY"
-      ],
-      "journal": "Europace : European pacing, arrhythmias, and cardiac electrophysiology : journal of the working groups on cardiac pacing, arrhythmias, and cardiac cellular electrophysiology of the European Society of Cardiology",
-      "date": "2026-12-02",
-      "year": 2026,
-      "abstract": "AIMS: MODULAR ATP is an ongoing trial assessing the efficacy of a subcutaneous implantable cardioverter defibrillator (S-ICD) in communication with a leadless pacemaker (LP) that can deliver bradycardia pacing and antitachycardia pacing. The aim of this study was to assess the safety and pacing performance of the investigational LP.\n\nMETHODS AND RESULTS: The study enrolled patients with an ICD indication and at high risk for monomorphic ventricular tachycardia. Pacemaker-dependent patients were excluded. The primary safety endpoint 2 was the percentage of patients free from major LP-related complications at 12 months. The secondary effectiveness endpoint assessed the rate-response performance of the LP under workload. Parameters related to the pacing performance were also measured. In 297 patients, the mean age was 59 ± 12 years, the mean left ventricular ejection fraction was 35.3 ± 13.1%, and 17.5% were female. Leadless pacemaker implantation was attempted in 286 patients and was successful in 100%. The major LP-related complication-free rate at 12 months was 97.2% (one-sided 97.5% lower confidence limit [LCL] 94.5%), surpassing the performance goal of 81%. There were no LP-related complications following implantation. For the secondary effectiveness endpoint, the slope of the normalized sensor rate vs. the normalized workload was 0.96 (95% LCL 0.91, 95% upper confidence limit 1.02), within the performance goal range of 0.65-1.35. At 12 months, 96.8% of patients had a pacing capture threshold ≤2 V @ 0.4 ms pulse width.\n\nCONCLUSION: The performance of the modular pacing-defibrillator system at 1 year demonstrated a low complication rate and reliable pacing functionality.",
-      "publication_types": [
-        "Journal Article",
-        "Clinical Trial",
-        "Multicenter Study"
-      ],
-      "topics": [
-        "clinical-trials"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13843500/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42979995",
-      "pmid": "42979995",
-      "doi": "10.1093/rheumatology/keag613",
-      "title": "Krebs Von Den Lungen-6 as a biomarker for lung disease activity and diagnosis in systemic juvenile idiopathic arthritis.",
-      "authors": [
-        "Rife E",
-        "Auld A",
-        "Zhai G",
-        "Eloseily E",
-        "Kimura Y",
-        "Matt MG",
-        "Towe C",
-        "Schulert G",
-        "CARRA Registry FROST Investigators and the CARRA Registry sJIA-LD Cohort Investigators"
-      ],
-      "journal": "Rheumatology (Oxford, England)",
-      "date": "2026-12-02",
-      "year": 2026,
-      "abstract": "OBJECTIVES: Children with systemic juvenile idiopathic arthritis (sJIA) and lung disease (LD) are at increased risk of serious complications and premature mortality, making early detection and intervention critical. Krebs von den Lungen 6 (KL-6) is a blood-based biomarker for interstitial lung disease in adults; however, its role in paediatric LD is unclear. This study evaluates KL-6 as a discriminatory and disease activity biomarker for sJIA-LD.\n\nMETHODS: Thirty-two patients with sJIA-LD were enrolled through the Childhood Arthritis and Research Alliance (CARRA) Registry. Comparators included sJIA patients without LD, children with primary pulmonary alveolar proteinosis (PAP), and healthy control children.\n\nRESULTS: Median KL-6 levels were significantly higher in sJIA-LD (596.3 U/ml [IQR 273.5-5896.3]) compared with sJIA without LD (193.0 U/ml [151.0-252.0], P < 0.0001) and healthy controls (171.9 U/ml [89.7-224.3], P = 0.001), with no difference vs PAP (596.3 vs 1429.9, P = 0.30). A cut-off of 259.5 U/ml yielded 81.3% sensitivity and 80.9% specificity for LD (AUC 0.856, P < 0.0001). At 371.5 U/ml, specificity reached 100% with 68.7% sensitivity and 100% positive predictive value. sJIA-LD features associated with higher median KL-6 levels included oxygen requirement, abnormal pulse oximeter (<90%), and abnormal chest radiographs. KL-6 strongly correlated with physician global assessment of lung disease but not with markers of systemic inflammation or macrophage activation syndrome.\n\nCONCLUSION: KL-6 is a useful biomarker for discriminating LD and evaluating disease activity in sJIA-LD. Future efforts should focus on the utility of KL-6 for monitoring disease progression, treatment response, and predicting long-term disease trajectories.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "rheumatology"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13832463/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:42969912",
-      "pmid": "42969912",
-      "doi": "10.1016/j.jaccas.2026.109868",
-      "title": "Right Atrial Cardiac Fibroma Mimicking Eustachian Valve Endocarditis in Neutropenic Sepsis: A Diagnostic Challenge.",
-      "authors": [
-        "Prescott M",
-        "Zwischenberger BA",
-        "Bloomfield GS",
-        "Alenezi F",
-        "Demis J",
-        "Cosiano M",
-        "Hitt A",
-        "Lushniak L",
-        "Shah NP"
-      ],
-      "journal": "JACC. Case reports",
-      "date": "2026-12-02",
-      "year": 2026,
-      "abstract": "BACKGROUND: Management of an undifferentiated right atrial (RA) mass in a septic, immunocompromised patient is challenging when imaging and microbiologic data are discordant.\n\nCASE SUMMARY: A 51-year-old kidney transplant recipient presented with neutropenic sepsis and a newly identified RA mass. Transesophageal echocardiography suggested eustachian valve endocarditis, whereas cardiac magnetic resonance imaging favored thrombus. Percutaneous aspiration, performed for therapeutic debulking, incidentally failed to mobilize the mass, suggesting firm adherence and low embolic potential. This informed discontinuation of poorly tolerated anticoagulation and deferral of high-risk surgery. Elective resection 2 months later revealed a cardiac fibroma.\n\nDISCUSSION: Evidence guiding management of indeterminate RA masses is limited. Resistance to aspiration may provide functional information about embolic risk.\n\nTAKE-HOME MESSAGES: RA fibromas can mimic thrombus or endocarditis, particularly in septic, immunocompromised patients. In select patients already undergoing percutaneous aspiration, incidental procedural resistance may indicate stability and lower embolic risk.",
-      "publication_types": [
-        "Case Reports",
-        "Journal Article"
-      ],
-      "topics": [
-        "hematology"
       ],
       "has_full_text": false,
       "full_text_url": null,
