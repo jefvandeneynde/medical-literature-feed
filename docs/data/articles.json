@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T11:13:27.798633+00:00",
+  "generated_at": "2026-12-27T20:43:49.822163+00:00",
   "articles": [
     {
       "id": "pmid:43242607",
@@ -32073,6 +32073,59 @@
       "source": "PubMed"
     },
     {
+      "id": "pmid:43243599",
+      "pmid": "43243599",
+      "doi": "10.1113/JP292199",
+      "title": "Hormonal intrauterine device use and menstrual cycle phase modify autophagy-related responses to exercise-heat stress in young females.",
+      "authors": [
+        "McCormick KE",
+        "McCormick JJ",
+        "Johnson SJI",
+        "Kirby NV",
+        "Meade RD",
+        "Kenny GP"
+      ],
+      "journal": "The Journal of physiology",
+      "date": "2026-12-27",
+      "year": 2026,
+      "abstract": "Hormonal intrauterine devices (IUDs) provide effective long-acting contraception but may also alter endogenous sex hormone profiles. Whether hormonal IUD use modifies cellular stress regulation during exercise-heat stress is unknown. We assessed autophagy-related responses in females with and without hormonal IUDs under matched metabolic and thermal strain. Twenty-eight females [median age 24 years (IQR 21-27); n = 14 IUD; n = 14 control] completed two sequential 45-min bouts of semi-recumbent cycling at ∼175 and ∼275 W m-2 metabolic heat production at 30°C and ∼21% relative humidity during their early-follicular and mid-luteal phases. Core (rectal) temperature was recorded continuously. Autophagy-related proteins and genes, and apoptotic, inflammatory and heat shock proteins were quantified in peripheral blood mononuclear cells before and after exercise. Core temperature increased similarly across groups and phases [mean (SD): +1.3°C (0.3)]. Oestrogen was higher during the luteal phase in both groups, while progesterone increased in the luteal phase only in controls. In IUD users, autophagy-related LC3-II rose following exercise in both follicular and luteal phases (both, P ≤ 0.023), accompanied by reduced p62 in the follicular phase (P = 0.042). Controls showed no changes in LC3-II, although MAP1LC3B gene expression was elevated during both menstrual phases (both P ≤ 0.001). Post-exercise apoptotic cleaved-caspase-3 was higher in the luteal phase, with no between-group differences. No group- or phase-dependent differences were detected in inflammatory or heat shock protein responses. Despite comparable whole-body thermal strain, IUD users and non-users exhibited distinct autophagy-related protein and transcript responses, highlighting the importance of contraceptive use and menstrual-cycle phase when interpreting cellular responses to exercise-heat stress. KEY POINTS: Hormonal intrauterine devices (IUDs) can alter endogenous sex-hormone profiles, but whether this modifies intracellular proteostatic responses to exercise-heat stress in females is unknown. We assessed complementary protein- and transcript-level markers of autophagy and related cellular stress pathways in young females with and without hormonal IUDs during the follicular and luteal phases of the menstrual cycle. Despite comparable measured whole-body thermal strain, IUD users exhibited greater immediate LC3-related protein responses, whereas females not using hormonal contraceptives demonstrated stronger MAP1LC3B transcriptional responses. Menstrual-cycle phase selectively modified markers of macroautophagy, chaperone-mediated autophagy and apoptotic signalling, whereas intracellular inflammatory and heat-shock protein responses remained unchanged. These findings demonstrate that comparable measured thermal strain can accompany distinct intracellular proteostatic responses that vary by hormonal IUD use and menstrual-cycle phase, highlighting the importance of these factors when interpreting cellular responses to exercise-heat stress in females.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "critical-care"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43243596",
+      "pmid": "43243596",
+      "doi": "10.1002/arj.70893",
+      "title": "Preoperative Patient-Reported Outcomes Exert a Nonlinear Influence on Trajectories of Clinically Significant Outcome Achievement After Hip Arthroscopy for Femoroacetabular Impingement Syndrome: A Machine Learning Survival Analysis.",
+      "authors": [
+        "Lu Y",
+        "Kunze KN",
+        "Sparks CA",
+        "Monty TL",
+        "Nho SJ"
+      ],
+      "journal": "Arthroscopy : the journal of arthroscopic & related surgery : official publication of the Arthroscopy Association of North America and the International Arthroscopy Association",
+      "date": "2026-12-27",
+      "year": 2026,
+      "abstract": "PURPOSE: To generate individualized time-to-event predictions for clinically significant outcome (CSO) achievement after hip arthroscopy for femoroacetabular impingement syndrome and identify clinical factors associated with delayed or suboptimal CSO achievement.\n\nMETHODS: Patients undergoing hip arthroscopy for femoroacetabular impingement syndrome with ≥2-year follow-up were evaluated, excluding revision, labral reconstruction, bilateral cases, lateral center-edge angle <18°, Tönnis grade >1, or congenital disorders. Postoperative 12-item International Hip Outcome Tool was collected, and minimal clinically important difference (MCID), substantial clinical benefit (SCB), and patient-acceptable symptom state (PASS) were evaluated. Random survival forest algorithms modeled rates and time to achievement, with performance assessed via c-statistics and Brier scores. Global variable importance and partial dependence plots were used to identify the predictors of delayed CSO achievement.\n\nRESULTS: A total of 1231 patients (mean age = 32.6 years; 70.3% women; mean follow-up = 5.7 years) were included. Of note, 18.3% had borderline hip dysplasia and 6.9% had Tönnis grade 1 osteoarthritis. Achievement occurred in 87.0% (MCID), 56.3% (SCB), and 61.1% (PASS). The mean time to achievement was 105 ± 88 days (MCID), 137 ± 91 days (SCB), and 129 ± 88 days (PASS). Random survival forest models showed excellent discrimination for MCID (0.82) and acceptable discrimination for SCB (0.72) and PASS (0.69). Preoperative patient-reported outcomes, range of motion, body mass index, and age showed nonlinear associations with CSO achievement. Negative predictors varied by CSO and included increased alpha angle, decreased joint space width, acetabular under- or overcoverage, larger labral tear size, coxa profunda, receipt of a preoperative hip injection, back pain, and narcotic use.\n\nCONCLUSIONS: Distinct postoperative recovery trajectories were associated with nonlinear effects of preoperative patient-reported outcomes, age, body mass index, hip range of motion, and osseous morphology. Clinical phenotype should therefore be considered when estimating the probability and timing of CSO achievement after hip arthroscopy for femoroacetabular impingement syndrome. Internally validated random survival forest time-to-event models may support individualized prognostic estimates but require external validation before routine clinical use.\n\nLEVEL OF EVIDENCE: Level IV, retrospective case series.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "research-methods"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
       "id": "pmid:43243565",
       "pmid": "43243565",
       "doi": "10.1002/arj.70889",
@@ -36429,6 +36482,36 @@
       ],
       "topics": [
         "infectious"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43085635",
+      "pmid": "43085635",
+      "doi": "10.1016/j.jvs.2026.10.068",
+      "title": "Efficacy and safety of variable perioperative antiplatelet regimens in patients undergoing carotid endarterectomy.",
+      "authors": [
+        "Park J",
+        "Guetter CR",
+        "Darling JD",
+        "van Galen IF",
+        "Ciaramella MA",
+        "Li C",
+        "Jim J",
+        "Schermerhorn ML",
+        "Marcaccio CL"
+      ],
+      "journal": "Journal of vascular surgery",
+      "date": "2026-12-26",
+      "year": 2026,
+      "abstract": "BACKGROUND: The current Society for Vascular Surgery recommendations for perioperative antithrombotic therapy in patients undergoing carotid endarterectomy (CEA) are limited. In acutely symptomatic patients, dual antiplatelet therapy (DAPT) is recommended for secondary stroke prevention. In asymptomatic patients, no clear recommendations are available, although single antiplatelet therapy with aspirin (ASA) is commonly used. We examined the efficacy and safety of various perioperative antiplatelet regimens in patients who underwent CEA from the Vascular Quality Initiative.\n\nMETHODS: We identified and retrospectively reviewed all patients who underwent CEA from the Vascular Quality Initiative from January 2003 to September 2024. We stratified patients according to their preoperative antiplatelet regimen: no-antiplatelet, ASA-only, clopidogrel-only, DAPT (ASA/clopidogrel), and alternative-DAPT (ASA/alternative P2Y12 inhibitors). We calculated propensity scores for each treatment regimen and assessed the rates of in-hospital stroke/death and bleeding complications using inverse probability of treatment-weighted log binomial regression, with ASA-only as the reference group and adjustment for intraoperative protamine use and drain placement. We also assessed the outcomes stratified by preoperative symptom status.\n\nRESULTS: Of 195,619 patients who underwent CEA, 53% received ASA-only, 11% did not receive any antiplatelet, 6% clopidogrel-only, 30% DAPT, and 1% alternative-DAPT. The corresponding unadjusted rates of in-hospital stroke/death were 1.3%, 1.7%, 1.2%, 1.2%, and 1.6%, respectively. After adjustment, the analysis revealed that compared with ASA-only, the rates of in-hospital stroke/death were lower with clopidogrel-only (relative risk [RR], 0.81; 95% confidence interval [CI], 0.67-0.97) and DAPT (RR, 0.79; 95% CI, 0.72-0.87). In symptomatic patients (26% of the cohort), the rates of in-hospital stroke/death tended to be lower with DAPT (RR, 0.88; 95% CI, 0.76-1.00). In asymptomatic patients, the rates of in-hospital stroke/death were lower with clopidogrel-only (RR, 0.69; 95% CI, 0.52-0.90) and DAPT (RR, 0.73; 95% CI, 0.64-0.83). The rates of bleeding complications were higher with DAPT (RR, 1.49; 95% CI, 1.35-1.66) and tended to be higher with clopidogrel-only (RR, 1.22; 95% CI, 1.00-1.48), but the rates were similar across the other regimens.\n\nCONCLUSIONS: Compared with ASA monotherapy, clopidogrel monotherapy and DAPT were associated with lower rates of in-hospital stroke/death after CEA, which was driven by the lower rates of stroke, although with higher rates of bleeding complications, particularly with DAPT. These findings highlight clopidogrel monotherapy as a potential alternative to DAPT for patients undergoing CEA, with similar efficacy and more acceptable bleeding risk. Analyses in patients on alternative P2Y12 inhibitors were limited by the sample size. However, analyses in a larger cohort will be valuable in the future. Overall, our findings emphasize the potential role of clopidogrel monotherapy in stroke prevention among patients undergoing CEA and highlight the importance of individualized risk assessment.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "neurology"
       ],
       "has_full_text": false,
       "full_text_url": null,
@@ -51549,7 +51632,7 @@
       "journal": "Annals of African medicine",
       "date": "2026-12-23",
       "year": 2026,
-      "abstract": "CONTEXT: Heart failure (HF) is a leading cause of cardiovascular morbidity and mortality, with a global prevalence that increases significantly with age. It is categorized into three phenotypes based on left ventricular ejection fraction (LVEF): HF with reduced ejection fraction (HFrEF), HF with preserved ejection fraction (HFpEF), and HF with mid-range ejection fraction (HFmEF). Frailty, a syndrome characterized by decreased physiological reserves and function, commonly coexists with HF, exacerbating its clinical outcomes.\n\nAIMS: This study aimed to estimate the proportion of patients with HFpEF and HFrEF who have a frailty syndrome and to compare frailty syndrome between these two groups.\n\nSETTINGS AND DESIGN: This hospital-based comparative study was conducted over 18 months in the Medicine Department of a tertiary-care teaching hospital.\n\nSUBJECTS AND METHODS: The study enrolled 100 HF patients aged 40-65 years, 50 each of HFpEF and HFrEF. Frailty was assessed using the Fried Frailty Index (FFI), which evaluates five criteria: weight loss, self-reported exhaustion, low physical activity, weak hand grip strength, and slow walking speed. The sum score of these five criteria classified patients into one of three frailty stages: not frail or robust (score 0), prefrail (score 1-2), and frail (score 3-5). The proportion of patients with frailty syndrome among HFrEF and HFpEF patients was determined and compared between groups.\n\nSTATISTICAL ANALYSIS USED: Qualitative variables were presented as frequencies and percentages (%), while quantitative variables were expressed as descriptive statistics, such as mean and standard deviation. The association between variables was assessed using the Chi-square test, and between-group means using the analysis of variance test. P<0.05 was considered statistically significant.\n\nRESULTS: The majority (78%) of HF patients exhibited some degree of frailty; 42% were prefrail, and 36% were frail. Frailty was more prevalent in HFrEF patients (40% prefrail and 46% frail) as compared to those with HFpEF (44% prefrail and 26% frail) (P = 0.037). Females in the HFrEF group were more likely to be frail than males (P = 0.008); however, no gender based difference was observed in the HFpEF group. Co-existence of diabetes mellitus (DM) was significantly associated with frailty in the HFpEF group (P = 0.024), but not in the HFrEF group. Factors such as age, body mass index (BMI), presence of hypertension (HTN), etiology of HF, symptomatology of HF, and echocardiographic findings were not significantly associated with frailty in either the HFpEF or HFrEF group. The individual components of the FFI did not differ significantly between the two groups.\n\nCONCLUSIONS: Frailty is highly prevalent among HF patients, particularly among those with HFrEF. Co-existence of DM significantly contributes to frailty in patients with HFpEF. In contrast, age, BMI, HTN, HF etiology, HF symptomatology, and echocardiographic findings are not significantly associated with frailty in either HFpEF or HFrEF. The study highlights the importance of assessing frailty using simple bedside parameters to guide targeted interventions, which may improve clinical outcomes.",
+      "abstract": "CONTEXT: Heart failure (HF) is a leading cause of cardiovascular morbidity and mortality, with a global prevalence that increases significantly with age. It is categorized into three phenotypes based on left ventricular ejection fraction (LVEF): HF with reduced ejection fraction (HFrEF), HF with preserved ejection fraction (HFpEF), and HF with mid-range ejection fraction (HFmEF). Frailty, a syndrome characterized by decreased physiological reserves and function, commonly coexists with HF, exacerbating its clinical outcomes.\n\nAIMS: This study aimed to estimate the proportion of patients with HFpEF and HFrEF who have a frailty syndrome and to compare frailty syndrome between these two groups.\n\nSETTINGS AND DESIGN: This hospital-based comparative study was conducted over 18 months in the Medicine Department of a tertiary-care teaching hospital.\n\nSUBJECTS AND METHODS: The study enrolled 100 HF patients aged 40-65 years, 50 each of HFpEF and HFrEF. Frailty was assessed using the Fried Frailty Index (FFI), which evaluates five criteria: weight loss, self-reported exhaustion, low physical activity, weak hand grip strength, and slow walking speed. The sum score of these five criteria classified patients into one of three frailty stages: not frail or robust (score 0), prefrail (score 1-2), and frail (score 3-5). The proportion of patients with frailty syndrome among HFrEF and HFpEF patients was determined and compared between groups.\n\nSTATISTICAL ANALYSIS USED: Qualitative variables were presented as frequencies and percentages (%), while quantitative variables were expressed as descriptive statistics, such as mean and standard deviation. The association between variables was assessed using the Chi-square test, and between-group means using the analysis of variance test. P <0.05 was considered statistically significant.\n\nRESULTS: The majority (78%) of HF patients exhibited some degree of frailty; 42% were prefrail, and 36% were frail. Frailty was more prevalent in HFrEF patients (40% prefrail and 46% frail) as compared to those with HFpEF (44% prefrail and 26% frail) ( P = 0.037). Females in the HFrEF group were more likely to be frail than males ( P = 0.008); however, no gender based difference was observed in the HFpEF group. Co-existence of diabetes mellitus (DM) was significantly associated with frailty in the HFpEF group ( P = 0.024), but not in the HFrEF group. Factors such as age, body mass index (BMI), presence of hypertension (HTN), etiology of HF, symptomatology of HF, and echocardiographic findings were not significantly associated with frailty in either the HFpEF or HFrEF group. The individual components of the FFI did not differ significantly between the two groups.\n\nCONCLUSIONS: Frailty is highly prevalent among HF patients, particularly among those with HFrEF. Co-existence of DM significantly contributes to frailty in patients with HFpEF. In contrast, age, BMI, HTN, HF etiology, HF symptomatology, and echocardiographic findings are not significantly associated with frailty in either HFpEF or HFrEF. The study highlights the importance of assessing frailty using simple bedside parameters to guide targeted interventions, which may improve clinical outcomes.",
       "publication_types": [
         "Journal Article"
       ],
@@ -130039,36 +130122,6 @@
       ],
       "topics": [
         "infectious"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:43085635",
-      "pmid": "43085635",
-      "doi": "10.1016/j.jvs.2026.10.068",
-      "title": "Efficacy and safety of variable perioperative antiplatelet regimens in patients undergoing carotid endarterectomy.",
-      "authors": [
-        "Park J",
-        "Guetter CR",
-        "Darling JD",
-        "van Galen IF",
-        "Ciaramella MA",
-        "Li C",
-        "Jim J",
-        "Schermerhorn ML",
-        "Marcaccio CL"
-      ],
-      "journal": "Journal of vascular surgery",
-      "date": "2026-12-18",
-      "year": 2026,
-      "abstract": "BACKGROUND: The current Society for Vascular Surgery recommendations for perioperative antithrombotic therapy in patients undergoing carotid endarterectomy (CEA) are limited. In acutely symptomatic patients, dual antiplatelet therapy (DAPT) is recommended for secondary stroke prevention. In asymptomatic patients, no clear recommendations are available, although single antiplatelet therapy with aspirin (ASA) is commonly used. We examined the efficacy and safety of various perioperative antiplatelet regimens in patients who underwent CEA from the Vascular Quality Initiative.\n\nMETHODS: We identified and retrospectively reviewed all patients who underwent CEA from the Vascular Quality Initiative from January 2003 to September 2024. We stratified patients according to their preoperative antiplatelet regimen: no-antiplatelet, ASA-only, clopidogrel-only, DAPT (ASA/clopidogrel), and alternative-DAPT (ASA/alternative P2Y12 inhibitors). We calculated propensity scores for each treatment regimen and assessed the rates of in-hospital stroke/death and bleeding complications using inverse probability of treatment-weighted log binomial regression, with ASA-only as the reference group and adjustment for intraoperative protamine use and drain placement. We also assessed the outcomes stratified by preoperative symptom status.\n\nRESULTS: Of 195,619 patients who underwent CEA, 53% received ASA-only, 6% clopidogrel-only, 30% DAPT, and 1% alternative-DAPT and 11% did not receive any antiplatelet. The corresponding unadjusted rates of in-hospital stroke/death were 1.3%, 1.7%, 1.2%, 1.2%, and 1.6%, respectively. After adjustment, the analysis revealed that compared with ASA-only, the rates of in-hospital stroke/death were lower with clopidogrel-only (relative risk [RR], 0.81; 95% confidence interval [CI], 0.67-0.97) and DAPT (RR, 0.79; 95% CI, 0.72-0.87). In symptomatic patients (26% of the cohort), the rates of in-hospital stroke/death tended to be lower with DAPT (RR, 0.88; 95% CI, 0.76-1.00). In asymptomatic patients, the rates of in-hospital stroke/death were lower with clopidogrel-only (RR, 0.69; 95% CI, 0.52-0.90) and DAPT (RR, 0.73; 95% CI, 0.64-0.83). The rates of bleeding complications were higher with DAPT (RR, 1.49; 95% CI, 1.35-1.66) and tended to be higher with clopidogrel-only (RR, 1.22; 95% CI, 1.00-1.48), but the rates were similar across the other regimens.\n\nCONCLUSIONS: Compared with ASA monotherapy, clopidogrel monotherapy and DAPT were associated with lower rates of in-hospital stroke/death after CEA, which was driven by the lower rates of stroke, although with higher rates of bleeding complications, particularly with DAPT. These findings highlight clopidogrel monotherapy as a potential alternative to DAPT for patients undergoing CEA, with similar efficacy and more acceptable bleeding risk. Analyses in patients on alternative P2Y12 inhibitors were limited by the sample size. However, analyses in a larger cohort will be valuable in the future. Overall, our findings emphasize the potential role of clopidogrel monotherapy in stroke prevention among patients undergoing CEA and highlight the importance of individualized risk assessment.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "neurology"
       ],
       "has_full_text": false,
       "full_text_url": null,
@@ -359708,83 +359761,6 @@
       ],
       "topics": [
         "imaging"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:43123281",
-      "pmid": "43123281",
-      "doi": "10.1007/s42000-026-00843-7",
-      "title": "Diabetes mellitus: from challenges to opportunities.",
-      "authors": [
-        "Polyzos SA",
-        "Stratakis CA"
-      ],
-      "journal": "Hormones (Athens, Greece)",
-      "date": "2026-12-02",
-      "year": 2026,
-      "abstract": "",
-      "publication_types": [
-        "Editorial"
-      ],
-      "topics": [
-        "endocrine",
-        "gastro-hepatology"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:43123279",
-      "pmid": "43123279",
-      "doi": "10.1007/s12519-026-01119-1",
-      "title": "Expert consensus on the use of sirolimus in the treatment of kaposiform hemangioendothelioma.",
-      "authors": [
-        "Zhang ZX",
-        "Zhou JY",
-        "Qiu T",
-        "Lan YR",
-        "Yang M",
-        "Huo R",
-        "Chen SY",
-        "Qiu L",
-        "Xia CC",
-        "Xu XW",
-        "He X",
-        "Li J",
-        "Ma YY",
-        "Yao W",
-        "Wang ZP",
-        "Dong CX",
-        "Qin ZP",
-        "Tai MZ",
-        "Guo L",
-        "Gu S",
-        "Li L",
-        "Zhang B",
-        "Hou F",
-        "Cai Y",
-        "Wang HJ",
-        "Wang JH",
-        "Li HB",
-        "Yuan XG",
-        "Jiang X",
-        "Zheng JW",
-        "Li K",
-        "Ji Y"
-      ],
-      "journal": "World journal of pediatrics : WJP",
-      "date": "2026-12-02",
-      "year": 2026,
-      "abstract": "BACKGROUND: Kaposiform hemangioendothelioma (KHE) is a rare vascular neoplasm characterized by locally aggressive growth and a propensity for coagulation abnormalities, which, in severe cases, may progress to life-threatening thrombocytopenia and coagulopathy. In the most recent consensus statement on KHE management, sirolimus has been designated as the first-line systemic therapy for unresectable disease. This agent supplants traditional regimens such as systemic corticosteroids and vincristine and substantially improves both survival and health-related quality of life.\n\nMETHODS: We convened a multidisciplinary panel of 32 senior experts with extensive experience in KHE care to promote a more evidence-based and standardized clinical use of sirolimus. Recommendations were developed through a systematic literature review and a Delphi consensus process, with a particular consideration of contemporary clinical practice in China and the applicability of the recommendations across different healthcare settings.\n\nRESULTS: The expert group developed unified recommendations covering the major aspects of sirolimus therapy for KHE. A systematic literature review identified 77 eligible studies, and 10 key clinical questions were evaluated through a two-round Delphi consensus process, with consensus achieved for all recommendations. The consensus recommended sirolimus as a first-line systemic therapy for symptomatic and/or complicated KHE, particularly for patients with Kasabach-Merritt phenomenon, unresectable lesions, functional impairment, refractory or recurrent disease, or lesions requiring extensive surgery. Key recommendations included age- and body surface area-adjusted initial dosing, therapeutic drug monitoring with phenotype-based target trough concentrations, individualized treatment duration, gradual tapering after sustained disease control, and structured follow-up during and after therapy. The consensus also provided practical guidance on pretreatment assessment, infection prevention, vaccination considerations, perioperative management, drug interactions, and the recognition, grading, and management of sirolimus-associated adverse events.\n\nCONCLUSIONS: This expert opinion is a multidisciplinary consensus intended to provide comprehensive, continuum-of-care guidance for patients receiving sirolimus for KHE, with the ultimate goal of optimizing therapeutic outcomes and improving long-term quality of life.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "guidelines"
       ],
       "has_full_text": false,
       "full_text_url": null,
