@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T20:43:49.822163+00:00",
+  "generated_at": "2026-12-28T02:12:42.276852+00:00",
   "articles": [
     {
       "id": "pmid:43242607",
@@ -5086,6 +5086,28 @@
         "endocrine",
         "neurology",
         "prevention"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43243639",
+      "pmid": "43243639",
+      "doi": "10.1097/MEG.0000000000003306",
+      "title": "Does the absence of excess procedural complications establish the safety of gastrostomy in compensated cirrhosis?",
+      "authors": [
+        "Ekici R"
+      ],
+      "journal": "European journal of gastroenterology & hepatology",
+      "date": "2027-02-01",
+      "year": 2027,
+      "abstract": "",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "gastro-hepatology"
       ],
       "has_full_text": false,
       "full_text_url": null,
@@ -32073,6 +32095,296 @@
       "source": "PubMed"
     },
     {
+      "id": "pmid:43243598",
+      "pmid": "43243598",
+      "doi": "10.1515/cclm-2026-1413",
+      "title": "A rule-out prediction model for suspected deep vein thrombosis using cell population data: a development study.",
+      "authors": [
+        "Appelboom Y",
+        "Schoenmakers T",
+        "Vossen A",
+        "van Hooft L",
+        "Claessen R",
+        "Jansen T",
+        "Buijs J",
+        "Mostard GJM",
+        "Leers MPG",
+        "van Twist DJL"
+      ],
+      "journal": "Clinical chemistry and laboratory medicine",
+      "date": "2026-12-28",
+      "year": 2026,
+      "abstract": "OBJECTIVES: Deep vein thrombosis (DVT) requires prompt diagnosis to prevent serious complications. Although primary-care triage using the Wells score and D-dimer limits unnecessary referrals, only 25 % of patients referred for venous ultrasonography (VU) are diagnosed with DVT. We investigated whether cell population data (CPD) could serve as a rapid, inexpensive test to rule out DVT and further reduce VU use.\n\nMETHODS: In this single-center retrospective exploratory study, we included patients with suspected DVT who had undergone primary-care triage using the modified Wells score in combination with D-dimer testing, and were subsequently referred for VU. DVT status was determined by VU. Following selection from 223 CPD parameters, LASSO logistic regression incorporating CPD, D-dimer, age, and sex, was used to develop a rule-out model. Internal validation used nested bootstrapping.\n\nRESULTS: 843 patients were included: 205 with DVT (24.3 %) and 638 without thrombosis (75.7 %). The best-fitting model (Yamada score) demonstrated an optimism-corrected AUC of 0.84 with good calibration, particularly in the low-probability range. At a sensitivity threshold of 98.0 %, specificity was 29.3 %, PPV 30.8 %, and NPV 97.9 %. At this threshold, 4 patients with DVT (1.9 % of DVT cases) were classified as low probability. The Yamada score could potentially reduce the need for VU by 22.6 % in this preselected cohort of patients following primary-care triage.\n\nCONCLUSIONS: In this exploratory study, the Yamada score showed promising discriminative performance and calibration, with potential to further reduce VU use in patients referred with suspected DVT. Future studies should focus on external validation and evaluation in unselected primary care populations.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "hematology",
+        "research-methods"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43242557",
+      "pmid": "43242557",
+      "doi": "10.1002/cssc.71327",
+      "title": "Efficient Base-Free Oxidation of HMF to FDCA Using MOF-Derived Ruthenium-Anchored MnOx Catalysts.",
+      "authors": [
+        "Li S",
+        "Shen T",
+        "Leng S",
+        "Chen J",
+        "Wu D",
+        "Huang Y",
+        "Xu C"
+      ],
+      "journal": "ChemSusChem",
+      "date": "2026-12-28",
+      "year": 2026,
+      "abstract": "2,5-Furandicarboxylic acid (FDCA) is a key bio-based platform molecule that serves as a precursor to polyethylene furandicarboxylate (PEF), a bioplastic with superior properties to PET (polyethylene terephthalate). However, the synthesis of FDCA via 5-hydroxymethylfurfural (HMF) oxidation suffers from the use of base additives and subsequent costly separation problems. In this study, we report the development of a RuMnOx catalyst derived from a Mn-based MOF structure for the selective and base-free oxidation of HMF to FDCA. The catalyst was synthesized by incorporating Ru species into the Mn-MOF, followed by thermal treatment to generate MnOx frameworks with dispersed RuOx on the surface. The resulting RuMnOx catalyst exhibited high activity for HMF oxidation under base-free conditions, eliminating the need for alkaline additives and potentially simplifying downstream FDCA separation. The RuMnOx catalyst achieved an 84% FDCA yield within 6 h at 150 °C and 97% FDCA yield after 24 h at 120 °C without the need for base additives, demonstrating the potential of MOF-assisted strategies for designing robust and sustainable oxidation catalysts.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "imaging"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43242544",
+      "pmid": "43242544",
+      "doi": "10.1002/cssc.71343",
+      "title": "Polyoxometalates-Assisted Mechanochemical Treatment on Polyester Wastes for Monomer Recovery Under Ambient Conditions.",
+      "authors": [
+        "Zhao J",
+        "Pang L",
+        "Zhao Y",
+        "He YY",
+        "Wang QX",
+        "Gu R",
+        "Yao RQ",
+        "Huang X",
+        "Han GF",
+        "Lang XY",
+        "Jiang Q"
+      ],
+      "journal": "ChemSusChem",
+      "date": "2026-12-28",
+      "year": 2026,
+      "abstract": "The depolymerization of polyester plastics into monomers under ambient conditions remains challenging due to their high crystallinity as well as strong intra- and intermolecular interactions. To solve this problem, we report a mechanochemical strategy to preactivate polyethylene terephthalate (PET) using phosphotungstic acid (PW12). During ball-milling, the Brønsted acidity of PW12 effectively activates the ester groups in PET, while the polyoxoanions become anchored within the polymer matrix, destabilizing its crystalline domains. The treated PET undergoes rapid and complete hydrolysis in 0.1 M NaOH at 23 °C and 1 bar. After acidification, the terephthalic acid (TPA) is obtained in a yield of 99.9%. Notably, only 2.9 h of PW12-assisted pretreatment is required to reach a 50% TPA yield, obviously outperforming the conventional H2SO4 medium, which requires 7.7 h. Moreover, PW12 is a green solid acid that can be readily recovered and reused in our approach. After five cycles, 98.1% of the TPA yield is retained. This work offers a preactivation strategy on polyester recycling under ambient conditions, with the activation efficiency depending on the polymer structure.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "imaging"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43237414",
+      "pmid": "43237414",
+      "doi": "10.1063/5.0366423",
+      "title": "Vacuum-field squeezing by molecules in optical cavities: An exact bound and linear-response theory.",
+      "authors": [
+        "Brorsen KR"
+      ],
+      "journal": "The Journal of chemical physics",
+      "date": "2026-12-28",
+      "year": 2026,
+      "abstract": "The ground state of a molecule coupled to an optical cavity contains virtual photons, and squeezing of the photonic field has been found in exactly solvable models, perturbation theory, and numerical calculations. Here, two exact sum rules for the field quadratures show that, within the dipole approximation, the vector-potential fluctuations of a linearly polarized mode never exceed their vacuum value in the ground state of any molecule at any coupling strength. Consequently, the field is squeezed whenever the mode couples to a dipole-allowed transition from a nondegenerate ground state, and the cavity-induced ground-state energy shift cannot increase with the cavity frequency at a fixed coupling vector, which is an exact constraint on approximate methods. Moreover, the incoherent photon statistics, which exclude the coherent part of the field, are never sub-Poissonian. At weak coupling, an exact resolvent expression reduces the squeezing and the ratio of the anomalous to the normal photon moment to linear-response properties of the isolated molecule, with the ratio set by a mean excitation energy. Time-dependent density functional theory with CAM-B3LYP and PBE0 reproduces exact and QED coupled-cluster references for both quantities to within 5% at 45 benchmark points. A survey of 29 molecules gives mean excitation energies of 9.5-21 eV at a cavity frequency of 2 eV and shows that the most polarizable molecules squeeze the field the most.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "research-methods"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43229498",
+      "pmid": "43229498",
+      "doi": "10.1002/cmdc.70593",
+      "title": "Design, Synthesis, and Biological Evaluation of New O-Prenylated Caffeic Acid Amides as Selective Agents Against Trypanosoma cruzi Amastigotes.",
+      "authors": [
+        "de Oliveira Pires L",
+        "Janela J",
+        "Velez ASMM",
+        "da Rocha Teixeira F",
+        "Decote-Ricardo D",
+        "de Lima MEF",
+        "Castro RN",
+        "Roleira FMF",
+        "da Silva EJT"
+      ],
+      "journal": "ChemMedChem",
+      "date": "2026-12-28",
+      "year": 2026,
+      "abstract": "Chagas disease arises as an emergent parasitosis caused by the infection with Trypanosoma cruzi, with only two drugs available for its treatment. Cinnamic acid derivatives, such as esters and amides, are naturally occurring compounds from plant's metabolism. Their phenylpropanoid scaffold is privileged due to its structural simplicity and broad-spectrum biological properties, such as antiproliferative, antimicrobial, anti-inflammatory, antiparasitic, and antioxidant. In this context, they can be considered promising compounds in search for new drugs for Chagas disease. Among them, caffeic acid and their esters and amides are often highlighted as the most attractive due to its assorted biological profile. O-prenylation is described as a structural modification that benefits the crossing of cell membranes, which seems appropriate when designing compounds to target single-celled protozoa. With this in mind, it was designed and synthesized caffeic acid amides and their respective new 4-O-prenylated analogs and tested their activity on amastigotes of T. cruzi, and their selectivity using host cells. N-alkylamides were more active against amastigotes in comparison to aromatic amides and displayed no toxicity against host cells. Compound 4-O-prenyl-N-pentylcaffeic acid amide presented the best IC50 (7.54 ± 1.71 µM) highlighting the importance of O-prenylation on the catechol moiety for both toxicity and selectivity against T. cruzi.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "infectious"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43197630",
+      "pmid": "43197630",
+      "doi": "10.1002/cssc.71303",
+      "title": "Joule Heating Technology for Hydrogen Evolution Catalysis: Ultrafast Synthesis, Structural Engineering, and Future Perspectives.",
+      "authors": [
+        "Shi Y",
+        "Ma C",
+        "Liang Y",
+        "Wang Y",
+        "Yuan S",
+        "Zheng C"
+      ],
+      "journal": "ChemSusChem",
+      "date": "2026-12-28",
+      "year": 2026,
+      "abstract": "The development of efficient hydrogen evolution reaction (HER) catalysts calls for synthesis strategies that reconcile structural control with rapid and resource-efficient processing. Joule heating offers a promising approach through ultrafast heating and quenching, enabling the formation of catalytic structures that are difficult to obtain using conventional thermal treatments. This review summarizes recent progress in Joule-heating-assisted HER catalyst synthesis, highlighting the relationships among thermal processing, structural evolution, and catalytic performance. The fundamental principles, historical development, and distinctive advantages of Joule heating are first outlined. Its applications are then examined across representative catalyst families, including alloys, carbides/nitrides, phosphides, oxides/chalcogenides, high-entropy materials, and single-atom catalysts. Building on these examples, the mechanisms underlying enhanced HER performance are discussed, emphasizing how rapid nucleation, metastable-phase stabilization, and defect regulation influence active-site structures and reaction energetics. The contribution of conductive substrates to interfacial coupling and charge transfer is also highlighted. Finally, challenges and future opportunities are considered in mechanistic characterization, intelligent process optimization, and scalable manufacturing, together with the need to evaluate product yield and overall energy consumption. This review provides guidance for advancing Joule heating toward controlled and sustainable fabrication of high-performance HER catalysts.",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "topics": [
+        "critical-care"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43168102",
+      "pmid": "43168102",
+      "doi": "10.1002/cssc.71278",
+      "title": "Enzymatic Hydrolysis of High-Crystallinity Polyethylene Terephthalate by Solvent-Precipitation.",
+      "authors": [
+        "Zhao Z",
+        "Blázquez-Sánchez P",
+        "Griebel J",
+        "Das A",
+        "Paul T",
+        "Frank R",
+        "Keller MB",
+        "Belder D",
+        "Enke D",
+        "Zimmermann W",
+        "Matysik J",
+        "Westh P",
+        "Sonnendecker C"
+      ],
+      "journal": "ChemSusChem",
+      "date": "2026-12-28",
+      "year": 2026,
+      "abstract": "The biocatalytic degradation of synthetic polyesters such as polyethylene terephthalate (PET) has attracted increasing attention as a strategy for plastic waste recycling. While polyester hydrolases can efficiently hydrolyze amorphous fractions of PET, the crystalline parts of the polymer are less susceptible to enzymatic attack. Plastic waste streams such as PET bottles and textile fibers typically exhibit a high degree of crystallinity and therefore cannot be directly deconstructed by enzymes. In this study, we investigated a dissolution and precipitation process to convert high-crystallinity biaxially oriented PET to a porous material suitable for enzymatic hydrolysis. The precipitation of PET dissolved in hexafluoroisopropanol with different antisolvents resulted in the formation of materials with low crystallinity, a substantially increased surface area, and a high susceptibility to enzymatic degradation. Precipitates obtained with isopropanol as antisolvent showed a specific surface area of 43 m2g-1 and reached near-complete apparent PET conversion, estimated from soluble aromatic products, within 30 min with 11.4 mg PHL7 gPET -1 (222 μgPHL7 mL-1). Combined kinetic and adsorption analyses support the use of this substrate for studying enzyme accessibility and interfacial hydrolysis.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "imaging"
+      ],
+      "has_full_text": true,
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13856323/",
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:42971500",
+      "pmid": "42971500",
+      "doi": "10.1016/j.canlet.2026.218933",
+      "title": "Immune checkpoint inhibitor therapy in COPD-concomitant lung cancer: A review of efficacy outcomes and mechanistic insights.",
+      "authors": [
+        "Long Y",
+        "Liu Y",
+        "Miao K",
+        "Xiao D",
+        "Chen Y",
+        "Chen L",
+        "Tao Y"
+      ],
+      "journal": "Cancer letters",
+      "date": "2026-12-28",
+      "year": 2026,
+      "abstract": "The coexistence of chronic obstructive pulmonary disease (COPD) and lung cancer (LC) presents a complex clinical scenario with distinct pathological interactions. Beyond shared epidemiological and genetic risk factors, COPD reshapes the pulmonary immune microenvironment through reprogrammed immune-cell compartments, aberrant programmed cell death, and epithelial-mesenchymal transition (EMT), fostering an immunologically \"hot\" but pathologically permissive milieu that simultaneously drives carcinogenesis and influences treatment responsiveness. Recent evidence suggests that COPD may confer an altered immunological microenvironment that paradoxically enhances responsiveness to immune checkpoint inhibitors (ICIs) in patients with LC. This review mainly synthesizes clinical evidence on the efficacy of ICI, currently the most widely used immunotherapy, in LC patients concomitant with COPD and elucidates potential immunological and molecular mechanisms underlying observed clinical benefits, including heightened programmed cell death protein ligand 1 (PD-L1) expression, elevated tumor mutational burden, increased human leukocyte antigen I (HLA-I) expression, enriched tissue-resident memory T cells and mucosal-associated invariant T cells, and a macrophage polarization shift toward a pro-inflammatory phenotype, with benefits appearing largely attributable to patients with mild-to-moderate airflow obstruction. The safety profile of ICIs in this population-exacerbation risk, eosinophilic airway disease, checkpoint inhibitor pneumonitis (CIP), and autoimmune thyroiditis-is appraised, alongside emerging strategies such as lymphocyte-activation gene 3 (LAG-3), T-cell immunoglobulin and mucin-domain containing-3 (TIM-3), and T cell immunoreceptor with Ig and ITIM domains (TIGIT) blockade and the immunomodulatory potential of COPD medications (inhaled corticosteroids and long-acting β-agonists). Current evidence remains limited by small retrospective cohorts and heterogeneous stratification. Large-scale prospective studies are warranted. This review aims to clarify the prognostic value of concomitant COPD and guide precision therapeutic strategies for this growing comorbid population.",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "topics": [
+        "respiratory"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43243649",
+      "pmid": "43243649",
+      "doi": "10.1111/dme.70565",
+      "title": "Development of a self-report tool to assess diabetes-related worries, fears and burdens in women with gestational diabetes mellitus: The GDM-21-A mixed-methods developmental study.",
+      "authors": [
+        "Jakobi A",
+        "Weschenfelder F",
+        "Lindemann Y",
+        "Zeise N",
+        "Schmitt A",
+        "Müller N"
+      ],
+      "journal": "Diabetic medicine : a journal of the British Diabetic Association",
+      "date": "2026-12-27",
+      "year": 2026,
+      "abstract": "AIMS: To develop a self-report measurement tool for assessing diabetes-related worries, fears and burdens of women with gestational diabetes mellitus (GDM).\n\nMETHODS: A mixed-methods study was conducted in Germany. The conceptualisation of the questionnaire items was based on qualitative interviews with nine women with GDM, expert consensus discussions and a literature search of potentially relevant scales to extract suitable items for adaption. The draft questionnaire consisting of 27 items and a 5-point Likert-type frequency response scale was then piloted with a sample of 125 women with GDM to evaluate item and scale properties and derive the final scale.\n\nRESULTS: Analysis of the interview transcripts identified key themes related to women's experiences of GDM, informing the development of corresponding questionnaire items. The draft questionnaire items showed generally good item properties and comprehensibility; only 6 items were excluded for suboptimal characteristics. The final scale consisting of 21 items showed high internal consistency (Cronbach's α = 0.93). Themes reflected by the questionnaire were considered as highly relevant by most participants.\n\nCONCLUSIONS: A new standardised self-report tool for assessing worries, fears and burdens of women with GDM was developed: the GDM-21. Participating women with GDM rated the questions as highly relevant and directly reflecting their personal concerns and burdens. The derived scale can support research as well as clinical practice in this important field. A comprehensive validation and norming study will subsequently be conducted in a separate, larger sample.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "endocrine"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43243648",
+      "pmid": "43243648",
+      "doi": "10.1111/dme.70558",
+      "title": "Type 1 diabetes in Irish Traveller children: The impact of parents' education and socio-economic challenges on technology use and outcomes.",
+      "authors": [
+        "Burke CB",
+        "Foran J",
+        "Pebredo M",
+        "Doherty D",
+        "Somers E",
+        "Hayes E",
+        "O'Connell SM"
+      ],
+      "journal": "Diabetic medicine : a journal of the British Diabetic Association",
+      "date": "2026-12-27",
+      "year": 2026,
+      "abstract": "BACKGROUND: Irish Travellers represent 0.7% of the Irish population. They are at risk of socio-economic and educational disadvantage with high rates of illiteracy and innumeracy. Ireland has a high rate of childhood Type 1 Diabetes. Current management involves intensive insulin therapy relying on skills such as carbohydrate counting.\n\nAIMS: To compare outcomes between the Traveller and settled populations attending our diabetes service.\n\nMETHODS: Case-control 3:1 in the dataset (1072 clinics) was based on current age, date of diagnosis and sex. Data were retrieved from the centre's electronic database over 15 years. Patients known to medical social work (MSW) were rated on a scale from 1 to 5 in terms of input required. Twelve patients were identified from the Travelling Community. Cases were matched on a 3:1 case-control ratio. Encounters with a recorded HbA1c were included for quantitative analysis (969 clinics).\n\nRESULTS: There were no significant differences in date of diagnosis, current age or sex. Patients from a Traveller background had an expected HbA1c 6 mmol/mol (0.6%) higher (p < 0.001), lower rates of insulin pump therapy 8.3% vs. 74.3% (p < 0.01), lower continuous glucose monitoring usage 25% vs. 97.1% (p < 0.01) and lower attendance rates 89.0% vs. 93.5% (p = 0.02). High MSW scores were seen in 75% compared to 20% of controls (p = 0.02). Issues requiring input related to housing, social welfare entitlements, addiction within the family, compliance, low level of education/literacy, behaviour management and poor attendance.\n\nCONCLUSIONS: Compared to age-matched peers with diabetes, children and adolescents from Traveller Populations have more socio-economic challenges, lower use of diabetes technologies and poorer glycaemic control.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "endocrine"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
       "id": "pmid:43243599",
       "pmid": "43243599",
       "doi": "10.1113/JP292199",
@@ -40541,6 +40853,60 @@
       ],
       "topics": [
         "endocrine",
+        "infectious"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43242824",
+      "pmid": "43242824",
+      "doi": "10.1016/j.diagmicrobio.2026.117857",
+      "title": "Clinical significance of Mobiluncus in gynecological infections: first report of its isolation from a Bartholin gland abscess.",
+      "authors": [
+        "Beltrán-Rosel A",
+        "Ligero-López J",
+        "López-Alonso B",
+        "Marta B",
+        "Larumbe N",
+        "Lozano Langarita E",
+        "Sanz Martínez MI",
+        "Goñi P"
+      ],
+      "journal": "Diagnostic microbiology and infectious disease",
+      "date": "2026-12-24",
+      "year": 2026,
+      "abstract": "Mobiluncus species are anaerobic bacteria mainly associated with bacterial vaginosis. We report the case of a 47-year-old woman with recurrent bartholinitis and isolation of Mobiluncus sp. from a Bartholin gland abscess. Due to clinical deterioration, surgical drainage and marsupialization were performed. Culture yielded pure growth after five days of anaerobic incubation. The isolate was identified by MALDI-TOF MS and further characterized by 16S rRNA gene sequencing, although its precise taxonomic assignment could not be conclusively determined. Antimicrobial susceptibility testing revealed low MIC values for β-lactams and clindamycin and a markedly elevated MIC for metronidazole (>256 µg/mL). To our knowledge, this is the first reported isolation of Mobiluncus from a Bartholin gland abscess, suggesting its potential involvement in this type of infection.",
+      "publication_types": [
+        "Case Reports",
+        "Journal Article"
+      ],
+      "topics": [
+        "infectious"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43242823",
+      "pmid": "43242823",
+      "doi": "10.1016/j.diagmicrobio.2026.117856",
+      "title": "Oral azithromycin and rifampicin for chronic suppression of a recurrent prosthetic joint infection: A case report.",
+      "authors": [
+        "Wu MH",
+        "Deans GD"
+      ],
+      "journal": "Diagnostic microbiology and infectious disease",
+      "date": "2026-12-24",
+      "year": 2026,
+      "abstract": "Recurrent prosthetic joint infection may occur despite multiple surgical procedures including two-stage exchange arthroplasty and multiple courses of prolonged antibiotics. We report a rare case of a patient successfully managed for four years on suppressive therapy with azithromycin and rifampicin for a complex recurrent prosthetic joint infection involving Staphylococcus aureus and Staphylococcus epidermidis.",
+      "publication_types": [
+        "Case Reports",
+        "Journal Article"
+      ],
+      "topics": [
         "infectious"
       ],
       "has_full_text": false,
@@ -51711,7 +52077,7 @@
       "journal": "Annals of African medicine",
       "date": "2026-12-23",
       "year": 2026,
-      "abstract": "BACKGROUND: Diabetes mellitus (DM) is a chronic metabolic disorder characterized by persistent hyperglycemia resulting from impaired insulin secretion, insulin action, or both. Emerging evidence suggests that disturbances in calcium and Vitamin D metabolism may contribute to impaired glucose homeostasis and the development of diabetes. However, data regarding these biochemical parameters in newly diagnosed diabetic patients remain limited.\n\nAIM: The aim of the study was to compare serum calcium and Vitamin D levels in newly diagnosed DM patients and healthy controls.\n\nMATERIALS AND METHODS: This hospital-based case-control study was conducted in the Department of General Medicine, Dr. D. Y. Patil Medical College, Hospital and Research Centre, Pune, between July 2014 and September 2016. Fifty newly diagnosed DM patients and 50 age- and sex-matched healthy controls were enrolled. Demographic, clinical, and laboratory data were collected. Serum calcium and Vitamin D levels were measured using standard laboratory methods. Statistical analysis was performed with P < 0.05 considered statistically significant.\n\nRESULTS: The mean serum calcium levels were significantly lower in diabetic patients than in controls (8.63 ± 0.65 vs. 8.87 ± 0.56 mg/dL; P = 0.042). The mean serum Vitamin D levels were also markedly reduced in cases compared with controls (10.47 ± 4.09 vs. 26.42 ± 4.73 ng/mL; P < 0.001). Age-wise analysis demonstrated significantly lower serum calcium levels among diabetic patients aged 40-60 years (P = 0.029), whereas no significant difference was observed in participants younger than 40 years. Gender-wise differences were not statistically significant.\n\nCONCLUSION: Newly diagnosed DM patients exhibited significantly lower serum calcium and Vitamin D levels than healthy controls, suggesting a possible association between altered mineral metabolism and DM.",
+      "abstract": "BACKGROUND: Diabetes mellitus (DM) is a chronic metabolic disorder characterized by persistent hyperglycemia resulting from impaired insulin secretion, insulin action, or both. Emerging evidence suggests that disturbances in calcium and Vitamin D metabolism may contribute to impaired glucose homeostasis and the development of diabetes. However, data regarding these biochemical parameters in newly diagnosed diabetic patients remain limited.\n\nAIM: The aim of the study was to compare serum calcium and Vitamin D levels in newly diagnosed DM patients and healthy controls.\n\nMATERIALS AND METHODS: This hospital-based case-control study was conducted in the Department of General Medicine, Dr. D. Y. Patil Medical College, Hospital and Research Centre, Pune, between July 2014 and September 2016. Fifty newly diagnosed DM patients and 50 age- and sex-matched healthy controls were enrolled. Demographic, clinical, and laboratory data were collected. Serum calcium and Vitamin D levels were measured using standard laboratory methods. Statistical analysis was performed with P < 0.05 considered statistically significant.\n\nRESULTS: The mean serum calcium levels were significantly lower in diabetic patients than in controls (8.63 ± 0.65 vs. 8.87 ± 0.56 mg/dL; P = 0.042). The mean serum Vitamin D levels were also markedly reduced in cases compared with controls (10.47 ± 4.09 vs. 26.42 ± 4.73 ng/mL; P < 0.001). Age-wise analysis demonstrated significantly lower serum calcium levels among diabetic patients aged 40-60 years ( P = 0.029), whereas no significant difference was observed in participants younger than 40 years. Gender-wise differences were not statistically significant.\n\nCONCLUSION: Newly diagnosed DM patients exhibited significantly lower serum calcium and Vitamin D levels than healthy controls, suggesting a possible association between altered mineral metabolism and DM.",
       "publication_types": [
         "Journal Article"
       ],
@@ -68117,6 +68483,33 @@
       ],
       "topics": [
         "coronary"
+      ],
+      "has_full_text": false,
+      "full_text_url": null,
+      "source": "PubMed"
+    },
+    {
+      "id": "pmid:43242981",
+      "pmid": "43242981",
+      "doi": "10.1016/j.phymed.2026.159075",
+      "title": "Role of transferrin receptor 1 in chronic intermittent hypoxia-induced vascular endothelial injury and the targeted inhibitory effect of rosmarinic acid.",
+      "authors": [
+        "Song JX",
+        "Han HY",
+        "Qian-Li",
+        "Sun MF",
+        "Zhao YS",
+        "Ji ES"
+      ],
+      "journal": "Phytomedicine : international journal of phytotherapy and phytopharmacology",
+      "date": "2026-12-22",
+      "year": 2026,
+      "abstract": "BACKGROUND: Obstructive sleep apnea (OSA) is recognized as an independent risk factor for a range of cardiovascular diseases, including hypertension. The precise mechanisms through which chronic intermittent hypoxia (CIH) induces vascular damage remain incompletely elucidated, with iron metabolism potentially playing a pivotal role in this process.\n\nPURPOSE: This study seeks to elucidate the role of transferrin receptor protein 1 (TfR1) in CIH-induced vascular damage and to investigate the mechanism by which Rosmarinic acid (RA) modulates TfR1 to confer vascular protection.\n\nSTUDY DESIGN: This study integrates in vivo pharmacological evaluation, in vitro cell experiments, identification of molecular targets, and gene knockout validation for mechanistic validation.\n\nMETHODS: A CIH mouse model and an intermittent hypoxia (IH) cell model using MACEs cell were developed. Initially, the involvement of TfR1 in CIH-induced vascular damage was assessed through transcriptomic analysis, GEO data analysis, and experimental validation. Subsequently, the function of the TfR1 gene was further confirmed by inhibiting its expression at both cellular and animal levels. The regulatory influence of RA on TfR1 was then explored through molecular docking, molecular dynamics simulation, and surface plasmon resonance technology. Alterations in the target were examined through in vitro and in vivo experiments employing Western blott (WB) and polymerase chain reaction (PCR).\n\nRESULTS: Through GEO analysis, transcriptomics, and experimental validation, it was demonstrated that the upregulation of TfR1 mediates vascular damage induced by CIH. The knockout of TfR1 was shown to ameliorate vascular endothelial cell damage caused by CIH at both cellular and animal levels. Furthermore, molecular docking, molecular dynamics simulations, and surface plasmon resonance assays confirmed that RA could effectively bind to TfR1. RA was found to inhibit the expression of TfR1, thereby reducing iron deposition and oxidative stress damage associated with CIH, ultimately mitigating vascular damage.\n\nCONCLUSION: RA specifically inhibits TfR1 expression, which in turn alleviates iron deposition and oxidative stress in the vascular endothelium caused by CIH, thereby reducing both vascular endothelial damage and mitochondrial impairment.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "prevention"
       ],
       "has_full_text": false,
       "full_text_url": null,
@@ -359316,454 +359709,6 @@
       ],
       "has_full_text": true,
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13830331/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:43123357",
-      "pmid": "43123357",
-      "doi": "10.1007/s00415-026-14285-z",
-      "title": "Suicidality and self-injury in neurological vs. non-neurological high-acuity medical event survivors.",
-      "authors": [
-        "Thorman IB",
-        "Feldstein E",
-        "Hassan M",
-        "Malhotra A",
-        "Albert SG",
-        "Sacknovitz A",
-        "Cozzi FM",
-        "Sayla ZK",
-        "Schubert MC",
-        "Mammadli G",
-        "Wong CG",
-        "Ramani V",
-        "Tayeb HO",
-        "Mayer SA",
-        "Ferrando SJ",
-        "Milligan TA",
-        "Gandhi CD",
-        "Al-Mufti F"
-      ],
-      "journal": "Journal of neurology",
-      "date": "2026-12-02",
-      "year": 2026,
-      "abstract": "BACKGROUND: Survivors of high-acuity medical emergencies, such as stroke or cardiac arrest, often live with physical disability. Depression, self-harm, and suicidality are common among this population, but risk stratification and intervention remain disjointed and unclear.\n\nMETHODS: This study included patients from the TriNetX Research Network (~ 160 million patients) of all ages who survived life-threatening events for more than 30 days post-event. Patients with prior mental health diagnoses, cerebrovascular disease, or cognitive impairment were excluded. Life-threatening events were stratified by organ system and need for intubation. The outcome was a composite outcome of suicidality and non-suicidal self-injury and ideation (NSSI).\n\nRESULTS: Among 9,114,464 survivors (92% in the United States), the overall prevalence of suicidality/NSSI was 0.98%. The outcome was significantly more common after cerebrovascular and neurological events (1.35%) than after non-cerebrovascular/neurological events (P<.0001). Ventilated patients had significantly higher risk than non-ventilated patients across both neurological (1.61% vs 1.32%; P<.0001) and non-neurological events. Intervening depression diagnosed after an event and prior to, or in the absence of, suicidality/NSSI, was exquisitely sensitive for future suicidality/NSSI (99.9%). However, 26.9% of cases (n = 24,121) progressing to suicidality/NSSI were diagnosed with intervening depression, and those with neurological events were more likely to progress from depression than those with other event types (4.7 vs 2.7%; P<.0001).\n\nCONCLUSION: In this United States-based cohort, suicidality and NSSI were more prevalent following cerebrovascular/neurological events and more severe (ventilated) clinical presentations. Cerebrovascular and neurological survivors were nearly twice as likely to progress from intervening depression to suicidality/NSSI.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "neurology"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13830382/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:43123356",
-      "pmid": "43123356",
-      "doi": "10.1007/s00431-026-07685-w",
-      "title": "Communicating sexual and reproductive health information to adolescents with heart disease: a qualitative interview study of what, when and how.",
-      "authors": [
-        "Burström Å",
-        "Bay A",
-        "Vidarsdottir H",
-        "Berghammer M"
-      ],
-      "journal": "European journal of pediatrics",
-      "date": "2026-12-02",
-      "year": 2026,
-      "abstract": "UNLABELLED: Advances in medical care have significantly improved survival for adolescents with heart disease, resulting in a growing population reaching adulthood. Consequently, the focus of care has broadened to encompass overall health and well-being. Research indicates that adolescents often have limited knowledge about their heart condition and related health issues, including sexual and reproductive health (SRH). Thus, this study intended to explore opinions and needs regarding SRH and to identify adolescents' preferred modalities for receiving such information. Semi-structured interviews were conducted with 12 adolescents aged 15-18 years. Data were analyzed using qualitative content analysis according to Graneheim and Lundman. Only female adolescents participated in the study. SRH was considered an important topic, although adolescents' perceptions and information needs varied according to their developmental stages. The analysis generated three categories: Aspects of information capture adolescents' views on the content and timing; Managing concerns, which reflected how the adolescents experienced and addressed SRH-concerns; and Need for confidential settings, which highlighted the importance of a confidential environment.\n\nCONCLUSION: SRH is an important component of care for female adolescents with heart disease. Healthcare professionals are trusted sources of information and should proactively initiate discussions in a sensitive and developmentally appropriate manner. To meet these needs, healthcare professionals may require additional education and support to address SRH issues in clinical practice. Parents may also benefit from guidance on supporting SRH communication while fostering adolescents' autonomy. Together, these efforts may contribute to more person-centred, accessible, and individualized SRH care for adolescents with heart disease.\n\nWHAT IS KNOWN: • A growing number of young people with heart disease are reaching adulthood and reproductive age. • Adolescents with heart disease have limited knowledge about their condition and health-related issues, including SRH.\n\nWHAT IS NEW: • Identifies a need for proactive, sensitive, and developmentally appropriate SRH communication among female adolescents with heart disease. • Demonstrates that female adolescents with heart disease regard HCPs as trusted sources of SRH information and prefer HCPs to initiate these conversations.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "congenital"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13830354/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:43123355",
-      "pmid": "43123355",
-      "doi": "10.1007/s00415-026-14296-w",
-      "title": "Parkinson's disease following acquired brain injury: a systematic review and meta-analysis.",
-      "authors": [
-        "Thompson J",
-        "Johnson PK"
-      ],
-      "journal": "Journal of neurology",
-      "date": "2026-12-02",
-      "year": 2026,
-      "abstract": "BACKGROUND: Acquired brain injuries (ABIs) have increasingly been implicated in the development of Parkinson's disease (PD); however, existing evidence remains inconsistent and has largely focused on traumatic brain injury (TBI) in isolation. This systematic review and meta-analysis sought to comprehensively evaluate the association between multiple ABI types, including TBI, cerebrovascular brain injury (CVBI), immune-related brain injury (IrBI), and subsequent PD risk.\n\nMETHODS: A comprehensive literature search was conducted across public databases for studies published through July 2026. Eligible studies included observational designs evaluating PD following ABI. A total of 71 studies encompassing 12,043,699 participants, including 411,675 individuals with PD, met inclusion criteria. Random effects meta-analyses were conducted using pooled odds ratios (ORs) and 95% confidence intervals (CIs).\n\nRESULTS: All three major ABI categories were significantly associated with increased subsequent PD odds. TBI demonstrated the strongest overall association (OR: 1.57, 95% CI: 1.30-1.90), with significant associations across all five injury descriptors, including concussion, skull fracture, and cerebral contusion. CVBI was also significantly associated with PD (OR: 1.36, 95% CI: 1.23-1.51), particularly following transient ischemic attack and broader cerebrovascular disease. IrBI demonstrated a significant overall association (OR: 1.35, 95% CI: 1.16-1.58), with elevated odds following unspecified CNS infection and meningitis. Among less frequently studied ABIs, neoplastic, iatrogenic, and atherosclerotic brain injuries were significantly associated with PD (OR: 1.47, 95% CI: 1.36-1.60; OR: 6.75, 95% CI: 4.11-11.08; and OR: 1.53, 95% CI: 1.10-2.13, respectively), whereas hypoxic/anoxic brain injury was not.\n\nCONCLUSION: This meta-analysis provides comprehensive evidence that multiple forms of ABI are significantly associated with subsequent PD, suggesting a contribution to long-term neurodegenerative vulnerability through overlapping pathological mechanisms. These findings underscore the importance of ABI prevention, recognition of potential long-term neurological consequences, and further investigation of targeted surveillance and neuroprotective strategies to reduce the burden of PD.",
-      "publication_types": [
-        "Systematic Review",
-        "Journal Article",
-        "Meta-Analysis"
-      ],
-      "topics": [
-        "neurology",
-        "systematic-reviews"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:43123354",
-      "pmid": "43123354",
-      "doi": "10.1007/s00520-026-11473-5",
-      "title": "\"Living with limits\": a qualitative systematic review and thematic synthesis of patients' coping strategies for cancer-related fatigue.",
-      "authors": [
-        "Abdelaal AA",
-        "Salama BM",
-        "Khan K",
-        "Rasul KS",
-        "Wang MJ",
-        "Zhang R"
-      ],
-      "journal": "Supportive care in cancer : official journal of the Multinational Association of Supportive Care in Cancer",
-      "date": "2026-12-02",
-      "year": 2026,
-      "abstract": "OBJECTIVE: To conduct a qualitative systematic review and thematic synthesis regarding coping strategies for cancer-related fatigue (CRF) and develop a new conceptual model to guide supportive care and clinical interventions to improve fatigue management in cancer care.\n\nMETHODS: A systematic search was conducted across six English databases to search for qualitative or mixed-methods studies related to coping strategies of CRF between January 2015 and March 2026. The selected studies were reviewed independently and assessed using the JBI-QARI tool. Data were synthesized using Thomas and Harden's thematic synthesis, while reporting was guided by ENTREQ.\n\nRESULTS: Forty-one studies from fifteen different countries met the criteria and were included in the synthesis, and the thematic synthesis identified five analytical themes for coping with cancer fatigue: adaptive self-regulation, integrated multi-dimensional coping, agency and autonomy, relational support, and maintaining identity and normalcy. All these themes integrated together to develop a new conceptual model highlighting the interconnected nature of patients' coping processes for CRF.\n\nCONCLUSION: To our knowledge, this is the first systematic review exploring patients' coping strategies for CRF and developing a conceptual model across different cancer types and stages. Our findings reframe coping with cancer fatigue as an interconnected and multi-dimensional process whose primary goal is identity preservation; therefore, coping with cancer fatigue is viewed as a dynamic process of self-preservation, not simply symptom management, providing a practical framework for guiding patient-centered supportive care.",
-      "publication_types": [
-        "Journal Article",
-        "Systematic Review"
-      ],
-      "topics": [
-        "systematic-reviews"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:43123350",
-      "pmid": "43123350",
-      "doi": "10.1007/s00425-026-05241-2",
-      "title": "Spatiotemporal molecular and hormonal mechanisms underpinning Lepidium sativum seed germination responses to sub- and supra-optimal temperatures.",
-      "authors": [
-        "Voegele A",
-        "Steinbrecher T",
-        "Kleiber A",
-        "Khan S",
-        "Tarkowská D",
-        "Urbanová T",
-        "Turečková V",
-        "Strnad M",
-        "Leubner-Metzger G"
-      ],
-      "journal": "Planta",
-      "date": "2026-12-02",
-      "year": 2026,
-      "abstract": "Reduced germination speed of non-dormant seeds in response to chilling and heat is controlled by distinct spatiotemporal mechanisms and altered tissue sensitivities to plant hormones. The non-dormant seeds of the Brassicaceae Lepidium sativum possess a thin endosperm layer surrounding the embryo, which acts as a constraint to radicle protrusion. Prior to endosperm rupture and radicle protrusion, the micropylar endosperm (CAP) weakens, and the growth potential of the embryo radicle/hypocotyl axis (RAD) increases. Here, we combined population-based thermal-time threshold modelling and hormone treatment with CAP- and RAD-specific hormone and transcriptome analysis to study the effects of sub-optimal (colder, chilling) and supra-optimal (warmer, heat) ambient temperatures on the seed germination rates (speed). ABA did not affect the base temperature, but reduced the optimal and ceiling temperatures by ~ 10ºC. It thereby closed the permissive window for germination in the supra-optimal temperature range. Cluster analysis of temperature-specific differentially expressed genes (DEGs) revealed differences between CAP and RAD and between chilling and heat treatments. Hallmarks of these temperature responses included overrepresentation of heat-shock protein (HSP), late-embryogenesis abundant (LEA), cytoskeleton (actin, tubulin), aquaporin and hormone-related metabolism and signalling DEGs. ABA and bioactive GA contents were higher in the CAP compared to the RAD, and ABA accumulated during chilling and through thermoinhibition. ABI3, DELLA repressor and GASA protein genes were among the major DEGs in the CAP and RAD hormonal network. We propose that the hormonal CAP-RAD interaction network mediates distinct hormonal and molecular mechanisms by which cold and warm temperatures reduce the expression of cell-wall remodelling proteins required for CAP weakening and RAD growth.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "critical-care"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:43123343",
-      "pmid": "43123343",
-      "doi": "10.1007/s00296-026-06364-1",
-      "title": "High frequency of Sjögren disease according to the 1999 revised Japanese diagnostic criteria and modified 2016 ACR/EULAR classification criteria in anti-SS-A-positive systemic lupus erythematosus: a single-center retrospective study.",
-      "authors": [
-        "Matsumiya R",
-        "Iwata S",
-        "Shimomura Y",
-        "Nishikawa T",
-        "Ueno K",
-        "Sonoda T",
-        "Kato T",
-        "Iwanishi H",
-        "Matsumura T",
-        "Kojima F",
-        "Fujii T"
-      ],
-      "journal": "Rheumatology international",
-      "date": "2026-12-02",
-      "year": 2026,
-      "abstract": "To determine the frequency and clinical characteristics of Sjögren disease (SjD) associated with systemic lupus erythematosus (SLE-associated SjD; SLE-SjD) among comprehensively evaluated patients with anti-SS-A antibody-positive SLE. This single-center retrospective study reviewed 124 consecutive patients with SLE. Of 84 anti-SS-A antibody-positive patients, 48 had sufficient glandular and labial salivary gland biopsy data to assess overall SjD criteria fulfillment. The primary outcome was the frequency of patients fulfilling the 1999 revised Japanese Ministry of Health criteria for diagnosis of Sjögren disease (MHLW1999) or classified as having SjD using a modified application of the 2016 American College of Rheumatology/European Alliance of Associations for Rheumatology (ACR/EULAR) classification criteria. Positive ocular fluorescein staining replaced quantitative ocular staining. Eligibility required a positive response to an original sicca question or salivary gland swelling. Among the 48 evaluated patients, 36 fulfilled the MHLW1999 diagnostic criteria [75.0%; 95% confidence interval (CI), 61.2-85.1%] and 29 were classified as having SjD using the modified 2016 ACR/EULAR criteria (60.4%; 95% CI 46.3-73.0%). The proportion meeting the salivary gland histopathological criterion differed markedly between the MHLW1999 criteria (52.1%; 25/48) and the modified 2016 ACR/EULAR criteria (8.5%; 4/47). Arthritis and Raynaud's phenomenon were more frequent in the SLE-SjD group in exploratory comparisons. Concomitant SjD was frequent among comprehensively evaluated anti-SS-A antibody-positive patients with SLE, even when subjective sicca symptoms were absent or mild. Polyarthritis and Raynaud's phenomenon were more common in SLE-SjD and may provide clues to consider concomitant SjD.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "rheumatology"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:43123329",
-      "pmid": "43123329",
-      "doi": "10.1007/s00404-026-08627-5",
-      "title": "Assessment of endometriosis in the chorioallantoic membrane model: a systematic literature review.",
-      "authors": [
-        "Kurz-Mammri N",
-        "Solano EM",
-        "Nonn A",
-        "Haerteis S",
-        "Kohl C"
-      ],
-      "journal": "Archives of gynecology and obstetrics",
-      "date": "2026-12-02",
-      "year": 2026,
-      "abstract": "INTRODUCTION: Endometriosis is one of the most common benign gynaecological diseases. Because it shares several hallmarks of cancer, it has been studied in 3D in vivo models established in oncological research. The chorioallantoic membrane (CAM) model allows primary patient tissue to be analysed and has been used to study characteristics of both tumours and endometriosis tissue. This review evaluates the existing literature on the use of the CAM model in endometriosis research.\n\nMETHODS: A literature search was conducted in PubMed. Studies investigating engrafted endometriosis tissue, endometrium or peritoneal fluid in the CAM model were included. Two reviewers screened all records independently. The results were synthesised narratively by the biological parameter investigated, and each study was appraised for the material engrafted, comparator design, route of administration and reporting.\n\nRESULTS: Twelve of 19 studies (63%) engrafted eutopic endometrium alone, 5 (26%) used endometriotic tissue or cells, and 2 (11%) applied peritoneal fluid alone. Angiogenesis was the parameter most often investigated, with vascular endothelial growth factor (VEGF), angiopoietins 1 and 2, and matrix metalloproteinases (MMPs) 1, 2 and 9 the dominant readouts; their expression correlated with the degree of neovascularisation. Expression-based comparisons of eutopic endometrium between women with and without endometriosis showed no differences, whereas the single study using a functional perfusion readout distinguished endometriotic tissue from healthy endometrium. All five studies applying a substance did so topically. Embryo sex was determined in only two studies; in one, it decided whether a treatment effect was detectable at all.\n\nCONCLUSION: The CAM model reliably supports engraftment, vascularisation and invasion of human endometrial and endometriotic tissue, and suits short-term, patient-derived, quantitative studies of angiogenesis, matrix remodelling and local drug effects. Grafts of eutopic endometrium model its ectopic implantation, an important step in the pathogenesis of endometriosis, whereas endometriotic tissue allows established lesions to be studied; the appropriate material depends on the research question. Determining embryo sex and using the intravascular route would further extend the applications of the model.",
-      "publication_types": [
-        "Journal Article",
-        "Systematic Review",
-        "Review"
-      ],
-      "topics": [
-        "systematic-reviews"
-      ],
-      "has_full_text": true,
-      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13830485/",
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:43123324",
-      "pmid": "43123324",
-      "doi": "10.1007/s00276-026-04080-w",
-      "title": "Perfused human cadaver models for surgical training and simulation: a systematic review.",
-      "authors": [
-        "Al Qurashi AA",
-        "Al Balushi O",
-        "Njessi P",
-        "Hertzog B",
-        "Ivan I",
-        "Camuzard O",
-        "Micicoi G",
-        "Nogueira L",
-        "Bronsard N",
-        "Lupon E"
-      ],
-      "journal": "Surgical and radiologic anatomy : SRA",
-      "date": "2026-12-02",
-      "year": 2026,
-      "abstract": "PURPOSE: Perfused human body donor models restore the circulation and bleeding that conventional training on donated bodies lacks. This review maps how these models are built and used across surgical specialties and appraises the supporting evidence.\n\nMETHODS: PubMed/MEDLINE, Web of Science, Scopus and Journals@Ovid were searched on 4 December 2025 (updated 10 November 2026) and Embase on 19 October 2026 (PRISMA 2020). Eligible studies were reports of actively perfused donor bodies used for surgical training. Two reviewers screened records and extracted data. Quality was appraised with the Medical Education Research Study Quality Instrument (MERSQI), and randomised trials with RoB 2 (PROSPERO CRD420261346374).\n\nRESULTS: Of 8260 records, 118 studies (2002-2026) were included, most from the United States (58%) and France (15%). Neurosurgery (30%), trauma and military surgery (25%) and general surgery (18%) predominated. Fresh, unfixed donor bodies (53%) and pulsatile flow (59%) were most common. All three randomised trials had some concerns for risk of bias. Feasibility (69%), face validity (27%), satisfaction (26%) and technical skill measured on the model (25%) were reported most often; no study measured performance in clinical practice or patient outcomes. Half of the studies did not report participant numbers. The mean MERSQI score was 8.1 of 18 (SD 2.3), and validity evidence for the assessment instrument was reported in 8% of studies.\n\nCONCLUSION: Perfused donor models are feasible and rated as realistic across many specialties, but the evidence consists mainly of small descriptive studies. Whether training on these models improves surgical performance in patients remains untested.",
-      "publication_types": [
-        "Journal Article",
-        "Systematic Review",
-        "Review"
-      ],
-      "topics": [
-        "systematic-reviews"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:43123322",
-      "pmid": "43123322",
-      "doi": "10.1007/s00234-026-04295-z",
-      "title": "The impact of venous outflow hemodynamics after mechanical thrombectomy on the futile recanalization of acute ischemic stroke.",
-      "authors": [
-        "Wu Z",
-        "Zhu C",
-        "Quan T",
-        "Liu S",
-        "Wang S",
-        "Luo L",
-        "Chen L",
-        "Hu J",
-        "Chen X",
-        "Wei M"
-      ],
-      "journal": "Neuroradiology",
-      "date": "2026-12-02",
-      "year": 2026,
-      "abstract": "BACKGROUND: To investigate whether cerebral venous outflow (VO) hemodynamics predict Futile Recanalization (FR) after Mechanical Thrombectomy (MT) in acute ischemic stroke (AIS). Using quantitative digital subtraction angiography (QDSA), we analyzed post-reperfusion VO hemodynamics to predict FR.\n\nMETHODS: We developed and validated a model predicting FR (90-day modified Rankin Scale score > 3) after MT in patients with an assessable late venous phase: 197 patients from two centers (training) and 71 from a third center (concurrent between-center validation). Clinical variables were selected by LASSO with 10-fold cross-validation (λ.1se) and forced into the model (penalty factor 0); hemodynamic parameters from six ROIs were screened by the same procedure. The final ridge logistic model used an unpenalized intercept. Optimism was estimated by a 200-resample bootstrap that re-ran the selection and refitting pipeline, with the penalty fixed at C = 0.2126. The frozen model was applied unchanged to the concurrent between-center validation cohort.\n\nRESULTS: In the Concurrent Between-Centre Validation, the clinical and combined models achieved AUCs of 0.745 (95% CI 0.632-0.858) and 0.855 (0.761-0.938), respectively; the combined model had a higher AUC (DeLong P = 0.010), although the cohort was small. Calibration-in-the-large was acceptable (intercept - 0.022), but the slope was 0.797 (scaled Brier score 0.35), with a departure from the diagonal at low predicted risk. Decision curve analysis showed that the combined model had a higher net benefit across most thresholds, although the difference was statistically distinguishable mainly at threshold probabilities of 0.14-0.28.\n\nCONCLUSIONS: Among patients with an assessable late venous phase, post-reperfusion VO hemodynamics were associated with FR. A model combining two parameters from the vein of Trolard - peak density (PD), the peak venous opacification normalized to the reference artery, and full width at half maximum (FWHM), the curve width at half the peak - with ASPECTS, NIHSS and prior ischemic stroke discriminated FR better than the clinical variables alone. The incremental value was preserved under the conventional modified Rankin Scale > 2 definition and was driven principally by FWHM; the contribution of PD requires confirmation in larger cohorts.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "neurology"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:43123309",
-      "pmid": "43123309",
-      "doi": "10.1007/s00125-026-06934-9",
-      "title": "Single-islet proteomics maps pseudo-temporal islet immune responses and altered beta cell states in presymptomatic type 1 diabetes.",
-      "authors": [
-        "Kelly SS",
-        "Sarkar S",
-        "Williams SM",
-        "Fu AD",
-        "Butterworth EA",
-        "Sagendorf TJ",
-        "Nierves LA",
-        "Kwon Y",
-        "Li X",
-        "Petyuk VA",
-        "Fulcher JM",
-        "Chen J",
-        "Nakayasu ES",
-        "Atkinson MA",
-        "Kulkarni RN",
-        "Mathews CE",
-        "Zhu Y",
-        "Campbell-Thompson M",
-        "Qian WJ"
-      ],
-      "journal": "Diabetologia",
-      "date": "2026-12-02",
-      "year": 2026,
-      "abstract": "AIMS/HYPOTHESIS: Early type 1 diabetes pathogenesis involves progressive beta cell dysfunction, but underlying molecular mechanisms remain poorly defined. We applied single-islet proteomics to map intra-donor islet heterogeneity in three multiple autoantibody-positive (mAAb+) donors, representing the transition from stage 1 to stage 2 type 1 diabetes, alongside matched non-diabetic control donors, to resolve early pathogenic events and identify cellular processes coupled to the islet immune response and beta cell dysfunction.\n\nMETHODS: Individual pancreatic islet sections (N=439) from three presymptomatic mAAb+ and three non-diabetic control organ donors were isolated using laser microdissection following multiplex immunohistochemistry (insulin, glucagon and CD3). Proteomic profiles were obtained via nanodroplet processing in one pot for trace samples (nanoPOTS) coupled with mass spectrometry. Data were analysed using weighted gene co-expression network analysis, random forest feature selection, linear modelling and gene set enrichment.\n\nRESULTS: Unsupervised clustering and machine learning analyses defined two molecular signatures (~40 proteins each): an islet immune response signature (IIRS) and a beta cell profile (BCP). These signatures allowed us to resolve distinct pseudo-time trajectories of islet immune activation and altered beta cell states. Extracellular matrix (ECM) remodelling and mRNA processing pathways were identified as closely associated with progressive islet immune activation and altered beta cell states. Notably, hyaluronan metabolism was tightly linked to immune activation, exhibiting a clear inversion between hyaluronan stabilisers and degraders relative to IIRS across donor groups. While the hyaluronan stabiliser ITIH5 correlated positively (mean r=0.37) with IIRS in non-diabetic donors, this relationship was lost (mean r=-0.07) in mAAb+ donors. Conversely, the lysosomal hyaluronan-degrading enzymes HEXA and HEXB exhibited a positive correlation (mean r=0.50) with IIRS uniquely in the mAAb+ group, signalling a shift towards matrix degradation alongside immune activation. ECM-degrading proteins (quiescin sulfhydryl oxidase 1 [QSOX1], fibulin-7 [FBLN7], fibroblast activation protein [FAP], dipeptidyl peptidase-4 [DPP4]) negatively correlated with BCP. Furthermore, IIRS and BCP correlated weakly (r=0.13), showing that local immune activation is largely uncoupled from beta cell alterations across individual islets.\n\nCONCLUSIONS/INTERPRETATION: Single-islet proteomics resolves intra-donor heterogeneity in early type 1 diabetes. Shared ECM remodelling and the weak IIRS-BCP correlation indicate that islet immune activation and beta cell alterations progress along distinct or phase-shifted trajectories.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "endocrine"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:43123306",
-      "pmid": "43123306",
-      "doi": "10.1007/s00204-026-04662-y",
-      "title": "A novel Kunitz-type peptide from stony coral Pocillopora verrucosa promotes coagulation by targeting factor XIa.",
-      "authors": [
-        "Wang Y",
-        "Yang X",
-        "Wang W",
-        "Huang X",
-        "Gan Y",
-        "Wang A",
-        "Gao C",
-        "Chen Q"
-      ],
-      "journal": "Archives of toxicology",
-      "date": "2026-12-02",
-      "year": 2026,
-      "abstract": "Kunitz-type peptides primarily act as anticoagulant serine protease inhibitors, whereas procoagulant Kunitz variants are extremely rare. In this study, a novel Kunitz-type peptide designated PvKuz3 was identified from the stony coral Pocillopora verrucosa. Its hemostatic activity, underlying molecular mechanism, and safety profile were systematically investigated using in vitro human plasma assays and in vivo murine models. In vitro experiments revealed that PvKuz3 at 1.25-10 µM shortened activated partial thromboplastin time without affecting prothrombin time and thrombin time, indicating specific activation of the intrinsic coagulation pathway. Notably, PvKuz3 exhibited no influence on agonist-induced platelet aggregation, indicating that its procoagulant activity is independent of platelet function. At doses of 1-4 mg/kg, PvKuz3 dose-dependently reduced blood loss in multiple traumatic hemorrhage models. Besides, PvKuz3 promoted thrombus formation in FeCl₃-induced carotid artery thrombosis and carrageenan-induced tail thrombosis models. Enzyme kinetic analysis and biolayer interferometry assays confirmed that PvKuz3 directly binds to FXIa and appears to enhance its catalytic activity via an allosteric-like mechanism. Safety assessments verified that PvKuz3 exerted no cytotoxicity or hemolytic activity at concentrations up to 50 µM. Furthermore, 14-day repeated intravenous administration at doses of 4-25 mg/kg in mice induced no overt hepatic or renal damage, did not alter circulating thromboinflammatory biomarkers, and produced no obvious histological lesions in major organs. In conclusion, our data suggest that the coral-derived peptide PvKuz3 may function as an allosteric enhancer of FXIa. Its favorable hemostatic efficacy and safety profile warrant further investigation as a potential candidate for hemostatic therapeutics.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "hematology"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:43123293",
-      "pmid": "43123293",
-      "doi": "10.1007/s00276-026-04033-3",
-      "title": "Morphometric analysis of human common hepatic artery and lymph node stations 8a and 8p using computed tomography scan images.",
-      "authors": [
-        "Koopmans-Lotgerink Bruinenberg DAM",
-        "Gupta I",
-        "Wessels F",
-        "Kok M",
-        "Irwin E",
-        "Bleys RLAW",
-        "Cleypool CGJ"
-      ],
-      "journal": "Surgical and radiologic anatomy : SRA",
-      "date": "2026-12-02",
-      "year": 2026,
-      "abstract": "PURPOSE: Pancreatic Nerve Electrostimulation (PNES), targeting sympathetic pancreatic lymph node (LN) innervation, shows promise as a novel treatment for Type 1 Diabetes (T1D). A previous human cadaveric study identified the proximal common hepatic artery (CHA) and the capsule of pancreatic LNs 8a and 8p as promising electrical nerve stimulation sites, but was limited in sample size. The current study quantitatively characterized the morphometry and spatial relationships of the CHA and LNs 8a and 8p using contrast-enhanced computed tomography (CT) to provide anatomical reference data for future translational studies investigating PNES.\n\nMETHODS: A retrospective analysis of multiphase abdominal CT scans from 105 adult patients was conducted. Morphometric parameters related to the CHA and LNs 8a and 8p were extracted and evaluated for potential variation according to sex, hepatic arterial configuration, age, and body mass index (BMI).\n\nRESULTS: CHA length and diameter showed measurable inter-individual variation, with males exhibiting significantly larger diameters than females. LNs 8a and 8p were visualized in 84% and 78% of patients, respectively, predominantly located within 2 cm from the CHA origin-LN 8a anteriorly (9 o'clock) and LN 8p posteriorly (3 o'clock). Age positively correlated with CHA length and diameter, while BMI correlated with LN size. Approximately one-third of patients displayed a variant hepatic arterial configuration, which did not significantly affect CHA or LN morphometry.\n\nCONCLUSION: This study provides quantitative anatomical reference data on the CHA and pancreatic LNs 8a and 8p based on clinical CT imaging in a retrospective cohort. The observed spatial relationships and inter-individual morphometric variation may support future anatomical feasibility and translational studies investigating PNES in humans. Preoperative CT imaging may facilitate individualized anatomical assessment and procedural planning.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "endocrine"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:43123288",
-      "pmid": "43123288",
-      "doi": "10.1007/s00592-026-02818-x",
-      "title": "Implementation challenges and facilitators of a fully oral combination strategy in type 2 diabetes: a clinician-based SWOT analysis of oral semaglutide and SGLT2i.",
-      "authors": [
-        "Acquati S",
-        "Battaiola C",
-        "Bianco M",
-        "Bruglia M",
-        "Corona G",
-        "Dei Cas A",
-        "Di Dalmazi G",
-        "Di Luzio R",
-        "Fiorini S",
-        "Gnarini VL",
-        "Guberti A",
-        "Haddoub S",
-        "Lo Preiato V",
-        "Luberto A",
-        "Lugli F",
-        "Maiello M",
-        "Manicardi E",
-        "Manini R",
-        "Marcellini MM",
-        "Monesi M",
-        "Montesi L",
-        "Musio A",
-        "Pagliani UA",
-        "Pellicano F",
-        "Trianni RM",
-        "Vacirca A",
-        "Nicolucci A",
-        "Di Bartolo P"
-      ],
-      "journal": "Acta diabetologica",
-      "date": "2026-12-02",
-      "year": 2026,
-      "abstract": "AIMS: Therapeutic inertia, organizational constraints, and health policy barriers remain major obstacles to timely treatment intensification in type 2 diabetes (T2D), despite the availability of therapies with proven cardiometabolic benefits. A fully oral combination strategy including oral semaglutide and sodium-glucose cotransporter-2 inhibitors (SGLT2i) may help address these barriers. This study explored factors influencing its implementation in clinical practice.\n\nMETHODS: A structured Strengths, Weaknesses, Opportunities, Threats (SWOT) analysis evaluated the implementation of oral semaglutide plus SGLT2i therapy. Twenty-eight diabetologists from Emilia-Romagna, Italy, participated in a multi-step consensus process. Forty-five items identified through focus group discussions were rated using a nine-point Likert scale, and consensus was assessed using the RAND/UCLA Appropriateness Method.\n\nRESULTS: Consensus on relevance was achieved for all strengths and opportunities. Key strengths included improved glycemic control, body weight, and cardiometabolic parameters, low hypoglycemia risk, treatment simplification, and reduced therapeutic inertia. Opportunities included greater achievement of treatment targets, potential reductions in cardiovascular events, improved quality of life, and healthcare resource optimization. Relevant weaknesses included gastrointestinal adverse events, limited randomized evidence on combined cardiovascular and renal outcomes, and higher drug acquisition costs. Major threats included pharmaceutical expenditure and regional variability in prescribing and reimbursement policies.\n\nCONCLUSIONS: Rather than evaluating drug efficacy, this study highlights organizational, decisional, and policy-related factors influencing implementation. A fully oral combination strategy was perceived as an option to facilitate treatment intensification, particularly in patients at high cardiometabolic risk. Findings support early combination strategies to address therapeutic inertia and the need for long-term and health economic studies.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "endocrine"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
-      "source": "PubMed"
-    },
-    {
-      "id": "pmid:43123283",
-      "pmid": "43123283",
-      "doi": "10.1007/s00259-026-08325-z",
-      "title": "Reduced SV2A binding and synaptic network reorganization in classical trigeminal neuralgia revealed by [18F]SynVesT-1 PET.",
-      "authors": [
-        "Jiang H",
-        "Zhu H",
-        "Yang Z",
-        "Liu D",
-        "Zhang Y",
-        "Feng L",
-        "Xiao L",
-        "Tang Y",
-        "Hu S"
-      ],
-      "journal": "European journal of nuclear medicine and molecular imaging",
-      "date": "2026-12-02",
-      "year": 2026,
-      "abstract": "PURPOSE: Classical trigeminal neuralgia (TN) is primarily attributed to neurovascular compression of the trigeminal root entry zone, but clinical heterogeneity, affective symptoms, and pain recurrence after microvascular decompression (MVD) suggest central nervous system involvement. We used [18 F]SynVesT-1 PET to investigate regional synaptic alterations and large-scale synaptic network organization in patients with drug-refractory classical TN.\n\nMETHODS: Twenty patients with drug-refractory classical TN scheduled for MVD and twenty age- and sex-matched healthy controls underwent brain [18 F]SynVesT-1 PET. Regional synaptic density, indexed by SV2A binding, was quantified using centrum semiovale-normalized standardized uptake value ratio (SUVR). Group differences were assessed using general linear models adjusting for age, sex, imaging platform, and tracer uptake time, with false discovery rate correction across regions. Group-level SV2A covariance networks were constructed, and formal permutation testing was applied to evaluate module count and modularity. Individual-level graph metrics were examined for clinical associations. Three patients underwent exploratory post-MVD follow-up PET.\n\nRESULTS: The centrum semiovale reference region showed no significant group difference in SUV, supporting its use for SUVR quantification. Compared with healthy controls, patients with classical TN showed distributed reductions in SV2A binding across prefrontal, limbic and paralimbic, sensorimotor, temporal, occipital-visual association, and subcortical regions. No region showed significantly increased SV2A binding after correction for multiple comparisons. Group-level covariance network analysis revealed altered interregional covariance strength, whereas permutation testing did not indicate statistically significant group differences in global module number or modularity. Lower right anterior cingulate SV2A binding was associated with greater anxiety burden, while insular, amygdalar, and orbitofrontal network measures were related to pain intensity and anxiety symptoms. Exploratory post-MVD observations suggested partial postoperative shifts of SV2A measures toward control-level values in the patient with durable pain relief.\n\nCONCLUSION: Drug-refractory classical TN is associated with distributed SV2A reductions and widespread alterations in large-scale synaptic covariance architecture extending beyond classical trigeminal nociceptive pathways. These findings support SV2A PET as a molecular imaging approach for probing central synaptic mechanisms in classical TN, and preliminary postoperative observations suggest that its potential for monitoring treatment-related changes warrants further investigation in larger longitudinal studies.",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "imaging"
-      ],
-      "has_full_text": false,
-      "full_text_url": null,
       "source": "PubMed"
     }
   ]
